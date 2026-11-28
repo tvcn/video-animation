@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
 <title>3D 动画管线：从 blockout 到渲染 · TVCN</title>
-<meta name="description" content="3D 不是建模完就动画。先 blockout 定时间，再 layout、animation、lighting、render，每一步都能回退。">
+<meta name="description" content="用五道交接门控制一个 3D 镜头：先锁版本与输出，再按 blockout、layout、资产与绑定、animation、灯光与渲染逐段验收；附 96 帧构造例子、决策表与可下载记录表。">
 
 <meta name="author" content="TVCN 动画组">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -20,7 +20,7 @@
 <meta property="og:site_name" content="TVCN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="3D 动画管线：从 blockout 到渲染 · TVCN">
-<meta property="og:description" content="3D 不是建模完就动画。先 blockout 定时间，再 layout、animation、lighting、render，每一步都能回退。">
+<meta property="og:description" content="用五道交接门控制一个 3D 镜头：先锁版本与输出，再按 blockout、layout、资产与绑定、animation、灯光与渲染逐段验收；附 96 帧构造例子、决策表与可下载记录表。">
 <meta property="og:url" content="https://animation.tvcn.org/article/3d-pipeline/">
 <meta property="og:image" content="https://animation.tvcn.org/assets/3d-desk.jpg">
 <meta property="og:image:alt" content="3D 动画管线：从 blockout 到渲染">
@@ -28,10 +28,10 @@
 <meta property="og:locale:alternate" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="3D 动画管线：从 blockout 到渲染 · TVCN">
-<meta name="twitter:description" content="3D 不是建模完就动画。先 blockout 定时间，再 layout、animation、lighting、render，每一步都能回退。">
+<meta name="twitter:description" content="用五道交接门控制一个 3D 镜头：先锁版本与输出，再按 blockout、layout、资产与绑定、animation、灯光与渲染逐段验收；附 96 帧构造例子、决策表与可下载记录表。">
 <meta name="twitter:image" content="https://animation.tvcn.org/assets/3d-desk.jpg">
 <meta name="twitter:image:alt" content="3D 动画管线：从 blockout 到渲染">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"3D 动画管线：从 blockout 到渲染","description":"3D 不是建模完就动画。先 blockout 定时间，再 layout、animation、lighting、render，每一步都能回退。","image":["https://animation.tvcn.org/assets/3d-desk.jpg"],"inLanguage":"zh-CN","url":"https://animation.tvcn.org/article/3d-pipeline/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://animation.tvcn.org/assets/icon-512.png"}},"headline":"3D 动画管线：从 blockout 到渲染","author":{"@type":"Organization","name":"TVCN 动画组","url":"https://animation.tvcn.org/about/#desk-animation"},"mainEntityOfPage":"https://animation.tvcn.org/article/3d-pipeline/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://animation.tvcn.org/"},{"@type":"ListItem","position":2,"name":"动画","item":"https://animation.tvcn.org/"},{"@type":"ListItem","position":3,"name":"3D 动画管线：从 blockout 到渲染","item":"https://animation.tvcn.org/article/3d-pipeline/"}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"3D 动画管线：从 blockout 到渲染","description":"用五道交接门控制一个 3D 镜头：先锁版本与输出，再按 blockout、layout、资产与绑定、animation、灯光与渲染逐段验收；附 96 帧构造例子、决策表与可下载记录表。","image":["https://animation.tvcn.org/assets/3d-desk.jpg"],"inLanguage":"zh-CN","url":"https://animation.tvcn.org/article/3d-pipeline/","publisher":{"@type":"Organization","name":"TVCN","logo":{"@type":"ImageObject","url":"https://animation.tvcn.org/assets/icon-512.png"}},"headline":"3D 动画管线：从 blockout 到渲染","author":{"@type":"Organization","name":"TVCN 动画组","url":"https://animation.tvcn.org/about/#desk-animation"},"mainEntityOfPage":"https://animation.tvcn.org/article/3d-pipeline/","datePublished":"2026-11-20","dateModified":"2026-11-20"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://animation.tvcn.org/"},{"@type":"ListItem","position":2,"name":"动画","item":"https://animation.tvcn.org/"},{"@type":"ListItem","position":3,"name":"3D 动画管线：从 blockout 到渲染","item":"https://animation.tvcn.org/article/3d-pipeline/"}]}]}</script>
 <link rel="stylesheet" href="../../assets/article.css?v=20261127">
 <script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
 </head>
@@ -51,87 +51,377 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>3D 动画管线：从 blockout 到渲染</span></div>
-    <header class="article-hero"><p class="eyebrow">动画 / 3D</p><h1>3D 动画管线：从 blockout 到渲染</h1><p class="article-deck">3D 不是建模完就动画。先 blockout 定时间，再 layout、animation、lighting、render，每一步都能回退。</p><div class="article-meta"><span>2 分钟速读 + 6 分钟深读 · 中级</span><span>TVCN 动画组</span><span>编辑 2026-11</span><span class="deep-badge">DEEP / 7 MIN</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">Blockout 先定时间</a></li><li><a href="#section-2">Layout 锁机位，动画再进来</a></li><li><a href="#section-3">灯光与渲染分开验收</a></li><li><a href="#section-4">3 条验收</a></li><li><a href="#section-5">深读</a></li><li><a href="#section-6">边界</a></li><li><a href="#section-7">五段管线，每段都有交接物</a></li><li><a href="#section-8">继续往下：给已经在拍的人</a></li><li><a href="#section-9">参考与延伸阅读</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">动画 / 3D</p><h1>3D 动画管线：从 blockout 到渲染</h1><p class="article-deck">用五道交接门控制一个 3D 镜头：先锁版本与输出，再按 blockout、layout、资产与绑定、animation、灯光与渲染逐段验收；附 96 帧构造例子、决策表与可下载记录表。</p><div class="article-meta"><span>2 分钟速读 + 13 分钟深读 · 中级</span><span>TVCN 动画组</span><span>编辑 2026-11</span><span class="deep-badge">DEEP / 7 MIN</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">任务与结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">五段管线，每段都有交接物</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">继续往下：给已经在拍的人</a></li><li><a href="#section-13">参考与延伸阅读</a></li></ol></nav>
     
     
-    <article class="article-body"><h2 id="section-1">Blockout 先定时间</h2>
-<p>用最简单的方块和球，把动作的时间和机位排出来。这个阶段不建模、不贴图，只回答“什么时候发生、镜头在哪”。</p>
-<p>Blockout 通过再往下走。blockout 里节奏不对，后面越精细越难改。</p>
-<h2 id="section-2">Layout 锁机位，动画再进来</h2>
-<p>Layout 定构图、焦距、运动路径。机位没锁，动画师会在错误的画框里做表演，最后全部返工。</p>
-<p>先做一条没有细节的 playblast，确认剪辑点。镜头长度定了，再分配动画时间。</p>
-<h2 id="section-3">灯光与渲染分开验收</h2>
-<p>灯光先看层次：主体、背景、环境是否分开。渲染再看出图：噪点、采样、通道、合成是否够用。</p>
-<p>不要把“渲染出来再说”当流程。灯光阶段用低采样预览，确认气氛；最后才开高采样。</p>
-<h2 id="section-4">3 条验收</h2>
-<ul>
-<li>blockout 的时长与剪辑点已经确认。</li>
-<li>机位在动画开始前锁定。</li>
-<li>灯光预览与最终渲染分两轮验收。</li>
-</ul>
-<!-- DEEP_DIVE_START -->
-<h2 id="section-5">深读</h2>
-<p><strong>约 7 分钟。</strong> 三维流程不是软件顺序，是每一步都能退回上一步；跳过 blockout，后面全在补结构。</p>
-<h3>先 blockout，再建模</h3>
-<p>用方盒和圆柱摆比例、机位、走位；先确认镜头里看得见什么，再建细节。blockout 不过，建模越细越浪费。</p>
-<p>把相机先放进场景，用实际焦距看构图；不要建完再找机位，那时候改不动。</p>
-<h3>绑定和动画的交接</h3>
-<p>绑定前定关节数量和命名；动画师拿到的是能弯、能转、能重量的 rig，不是一堆控制器。交接时录一段测试动作。</p>
-<p>动画先在低模上做，确认时间和重心，再上高模；高模上调动作，视图一卡，判断就慢。</p>
-<h3>灯光渲染和回退</h3>
-<p>灯光先做一版灰模照明，确认主光方向；材质不要一开始就上满，先看明暗关系。渲染先低分辨率、低采样，确认运动和构图。</p>
-<p>每个阶段存一个版本，命名写清日期和内容；回退不是失败，是流程的一部分。没有版本，回退就是重做。</p>
-<h3>五分钟练习：一个镜头全流程</h3>
-<p>用一个简单场景，走一遍 blockout、低模、绑定测试、低模动画、灰模灯光、低分辨率渲染；每步只花十分钟，不追细节。</p>
-<p>每步存版本，最后回退到 blockout，检查机位有没有变。变了，说明你在后面偷偷改结构。</p>
-<h3>什么时候算一个镜头完成</h3>
-<p>从 blockout 到最终渲染，机位没有偷偷移动、比例没有变、绑定没有坏、灯光方向一致、低分辨率试渲染和最终版构图相同；五样都对，才算完成。</p>
-<p>如果最终版和 blockout 构图不一样，回退检查，不要用后期裁切掩盖。三维流程最贵的问题，都是后面改了前面的决定。</p>
-<h3>三维流程，十项检查</h3>
-<ul><li>先 blockout 再建模</li><li>blockout 用方盒圆柱</li><li>相机先放进场景</li><li>用实际焦距看构图</li><li>绑定前定关节和命名</li><li>交接录测试动作</li><li>低模上做动画</li><li>灰模先定主光</li><li>低分辨率低采样试渲染</li><li>每阶段存版本</li></ul>
-<p>三维流程省时间的办法不是少做一步，是每一步都能退回上一步。</p>
-<!-- DEEP_DIVE_END -->
+    <article class="article-body"><!-- DEEP_DIVE_START -->
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure class="article-diagram" data-media-id="3d-pipeline-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/3d-pipeline.svg" width="1280" height="720" alt="3D 镜头按 blockout、layout、资产与绑定、animation、灯光与渲染五道门推进；每道门都有交接物，失败后回到对应门只改一个变量并复测，最后才进入交付。">
+  <figcaption>先看每道门是否留下可检查的交接物，再看失败箭头是否回到最早出错的门。构图或时间没过关时，不要靠提高渲染采样掩盖；全部门通过后才冻结交付。图中为 TVCN 原创流程示意，不是软件截图。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-<section><h2 id="section-6">边界</h2><p>本页只解决「3D 动画管线：从 blockout 到渲染」这一个问题；不替代 Animatic：配音、定时、改镜头、短片复盘：从分镜到成片、纪录模板：一个人、一件事、一个变化。如果现场问题属于后者，先读对应页，不要在本页继续加参数。</p></section><section class="editorial-depth"><h2 id="section-7">五段管线，每段都有交接物</h2>
-<p>3D 管线不是“建模完就动画”。每段要有可检查的交接物，否则问题会滚到渲染才爆。</p>
-<ol><li>Blockout：灰模 + 机位 + 镜头时长；确认故事和比例。</li><li>Layout：角色站位、摄影机路径、资产命名表。</li><li>Animation：按镜头交付，带缓存和版本号；不要交“最终版”这种无法回滚的名字。</li><li>Lighting/Render：灯光 rig、渲染层、采样与降噪记录。</li></ol>
-<p>验收：任取一个镜头，能说清它现在在哪一段、上一个交接物是什么、谁签过字。说不清，管线就是断的。</p></section>
-<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
+<h2 id="section-2">任务与结论</h2>
+<p>任务是把一个 3D 镜头从时间与构图草案推进到可复现的最终输出，并让下一位制作者知道当前版本、依赖和未解决问题。结论是：先锁软件、镜头规格和输出条件，再按 blockout、layout、资产与绑定、animation、灯光与渲染五道门推进。每道门只接受明确的交接物，不接受“看起来差不多”。</p>
+<p>判断顺序是先时间与构图，再资产与动作，最后灯光与图像。任何一门失败，都回到最早出错的门，只改一个变量并复测受影响范围。最终交付不是一段孤立视频，而是镜头文件或缓存、依赖清单、渲染记录、失败修复记录和验收结果的组合。</p>
+<h2 id="section-3">适用条件</h2>
+<table>
+<thead>
+<tr>
+<th>输入/条件</th>
+<th>从哪里确认</th>
+<th>不适用或常见错误</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>镜头目的与批准版本</td>
+<td>分镜、animatic、镜头表和导演批准记录</td>
+<td>用最新文件代替已批准版本</td>
+</tr>
+<tr>
+<td>帧率、帧范围与画幅</td>
+<td>镜头表、剪辑时间线和交付规范</td>
+<td>拿预览窗口尺寸或预览帧率替代交付规格</td>
+</tr>
+<tr>
+<td>软件、插件与渲染器</td>
+<td>软件关于页、项目依赖清单和管线规范</td>
+<td>只写“新版 Blender”，接收者无法复现</td>
+</tr>
+<tr>
+<td>摄影机与镜头</td>
+<td>layout 中的摄影机、焦距、传感器匹配和运动路径</td>
+<td>先做动画，最后再裁切或换机位</td>
+</tr>
+<tr>
+<td>资产单位与绑定接口</td>
+<td>资产台账、命名规则、控制器映射和测试动作</td>
+<td>模型能显示，就认为比例和绑定已通过</td>
+</tr>
+<tr>
+<td>色彩与输出链路</td>
+<td>项目色彩管理、显示变换、通道和合成端规范</td>
+<td>灯光预览与最终输出使用不同解释</td>
+</tr>
+<tr>
+<td>依赖与审片设备</td>
+<td>贴图、链接库、缓存、字体清单；目标播放器和监视器</td>
+<td>原作者机器能打开，就认为交付完整</td>
+</tr>
+</tbody>
+</table>
+<p>适合有明确镜头号、下游合成或剪辑环节的三维角色、道具和场景制作。执行者需要能打开场景、播放时间线、渲染测试帧、读取依赖路径并保存新版本。个人单帧练习可以简化记录，但不能省略时间和构图验收；实时引擎、虚拟制作或程序化资产还需要各自的管线规范。</p>
+<h2 id="section-4">怎么做</h2>
+<h3>1. 先锁条件，建立可回退基线</h3>
+<ol>
+<li>复制镜头到一个新版本目录，原文件设为只读。名称包含项目、镜头号和版本，不使用无法排序的“最终版”。</li>
+<li>记录主软件、补丁、渲染器、操作系统、帧率、帧范围、分辨率、色彩管理和输出预设。</li>
+<li>导出或抄下依赖清单，至少包含模型、贴图、链接库、缓存、插件、脚本和字体。</li>
+<li>在目标输出设置下渲染首帧，确认文件、路径、色彩和尺寸都能被下游读取。</li>
+</ol>
+<p>先锁条件是为了区分“场景本来如此”和“环境发生变化”。Blender 官方手册说明链接资源和相对路径会影响文件能否找到；移动主文件时必须检查依赖。[S62]</p>
+<h3>2. Blockout 只判断时间、比例和镜头可见性</h3>
+<ol>
+<li>用方块、圆柱和简单材质摆出角色、道具与摄影机，不进入材质和灯光细节。</li>
+<li>按计划帧号标出起点、动作转折、接触和终点，播放无声版本。</li>
+<li>让观看者复述角色做了什么、镜头先看到什么、最后停在哪里。</li>
+<li>同时检查摄影机视野内是否有穿帮，以及比例是否符合后续资产。</li>
+</ol>
+<p>blockout 的交接物是带帧号的灰模预览和镜头时间表。复述不清或时间不对，就留在这一门；更精细的模型不会自动修正节奏。</p>
+<h3>3. Layout 锁构图、焦距与运动路径</h3>
+<ol>
+<li>将摄影机传感器或焦距匹配设成项目约定值，用交付画幅检查构图，不用随意缩放的预览窗。</li>
+<li>标出摄影机起点、终点、停止点和关键动作发生的帧，保存layout参考帧。</li>
+<li>检查角色站位、道具位置和视线是否满足下一阶段表演空间。</li>
+<li>获批后锁定摄影机版本；后续改机位必须记录原因、影响帧和批准人。</li>
+</ol>
+<p>layout 的交接物是摄影机版本、首中末参考帧和变更记录。动画开始后再靠裁切修构图，会同时改变动作可见性和后续灯光范围。</p>
+<h3>4. 资产与绑定先做极限测试</h3>
+<ol>
+<li>核对模型比例、朝向、原点、单位、命名和批准版本，再绑定或替换控制器。</li>
+<li>用项目要求的测试动作检查弯曲、扭转、拉伸、重量转移和脚底接触。</li>
+<li>至少检查起始、中点、结束和受力最大的姿势，记录关节塌陷、穿插和约束失效。</li>
+<li>把控制器映射、已知限制和测试片段交给动画师，保存独立绑定版本。</li>
+</ol>
+<p>模型通过不等于绑定通过，绑定通过也不等于所有动画姿势通过。交接时应明确哪些问题属于资产层，哪些必须由动画姿势规避。</p>
+<h3>5. Animation 在可响应的代理几何上完成</h3>
+<ol>
+<li>按 layout 的帧范围制作动作，先看重心、接触、节奏和视线，再补次级运动。</li>
+<li>用低模或代理几何播放全时间线，保存带帧号的关键姿势和问题帧。</li>
+<li>检查脚底滑动、关节极限、穿模、动作停顿和首末帧状态。</li>
+<li>动作批准后导出约定缓存，记录源场景、缓存版本、帧范围和帧率。</li>
+</ol>
+<p>动画交接物是批准的场景或缓存、关键帧表和已知问题，不只是一个渲染视频。缓存与场景帧范围不一致时，应先修版本映射，再检查动作本身。</p>
+<h3>6. 灯光与渲染分两轮验收</h3>
+<ol>
+<li>灯光先在灰模或统一材质下确认主光方向、主体与背景层次和曝光结构。</li>
+<li>渲低分辨率、低采样测试帧，至少覆盖首帧、动作中点和末帧。</li>
+<li>通过后再进入材质细节、最终采样、降噪、通道和合成测试；任何设置变化都写入记录。</li>
+<li>用最终预设输出一个短片段，核对帧数、时长、alpha、色彩空间、声画关系和可播放性。</li>
+</ol>
+<p>After Effects 官方指南可用于核对输出模块、渲染队列和导出术语，但不决定灯光美学或动作质量。[S59] 最终画面必须在目标色彩链路和审片设备上复核。</p>
+<h2 id="section-5">五段管线，每段都有交接物</h2>
+<h3>三维管线：从 block 到 comp</h3>
+<p>“五段”指 blockout、layout、资产与绑定、animation、灯光与渲染。条件锁定在五段之前，comp 与输出验收在五段之后。每段交接都要能回答四件事：哪个镜头、哪个版本、由谁检查、下一步依赖什么。</p>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>必须留下</th>
+<th>进入下一门的条件</th>
+<th>回退位置</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blockout</td>
+<td>灰模预览、镜头时间表、观看反馈</td>
+<td>时间、比例、可见性可复述</td>
+<td>分镜或 animatic</td>
+</tr>
+<tr>
+<td>Layout</td>
+<td>摄影机版本、首中末参考帧、路径说明</td>
+<td>构图与动作空间获批</td>
+<td>Blockout</td>
+</tr>
+<tr>
+<td>资产与绑定</td>
+<td>资产映射、绑定版本、极限测试</td>
+<td>比例、接口和已知限制明确</td>
+<td>资产或绑定层</td>
+</tr>
+<tr>
+<td>Animation</td>
+<td>批准场景或缓存、关键帧表</td>
+<td>全时间线动作检查通过</td>
+<td>对应关键姿势或绑定问题</td>
+</tr>
+<tr>
+<td>灯光与渲染</td>
+<td>灯光版本、测试帧、输出设置</td>
+<td>测试帧与短片段通过目标链路</td>
+<td>灯光、采样或输出条件</td>
+</tr>
+</tbody>
+</table>
+<p>先列交接物，再安排制作顺序，可以避免“每个人都在动，但没有人知道镜头卡在哪一门”。</p>
+<h2 id="section-6">完整例子</h2>
+<p>演练说明：以下镜头、版本、帧号和设置用于演示方法，不是客户案例，也不是渲染速度或软件性能实测。</p>
+<p>条件：镜头 SH014，角色把桌上卡片推到右侧并停住；4 秒，24 fps，总帧数 96，1920 × 1080；侧视固定机位；演练环境写为 Blender 4.2 LTS、Cycles CPU，输出给 After Effects 的 EXR 序列。卡片接触桌沿安排在 f48，结束停在 f96。</p>
+<table>
+<thead>
+<tr>
+<th>步骤</th>
+<th>计算或操作</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. 锁范围</td>
+<td>4 秒 × 24 fps</td>
+<td>96 帧，帧号 1–96</td>
+</tr>
+<tr>
+<td>2. 做 blockout</td>
+<td>用方块角色和卡片，在 f1、f24、f48、f72、f96 放关键时间点</td>
+<td>无声播放能读出“推卡片并停住”</td>
+</tr>
+<tr>
+<td>3. 锁 layout</td>
+<td>固定摄影机，记录 f1、f48、f96 参考帧和桌沿位置</td>
+<td>手部接触始终在画内，机位版本为 cam_v003</td>
+</tr>
+<tr>
+<td>4. 做绑定测试</td>
+<td>检查 f1、f48、f96 和最大前伸姿势</td>
+<td>记录肩部极限；未通过前不补动画细节</td>
+</tr>
+<tr>
+<td>5. 做 animation</td>
+<td>在代理几何上调整重心和接触，导出 anim_v004 缓存</td>
+<td>96 帧动作与 blockout 时间一致，缓存范围可核对</td>
+</tr>
+<tr>
+<td>6. 做灯光测试</td>
+<td>灰模确认主光，再以 640 × 360、16 samples 渲 f1、f48、f96</td>
+<td>三张测试帧可定位；采样数字只是演练设置</td>
+</tr>
+<tr>
+<td>7. 做输出检查</td>
+<td>用约定最终预设输出 f49–f72 短片段并交给合成端</td>
+<td>检查 24 帧片段、尺寸、通道和首末帧解释</td>
+</tr>
+</tbody>
+</table>
+<p>最终决定：只有绑定、动作、灯光测试帧和短片段全部通过，才把 SH014 的 v004 标记为可交付。若 f48 接触提前或桌沿位置改变，先回 layout 和 animation；若只是最终采样提高导致噪点变化，回渲染设置，不改动画。</p>
+<h2 id="section-7">决策表</h2>
+<table>
+<thead>
+<tr>
+<th>现场情况</th>
+<th>优先动作</th>
+<th>替代动作</th>
+<th>验证方法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>blockout 节奏对，但成品拖慢</td>
+<td>核对动画缓存与时间线帧率</td>
+<td>重新缓存并保持帧范围</td>
+<td>烧录帧号比较首末帧时间</td>
+</tr>
+<tr>
+<td>layout 已锁，摄影机却被移动</td>
+<td>恢复批准摄影机版本</td>
+<td>提交变更并重做受影响灯光</td>
+<td>对照首中末参考帧</td>
+</tr>
+<tr>
+<td>高模播放卡顿，无法判断动作</td>
+<td>切到批准代理几何</td>
+<td>降低视口显示负担，保留输出模型</td>
+<td>比较代理与高模比例和绑定</td>
+</tr>
+<tr>
+<td>只有极端姿势穿插</td>
+<td>回绑定层检查权重或约束</td>
+<td>由动画层修改姿势并记录限制</td>
+<td>复测原帧和前后动作段</td>
+</tr>
+<tr>
+<td>测试帧正常，整段闪烁</td>
+<td>检查缓存、采样和帧解释变化</td>
+<td>用最终设置重渲问题小段</td>
+<td>连续播放并定位闪烁帧</td>
+</tr>
+<tr>
+<td>接收者缺贴图</td>
+<td>恢复批准资源并重映射路径</td>
+<td>打包可随项目交付的小资源</td>
+<td>断开原路径后关闭再重开</td>
+</tr>
+<tr>
+<td>合成颜色与灯光预览不同</td>
+<td>统一色彩空间和显示变换</td>
+<td>输出约定代理格式做隔离测试</td>
+<td>同一帧在两端同条件比较</td>
+</tr>
+<tr>
+<td>修改后只测原失败帧</td>
+<td>扩大复测到受影响阶段和下游</td>
+<td>至少复测相邻动作与输出短段</td>
+<td>记录修复版本和复测范围</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-8">失败与修复</h2>
+<table>
+<thead>
+<tr>
+<th>现象</th>
+<th>真正原因</th>
+<th>修复动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>接收者打开后贴图全变粉</td>
+<td>资源仍在个人盘，或移动主文件破坏相对路径</td>
+<td>复制批准资源、重映射路径、刷新依赖清单，再断开原路径重开</td>
+</tr>
+<tr>
+<td>同一镜头换机器后动作或渲染不同</td>
+<td>软件补丁、插件、脚本或渲染器版本不同</td>
+<td>锁定版本；升级前保存基线，升级后重跑绑定、动作和输出检查</td>
+</tr>
+<tr>
+<td>第 60 帧手穿进桌面，其他帧正常</td>
+<td>接触姿势超过绑定稳定范围，或代理与高模比例不同</td>
+<td>回到绑定或动画所属层修正，保存新版本并复测前后动作段</td>
+</tr>
+<tr>
+<td>脚底接触帧持续滑动</td>
+<td>角色、地面与摄影机没有统一空间参考</td>
+<td>固定地面和摄影机，只改脚部约束或接触关键帧，再做滑步对照</td>
+</tr>
+<tr>
+<td>低采样预览正常，最终成片噪点闪烁</td>
+<td>最终采样、降噪、缓存或帧解释改变</td>
+<td>用最终设置重渲问题小段，核对缓存版本和帧率后再扩大范围</td>
+</tr>
+<tr>
+<td>文件时长正确，画面却整体偏移</td>
+<td>合成端把 24 fps 解释成 25 fps，或层起点未对齐</td>
+<td>修正素材解释和层起点，用首末帧烧印核对，不只比较时长</td>
+</tr>
+<tr>
+<td>作者说修好了，交付包仍打不开</td>
+<td>修复只在内存或自动保存中，交付清单没有更新</td>
+<td>明确保存新版本、刷新文件清单，并从干净目录重开</td>
+</tr>
+<tr>
+<td>提高采样后构图仍然错误</td>
+<td>把构图问题误判为渲染质量问题</td>
+<td>停止提采样，回到 layout 恢复批准机位并重做测试帧</td>
+</tr>
+</tbody>
+</table>
+<h2 id="section-9">验收清单</h2>
+<ul>
+<li>[ ] 镜头号、批准版本、帧率、帧范围、分辨率和输出格式均有记录。</li>
+<li>[ ] 软件、补丁、渲染器、插件和依赖版本可复述。</li>
+<li>[ ] blockout 已通过无声复述，时间和比例没有未批准变化。</li>
+<li>[ ] layout 摄影机、焦距匹配和运动路径已锁定，并保留首中末参考帧。</li>
+<li>[ ] 资产比例、绑定接口、极限姿势和已知限制已经检查。</li>
+<li>[ ] 动画场景或缓存的帧范围、帧率和版本一致，全时间线没有阻断问题。</li>
+<li>[ ] 灯光测试帧和最终输出短片段都在目标色彩链路中复核。</li>
+<li>[ ] 接收者能从交付目录重开，不依赖原作者个人路径。</li>
+<li>[ ] 每条失败都有原因、修复版本、复测范围和结果。</li>
+<li>[ ] 未解决项已明确标注，没有混入“通过”；交付版本已经冻结。</li>
+</ul>
+<h2 id="section-10">可复用产出</h2>
+<p><a href="../../assets/templates/3d-pipeline-record.zh.md">下载 3D 动画管线与镜头交接记录表（Markdown）</a>。模板包含条件锁定、五段交接物、资产与绑定测试、动画缓存、灯光渲染设置、失败修复、复测和最终交付；每个镜头复制一份，修改后另存版本。</p>
+<h2 id="section-11">边界</h2>
+<ul>
+<li>五道门是可复用的交接框架，不要求所有团队使用同一软件或文件格式；实时引擎、虚拟制作和程序化资产需增加专门检查。</li>
+<li>96 帧来自 4 秒 × 24 fps。镜头、版本和采样设置是构造演练，不构成性能基准、客户案例或兼容性承诺。</li>
+<li>16 samples、640 × 360 等数值只用于说明测试顺序，不是通用质量阈值；最终采样、降噪和通道由交付规范决定。</li>
+<li>绑定极限测试不能证明全时间线没有穿插；动画通过也不能替代导演对表演、构图和节奏的批准。</li>
+<li>官方文档核对术语和操作概念，不证明本文构造镜头的实际运行结果。最终以锁定版本、目标设备、色彩链路和交付规范验收。</li>
+</ul>
+<h2 id="section-12">继续往下：给已经在拍的人</h2>
+<p>进入制作后，把镜头记录与 animatic 和复盘一起交接。需要先解决配音、定时和改镜头时读 <a href="https://animation.tvcn.org/article/animatic-pipeline/">Animatic：配音、定时、改镜头</a>；需要从分镜追到成片时读 <a href="https://animation.tvcn.org/article/animation-case/">短片复盘：从分镜到成片</a>；需要约束人物、事件和变化时读 <a href="https://formats.tvcn.org/article/documentary-template/">纪录模板：一个人、一件事、一个变化</a>。</p>
+<!-- DEEP_DIVE_END --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
     <img src="../../assets/3d-desk.jpg" alt="3D 软件里的灰色 blockout" loading="lazy" decoding="async" width="1280" height="720">
     <figcaption><span>先让灰模动起来，再考虑材质和灯光。</span><span class="mono">AI 示意图</span> <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-  </figure><figure class="diagram" data-image-nature="editorial-illustration">
-    <div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / 3D</div><h3 class="diagram-title">三维管线：从 block 到 comp</h3></div><span class="mono">TVCN</span></div>
-    <div class="diagram-body"><img class="diagram-svg" src="../../assets/notes/3d-pipeline-top40.svg" alt="三维管线：从 block 到 comp" loading="lazy" decoding="async" width="1280" height="720"></div>
-    
-    <figcaption>示意：blockout 不过关，后面每一步都更贵。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-  </figure></article>
+  </figure>
     <section class="deep-dive">
       <header class="deep-dive-head">
         <p class="eyebrow">DEEP DIVE / 07 MIN</p>
-        <h2 id="section-8">继续往下：给已经在拍的人</h2>
-        <p>三维流程不是软件顺序，是每一步都能退回上一步；跳过 blockout，后面全在补结构。</p>
-        <span class="deep-dive-note">比现场手册多走一步</span>
-      </header>
-      
-    </section>
-    
-    <aside class="article-credit">
-    <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-22</span></div>
+        <aside class="article-credit">
+    <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-28</span></div>
     <div class="article-credit-grid">
       <div><b>作者</b><p><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></p></div>
       <div><b>复核环境</b><p>复核环境：Windows 11；Blender 4.x / After Effects 2025 公开流程；不声称所有版本一致。</p></div>
-      <div><b>已知失败</b><p>已知失败：插件/版本差异导致绑定或渲染失败；字体授权与素材版权需单独核对。</p></div>
+      <div><b>已知失败</b><p>常见失败：依赖路径失效、机位在后期被偷偷修改、绑定极限姿势损坏、动画缓存版本错配、灯光预览与最终渲染设置不一致、合成端帧解释错误。</p></div>
       <div><b>限制</b><p>经验型内容，不替代具体项目测试；设备与平台版本会变。</p></div>
     </div>
   </aside>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-9">参考与延伸阅读</h2>
+<h2 id="section-13">参考与延伸阅读</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender：官方手册</a> — 2026-11-26 访问。用于核对「Layout 锁机位，动画再进来」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe：After Effects 官方指南</a> — 2026-11-26 访问。用于核对「灯光与渲染分开验收」一节的术语/方法/规则（After Effects 官方指南，不是合成美学结论）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
-</ul><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender：官方手册</a>。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对场景文件、链接资源、相对路径、代理显示和渲染相关术语；不把手册当作五道门的行业标准，也不支撑本文构造镜头的性能或审美结果。</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe：After Effects 官方指南</a>。来源入口沿用本站 2026-11-26 访问记录，2026-11-28 更新用途映射。用于核对输出模块、渲染队列、图像序列和合成端输出检查；不支撑绑定、动作或灯光的艺术判断，也不替代目标链路测试。</li>
+</ul>
+<p>方法说明：五道门、交接物和记录字段是 TVCN 的可复用构造演练，未统计客户项目或渲染次数。帧数由算术得出，设置与文件名仅作示例；实际项目必须重新记录版本、依赖、问题和复测结果。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="/article/animatic-pipeline/">Animatic：配音、定时、改镜头 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/animation-case/">短片复盘：从分镜到成片 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/documentary-template/">纪录模板：一个人、一件事、一个变化 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/stop-motion"><span class="mono">上一篇</span>定格动画：一张一张拍</a><a href="/article/animation-timing"><span class="mono">下一篇</span>动画的时间感：两张原画之间，决定重量</a></nav>
   </div>
@@ -140,7 +430,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fanimation" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fanimation" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>

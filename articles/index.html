@@ -56,22 +56,22 @@
       <p>40 篇 · animation · 中英双语</p>
     </header>
     <details class="article-index-site" id="site-animation" open><summary><b>动画</b><span>40 篇</span></summary><div class="article-index-grid"><a class="article-index-card" href="../article/2d-animation/">
-    <b>2D 动画：关键帧、Breakdown、循环</b><small>2D 不是一张张画得漂亮，而是用关键帧和 breakdown 控制时间。先让一个动作读得懂。</small>
+    <b>2D 动画：关键帧、Breakdown、循环</b><small>先用五个关键姿势讲清动作，再用 breakdown 改变加速度，最后补中间画和分层延迟；附 48 帧构造例子与可下载记录表。</small>
   </a>
 <a class="article-index-card" href="../article/stop-motion/">
-    <b>定格动画：一张一张拍</b><small>定格最磨人的地方是稳定：相机别动、光别动、动作每次只改一点。一天拍两秒很正常，别以为自己慢。</small>
+    <b>定格动画：一张一张拍</b><small>先算曝光帧数与每帧位移，再锁相机、灯和场景，先拍稳定性测试片；附 48 次曝光构造例子、故障决策表和可下载拍摄记录表。</small>
   </a>
 <a class="article-index-card" href="../article/3d-pipeline/">
-    <b>3D 动画管线：从 blockout 到渲染</b><small>3D 不是建模完就动画。先 blockout 定时间，再 layout、animation、lighting、render，每一步都能回退。</small>
+    <b>3D 动画管线：从 blockout 到渲染</b><small>用五道交接门控制一个 3D 镜头：先锁版本与输出，再按 blockout、layout、资产与绑定、animation、灯光与渲染逐段验收；附 96 帧构造例子、决策表与可下载记录表。</small>
   </a>
 <a class="article-index-card" href="../article/animation-timing/">
-    <b>动画的时间感：两张原画之间，决定重量</b><small>一个球从桌上掉下来，画几张中间帧、每张隔多远，观众就能感觉到它是乒乓球还是铅球。</small>
+    <b>动画的时间感：两张原画之间，决定重量</b><small>先写清重量、受力和接触，再用关键姿势的帧号与间距做 A/B 测试；附 48 帧加速下落构造例子、决策表和可下载时间记录表。</small>
   </a>
 <a class="article-index-card" href="../article/animation-walk/">
-    <b>走路循环：脚落地那一下</b><small>走路看起来难，是因为脚会滑、重心不对、手脚同拍。先把四个姿势站住，再谈风格。</small>
+    <b>走路循环：脚落地那一下</b><small>用接触、下沉、经过、上升四组关键姿势建立重心，再锁支撑脚、补中间画并检查循环接缝；附 32 帧构造例子、决策表与可下载记录表。</small>
   </a>
 <a class="article-index-card" href="../article/animation-lip-sync/">
-    <b>口型：先对辅音，再画表情</b><small>口型不是把每个字都画出来。先对闭唇的辅音，再给元音开口，表情晚半拍，观众就觉得是他在说。</small>
+    <b>口型：先对辅音，再画表情</b><small>先把定稿台词拆成闭、开、圆、咧四组嘴形，再把闭唇音对齐声音释放点，最后加元音与晚到的表情；附 72 帧构造例子、决策表与可下载记录表。</small>
   </a>
 <a class="article-index-card" href="../article/animation-principles/">
     <b>十二原则：别一次全用</b><small>十二原则不是十二个滤镜；一个动作先用一个原则解释，观众才看得懂。</small>
@@ -167,7 +167,7 @@
     <b>渲染预算：先算，再渲</b><small>渲染时间不是最后才出现的问题；分辨率、采样、层数和返工次数要先算成预算。</small>
   </a>
 <a class="article-index-card" href="../article/deep-animation-qc/">
-    <b>动画 QC：从镜头到资产</b><small>动画 QC 不是只看画面漂不漂亮，而是镜头、绑定、资产和交付命名都能被复现。</small>
+    <b>动画 QC：从镜头到资产</b><small>用固定版本重建镜头、按依赖到输出顺序检查，并把每次失败、修复和复测写进可交接的交付记录。</small>
   </a>
 <a class="article-index-card" href="../article/deep-motion-graphics/">
     <b>动效系统：从一条线到一套语法</b><small>动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法；一条线只讲一件事。</small>
@@ -182,7 +182,7 @@
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
   <div class="static-footer-inner">
     <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
-    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fanimation" rel="nofollow">交互版</a> · <a href="../search/">搜索</a> · <a href="../">TVCN</a> · 2026-11-27</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fanimation" rel="nofollow">交互版</a> · <a href="../search/">搜索</a> · <a href="../">TVCN</a> · 2026-11-28</span>
   </div>
 </footer>
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
