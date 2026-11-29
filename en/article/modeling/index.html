@@ -51,10 +51,77 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Modeling: Silhouette Before Polygons</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Modeling: Silhouette Before Polygons</h1><p class="article-deck">Read the silhouette before polygon count. A wrong outline stays wrong at any density.</p><div class="article-meta"><span>4 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Modeling protects silhouette and thickness</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">Modeling: silhouette, topology, UV — in that order</a></li><li><a href="#section-4">On set</a></li><li><a href="#section-5">Do this</a></li><li><a href="#section-6">Avoid</a></li><li><a href="#section-7">Judge</a></li><li><a href="#section-8">Failures</a></li><li><a href="#section-9">Extend</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Modeling: Silhouette Before Polygons</h1><p class="article-deck">Read the silhouette before polygon count. A wrong outline stays wrong at any density.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Start with the answer</a></li><li><a href="#section-2">Conditions</a></li><li><a href="#section-3">Worked example</a></li><li><a href="#section-4">Reusable output</a></li><li><a href="#section-1">Modeling protects silhouette and thickness</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">Modeling: silhouette, topology, UV — in that order</a></li><li><a href="#section-4">On set</a></li><li><a href="#section-5">Do this</a></li><li><a href="#section-6">Avoid</a></li><li><a href="#section-11">Judge</a></li><li><a href="#section-12">Failures</a></li><li><a href="#section-13">Extend</a></li><li><a href="#section-14">Check</a></li><li><a href="#section-15">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Check the silhouette: fill the model black—can you still recognize the character? Then thickness: bevels at edges, volume at joints. If the silhouette fails, detail will not identify it.</p>
 
+
+<h2 id="section-1">Start with the answer</h2>
+<p>Task: turn Modeling: Silhouette Before Polygons into one executable work judgement instead of staying at the level of specs or labels.</p>
+<p>Conclusion: Read the silhouette before polygon count. A wrong outline stays wrong at any density. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.</p>
+<h2 id="section-2">Conditions</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm</th>
+<th>Not applicable / common error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Core use</td>
+<td>Summary and field note: Check the silhouette first: ren…</td>
+<td>Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render</td>
+</tr>
+<tr>
+<td>Field conditions</td>
+<td>Field practice: Block out proportions and c…</td>
+<td>Do not fix a silhouette with subdivision; more polygons will not make it recognizable</td>
+</tr>
+<tr>
+<td>Source boundary</td>
+<td>Source block and original links</td>
+<td>The note covers listed conditions only, not a lab test</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Worked example</h2>
+<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>Step</th>
+<th>Operation</th>
+<th>Observable result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Block out proportions and camera relationship before topology. Do not sculpt detail on wrong proportions</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Use at least three edge loops at joints; test elbow, knee and shoulder separately instead of relying on a smooth modifier</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Hide UV seams in less visible places; unify texel density with a checker; name multiple UV sets</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Bevel late, but before baking. Bevel after baking and the normals no longer match</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Reusable output</h2>
+<p><a href="../../../assets/templates/modeling-record.en.md" download>Download the Modeling: Silhouette Before Polygons work record (Markdown)</a></p>
+<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
 <section><h2 id="section-1">Modeling protects silhouette and thickness</h2><p>Start with big planes, add edges gradually; do not begin with pores. Every detail pass returns to the silhouette check.</p><h2 id="section-2">Limits</h2><p>Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render.</p><h2 id="section-3">Modeling: silhouette, topology, UV — in that order</h2>
 <p>The first acceptance test for a model is not polygon count; it is silhouette. Put it on a black background. If the outline does not tell you what it is, clean topology will not save it.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Stage</th><th>Check</th><th>Cost to redo</th></tr></thead><tbody>
@@ -69,15 +136,15 @@
 <section><h2 id="section-4">On set</h2><p>Check the silhouette first: render the model black and see if the shape reads. Then subdivide and spend polygons by camera distance.</p></section>
 <section><h2 id="section-5">Do this</h2><p>Modeling reads silhouette before polygon count; a wrong outline never looks right with more subdivisions.</p><ol><li>Render the model black and check the silhouette.</li><li>Subdivide only after the outline identifies the character.</li><li>Allocate polygons by shot distance: more close, fewer far.</li></ol></section>
 <section><h2 id="section-6">Avoid</h2><p>Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</p></section>
-<section><h2 id="section-7">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The black silhouette identifies the character without color or texture.</li><li><strong>2.</strong> Subdivision happens after silhouette approval, not before.</li><li><strong>3.</strong> Close shots carry more polygons than wide shots by plan.</li></ul></section>
-<section><h2 id="section-8">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The black silhouette identifies the character…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subdivision happens after silhouette approval…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul></section>
-<section><h2 id="section-9">Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Subdivide only after the outline identifies the character.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2 id="section-10">Check</h2>
+<section><h2 id="section-11">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The black silhouette identifies the character without color or texture.</li><li><strong>2.</strong> Subdivision happens after silhouette approval, not before.</li><li><strong>3.</strong> Close shots carry more polygons than wide shots by plan.</li></ul></section>
+<section><h2 id="section-12">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The black silhouette identifies the character…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subdivision happens after silhouette approval…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul></section>
+<section><h2 id="section-13">Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Subdivide only after the outline identifies the character.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
+<h2 id="section-14">Check</h2>
 <ul><li>The black silhouette identifies the character without color or texture.</li><li>Subdivision happens after silhouette approval, not before.</li><li>Close shots carry more polygons than wide shots by plan.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/modeling-en.svg" alt="Editorial cover for Modeling: Silhouette Before Polygons" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / ANIMATION</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/modeling-steps.svg" alt="Structure diagram for Modeling: Silhouette Before Polygons." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Render the model black and check the silhouette.” and “Subdivide only after the outline identifies the character.”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
 
 
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-26</span></div>
+<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
 <div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-animation">TVCN Animation Desk</a></p></div>
 <div><b>Review</b><p>Windows 11 + Chrome; checked against public references and the field handbook; no frame-by-frame measurement is claimed.</p></div>
@@ -87,7 +154,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-11">References and further reading</h2>
+<h2 id="section-15">References and further reading</h2>
 <ul>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Modeling protects silhouette and thickness” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>

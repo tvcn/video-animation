@@ -51,10 +51,108 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>2D Compositing: Separate Background, Character, Light</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / 2D</p><h1>2D Compositing: Separate Background, Character, Light</h1><p class="article-deck">Separate background, character, and light. Flattened layers force a full redraw for one change.</p><div class="article-meta"><span>4 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">2D compositing aligns line and color first</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">2D compositing: fix edges, then color, then light</a></li><li><a href="#section-4">On set</a></li><li><a href="#section-5">Do this</a></li><li><a href="#section-6">Avoid</a></li><li><a href="#section-7">Judge</a></li><li><a href="#section-8">Failures</a></li><li><a href="#section-9">Extend</a></li><li><a href="#section-10">Check</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / 2D</p><h1>2D Compositing: Separate Background, Character, Light</h1><p class="article-deck">Separate background, character, and light. Flattened layers force a full redraw for one change.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Start with the answer</a></li><li><a href="#section-2">Conditions</a></li><li><a href="#section-3">Worked example</a></li><li><a href="#section-4">Decision table</a></li><li><a href="#section-5">Reusable output</a></li><li><a href="#section-1">2D compositing aligns line and color first</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">2D compositing: fix edges, then color, then light</a></li><li><a href="#section-4">On set</a></li><li><a href="#section-5">Do this</a></li><li><a href="#section-6">Avoid</a></li><li><a href="#section-12">Judge</a></li><li><a href="#section-13">Failures</a></li><li><a href="#section-14">Extend</a></li><li><a href="#section-15">Check</a></li><li><a href="#section-16">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>The giveaway is inconsistent line weight and color. Unify stroke width, anti-aliasing and value range before lighting; adjust each layer separately, not with a global filter.</p>
 
+
+<h2 id="section-1">Start with the answer</h2>
+<p>Task: turn 2D Compositing: Separate Background, Character, Light into one executable work judgement instead of staying at the level of specs or labels.</p>
+<p>Conclusion: Separate background, character, and light. Flattened layers force a full redraw for one change. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.</p>
+<h2 id="section-2">Conditions</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>Input or condition</th>
+<th>Where to confirm</th>
+<th>Not applicable / common error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Core use</td>
+<td>Summary and field note: Use four layers: background, ch…</td>
+<td>Compositing is not adding effects. No amount of effects fixes misaligned lines; align the base layers first</td>
+</tr>
+<tr>
+<td>Field conditions</td>
+<td>Field practice: Toggle every element and ma…</td>
+<td>Do not draw everything on one layer; one change forces a full redraw</td>
+</tr>
+<tr>
+<td>Source boundary</td>
+<td>Source block and original links</td>
+<td>The note covers listed conditions only, not a lab test</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-3">Worked example</h2>
+<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>Step</th>
+<th>Operation</th>
+<th>Observable result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Toggle every element and make a list. One missing shadow or contact shadow makes the layer float</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Use the smallest edge setting, several light passes. One maxed-out pass eats detail</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Match color on neutral gray first, then skin. Eyes alone drift on a colored background</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Put the light pass on top but mask it behind foreground objects; otherwise light goes through walls</td>
+<td>The action can be restated and its basis identified</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">Decision table</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th>Situation</th>
+<th>Preferred action</th>
+<th>Alternative</th>
+<th>Verification</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Scope of the claim is unclear</td>
+<td>Check the boundary against the source block</td>
+<td>Quote only what can be confirmed</td>
+<td>The scope of the claim is explicit</td>
+</tr>
+<tr>
+<td>Field conditions change</td>
+<td>Confirm gear and scene before analogy</td>
+<td>Move to a smaller observation point</td>
+<td>Another person can restate the phenomenon</td>
+</tr>
+<tr>
+<td>Key check cannot be reproduced</td>
+<td>Recheck gear and scene, then retest</td>
+<td>Retest one setting lower</td>
+<td>The checklist passes item by item</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-5">Reusable output</h2>
+<p><a href="../../../assets/templates/2d-compositing-record.en.md" download>Download the 2D Compositing: Separate Background, Character, Light work record (Markdown)</a></p>
+<p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
 <section><h2 id="section-1">2D compositing aligns line and color first</h2><p>Check with a comparison frame: foreground and background blacks and whites must match; if not, it looks pasted on.</p><h2 id="section-2">Limits</h2><p>Compositing is not adding effects. No amount of effects fixes misaligned lines; align the base layers first.</p><h2 id="section-3">2D compositing: fix edges, then color, then light</h2>
 <p>Compositing problems are usually order problems, not “not enough effect.” Color before edge work magnifies edge fringes. Light before edge work covers seams. The order is: clean plate → edge → color match → light → output.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Step</th><th>Check</th><th>Failure signal</th></tr></thead><tbody>
@@ -69,15 +167,15 @@
 <section><h2 id="section-4">On set</h2><p>Use four layers: background, character, foreground, and light. Grade each separately and keep shadows off the character layer.</p></section>
 <section><h2 id="section-5">Do this</h2><p>2D compositing separates background, character, foreground, and light; one flattened image means redrawing everything for one change.</p><ol><li>Use four layers: background, character, foreground, light effect.</li><li>Grade each layer separately and keep shadows off the character layer.</li><li>Composite position first, then light and shadow.</li></ol></section>
 <section><h2 id="section-6">Avoid</h2><p>Do not draw everything on one layer; one change forces a full redraw.</p></section>
-<section><h2 id="section-7">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Background, character, foreground, and light are separate layers with clear structure.</li><li><strong>2.</strong> Shadows live on their own layer, not baked into the character.</li><li><strong>3.</strong> Changing an action moves only the character layer; background and light stay.</li></ul></section>
-<section><h2 id="section-8">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Background, character, foreground, and light a…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadows live on their own layer, not baked int…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything on one layer; one change forces a full redraw.</li></ul></section>
-<section><h2 id="section-9">Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Grade each layer separately and keep shadows off”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2 id="section-10">Check</h2>
+<section><h2 id="section-12">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> Background, character, foreground, and light are separate layers with clear structure.</li><li><strong>2.</strong> Shadows live on their own layer, not baked into the character.</li><li><strong>3.</strong> Changing an action moves only the character layer; background and light stay.</li></ul></section>
+<section><h2 id="section-13">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“Background, character, foreground, and light a…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Shadows live on their own layer, not baked int…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not draw everything on one layer; one change forces a full redraw.</li></ul></section>
+<section><h2 id="section-14">Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Grade each layer separately and keep shadows off”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
+<h2 id="section-15">Check</h2>
 <ul><li>Background, character, foreground, and light are separate layers with clear structure.</li><li>Shadows live on their own layer, not baked into the character.</li><li>Changing an action moves only the character layer; background and light stay.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/2d-compositing-en.svg" alt="Editorial cover for 2D Compositing: Separate Background, Character, Light" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / ANIMATION</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/2d-compositing-steps.svg" alt="Structure diagram for 2D Compositing: Separate Background, Character, Light." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Use four layers: background, character, foreground, light effect.” and “Grade each layer separately and keep shadows off”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
 
 
 <aside class="article-credit">
-<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-26</span></div>
+<div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
 <div><b>Author</b><p><a href="https://tvcn.org/en/about/#desk-animation">TVCN Animation Desk</a></p></div>
 <div><b>Review</b><p>Windows 11 + Chrome; checked against public references and the field handbook; no frame-by-frame measurement is claimed.</p></div>
@@ -87,7 +185,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-11">References and further reading</h2>
+<h2 id="section-16">References and further reading</h2>
 <ul>
 <li>[S63] <a href="https://docs.toonboom.com/">Toon Boom: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “2D compositing aligns line and color first” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “2D compositing: fix edges, then color, then light” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
