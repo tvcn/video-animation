@@ -75,7 +75,7 @@
 <tr><td>Assets and plug-ins</td><td>External file list, linked libraries, plug-ins and scripts in the scene</td><td>Assuming dependencies are complete because the original artist can open the file</td></tr>
 <tr><td>Approved asset versions</td><td>Asset register or shot-to-asset map</td><td>Using a newer asset with the same name but no approval</td></tr>
 <tr><td>Review device</td><td>Actual delivery and review device; record display, player and colour mode</td><td>Judging only on the artist's workstation</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 <p>Version conditions must be repeatable. Write Blender 5.3 on Windows with Cycles CPU, not new Blender. For 2D, record the exact Toon Boom Harmony version and render module. The official manual explains that external images and linked files are located through paths; when a main file moves, its dependencies must move with it or the relative paths must be remapped. [S62] Menus and export options vary by release, so use the documentation for the locked version. [S63]</p>
 
 <h2 id="order">Check order: six gates</h2>
@@ -142,7 +142,7 @@
 <tr><td>5. Check the camera</td><td>Compare burned-in start, middle and end frames with the layout and camera path</td><td>Composition matches the approved version; frame rate and range are unchanged</td></tr>
 <tr><td>6. Render tests</td><td>Render frames 1, 144 and 288 with the agreed colour settings</td><td>All three files are locatable; the corrected frame 144 passes retest</td></tr>
 <tr><td>7. Record delivery</td><td>Ask another checker to reopen and follow the record</td><td>The 288-frame range, dependency list, fixes and output preset are complete</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 <p>Final decision: freeze v012 only after dependencies, rig, camera, test renders and recipient reproduction all pass. A change to the application patch, approved asset or output colour space requires affected gates to run again, even if the image looks similar.</p>
 
 <h2 id="decisions">Decision table</h2>
@@ -153,7 +153,7 @@
 <tr><td>The camera differs from layout</td><td>Restore the approved camera</td><td>Submit a change request and update the shot list after approval</td><td>Compare numbered start, middle and end frames</td></tr>
 <tr><td>The render passes but shifts colour in compositing</td><td>Align colour spaces and display-transform interpretation</td><td>Output an agreed proxy format for an isolated test</td><td>Compare the same frame under the same conditions at both ends</td></tr>
 <tr><td>The final file is a few frames short</td><td>Check frame range and footage interpretation</td><td>Re-export and inspect the first and last frames</td><td>Compare burn-ins, total frames and playback duration</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 
 <h2 id="failures">Failures, causes and fixes</h2>
 <div class="table-scroll"><table class="data-table"><thead><tr><th>Symptom</th><th>Actual cause</th><th>Fix</th></tr></thead><tbody>
@@ -164,7 +164,7 @@
 <tr><td>Test frames pass but the final composite flickers</td><td>Sampling, caches or footage interpretation changes at final output</td><td>Rerender a small problem section with final settings, verify cache versions and frame rate, then expand</td></tr>
 <tr><td>The duration is correct but the image is offset</td><td>Compositing interprets 24 fps material as 25 fps, or the layer start is misaligned</td><td>Correct footage interpretation and layer start; verify with first and last frame burn-ins, not duration alone</td></tr>
 <tr><td>The artist fixed it but the recipient cannot open it</td><td>The fix exists only in memory or an autosave, not in the delivery package</td><td>Save an explicit new version, refresh the manifest and reopen the delivery copy</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 
 <h2 id="delivery">Delivery record</h2>
 <p>A delivery record must answer who checked which version, which frames were checked, what failed, what changed and who retested it. A chat thread is not sufficient evidence.</p>
@@ -175,7 +175,7 @@
 <tr><td>Issue and fix</td><td>Frame, symptom, cause, fixed version and retest result</td><td>f144 shoulder intersection, rig fix, 24 adjacent frames retested</td></tr>
 <tr><td>Acceptance</td><td>Checker, date, conditions and unresolved items</td><td>Second checker reopened from a clean directory; no blocking items</td></tr>
 <tr><td>Delivery</td><td>Manifest, checksums, frozen version and location</td><td>Manifest matches every package file; v012 frozen</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 
 <h2 id="acceptance">Acceptance checklist</h2>
 <ul>

@@ -67,7 +67,7 @@
 <p>The task is to make a walk unit with clear support, vertical weight shift and a seamless loop, while leaving reusable records of poses, frame numbers, foot positions and layers. Start with contact, down, passing and up poses to establish support and balance for each step. Lock the support foot in world space, add inbetweens, then offset the arms, head and cloth.</p>
 <p>Do not begin with evenly spaced inbetweens. If the four poses cannot carry weight, more drawings only make the slide more even. A loop is not made by forcing identical first and last pictures; the final velocity, pelvis height, foot contact and layer lag must flow into the first frame.</p>
 <h2 id="section-3">When to use it</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Input or condition</th>
@@ -117,7 +117,7 @@
 <td>Judging only enlarged keyframes on the author's workstation</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>This workflow suits 2D or rigged character animation with a basic character design and frame-by-frame playback. The animator needs visible frame numbers, guide overlays, layer duplication and loop export. It does not cover grabs, runs, complex terrain or clinical gait analysis; those need different contact models and references.</p>
 <h2 id="section-4">How to do it</h2>
 <h3>1. Define the cycle unit and spatial reference</h3>
@@ -164,7 +164,7 @@
 <h2 id="section-5">Worked example</h2>
 <p>Exercise disclosure: the poses, coordinates and frame numbers below demonstrate the method. They are not performer gait data, motion capture or a client shot.</p>
 <p>Conditions: side-view character walk at 24 fps, with 32 frames for one left-right gait at 1920 × 1080. The camera is locked and the ground uses world coordinates. The character travels 160 units per complete cycle and has an 80-unit foot length. Left contact is f1, left down f5, passing f9 and up f13; right contact is f17, right down f21, passing f25 and up f29. During playback f33 returns to the same relative pose as f1 but is not exported as a duplicate frame.</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Step</th>
@@ -209,10 +209,10 @@
 <td>Seam velocity and pelvis height connect; duration is about 1.333 seconds</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Final decision: do not add cloth and hair until the eight keys pass support and balance review. A larger stride or a run changes step length, support intervals, four-pose timing and total frames. Playback speed alone cannot repair sliding.</p>
 <h2 id="section-6">Decision table</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Situation</th>
@@ -271,9 +271,9 @@
 <td>Play the cloth layer with the body hidden</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-7">Failures and fixes</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Symptom</th>
@@ -323,7 +323,7 @@
 <td>Keep 32 frames, reinterpret at 24 fps and verify endpoint timestamps</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-8">Acceptance checklist</h2>
 <ul>
 <li>[ ] Cycle unit, walk purpose and in-place or forward-travel method are stated.</li>

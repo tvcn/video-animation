@@ -67,7 +67,7 @@
 <p>任务是把一个 3D 镜头从时间与构图草案推进到可复现的最终输出，并让下一位制作者知道当前版本、依赖和未解决问题。结论是：先锁软件、镜头规格和输出条件，再按 blockout、layout、资产与绑定、animation、灯光与渲染五道门推进。每道门只接受明确的交接物，不接受“看起来差不多”。</p>
 <p>判断顺序是先时间与构图，再资产与动作，最后灯光与图像。任何一门失败，都回到最早出错的门，只改一个变量并复测受影响范围。最终交付不是一段孤立视频，而是镜头文件或缓存、依赖清单、渲染记录、失败修复记录和验收结果的组合。</p>
 <h2 id="section-3">适用条件</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>输入/条件</th>
@@ -112,7 +112,7 @@
 <td>原作者机器能打开，就认为交付完整</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>适合有明确镜头号、下游合成或剪辑环节的三维角色、道具和场景制作。执行者需要能打开场景、播放时间线、渲染测试帧、读取依赖路径并保存新版本。个人单帧练习可以简化记录，但不能省略时间和构图验收；实时引擎、虚拟制作或程序化资产还需要各自的管线规范。</p>
 <h2 id="section-4">怎么做</h2>
 <h3>1. 先锁条件，建立可回退基线</h3>
@@ -166,7 +166,7 @@
 <h2 id="section-5">五段管线，每段都有交接物</h2>
 <h3>三维管线：从 block 到 comp</h3>
 <p>“五段”指 blockout、layout、资产与绑定、animation、灯光与渲染。条件锁定在五段之前，comp 与输出验收在五段之后。每段交接都要能回答四件事：哪个镜头、哪个版本、由谁检查、下一步依赖什么。</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>阶段</th>
@@ -207,12 +207,12 @@
 <td>灯光、采样或输出条件</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>先列交接物，再安排制作顺序，可以避免“每个人都在动，但没有人知道镜头卡在哪一门”。</p>
 <h2 id="section-6">完整例子</h2>
 <p>演练说明：以下镜头、版本、帧号和设置用于演示方法，不是客户案例，也不是渲染速度或软件性能实测。</p>
 <p>条件：镜头 SH014，角色把桌上卡片推到右侧并停住；4 秒，24 fps，总帧数 96，1920 × 1080；侧视固定机位；演练环境写为 Blender 4.2 LTS、Cycles CPU，输出给 After Effects 的 EXR 序列。卡片接触桌沿安排在 f48，结束停在 f96。</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>步骤</th>
@@ -257,10 +257,10 @@
 <td>检查 24 帧片段、尺寸、通道和首末帧解释</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>最终决定：只有绑定、动作、灯光测试帧和短片段全部通过，才把 SH014 的 v004 标记为可交付。若 f48 接触提前或桌沿位置改变，先回 layout 和 animation；若只是最终采样提高导致噪点变化，回渲染设置，不改动画。</p>
 <h2 id="section-7">决策表</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>现场情况</th>
@@ -319,9 +319,9 @@
 <td>记录修复版本和复测范围</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-8">失败与修复</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>现象</th>
@@ -371,7 +371,7 @@
 <td>停止提采样，回到 layout 恢复批准机位并重做测试帧</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-9">验收清单</h2>
 <ul>
 <li>[ ] 镜头号、批准版本、帧率、帧范围、分辨率和输出格式均有记录。</li>

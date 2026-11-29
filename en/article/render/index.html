@@ -62,7 +62,7 @@
 <tr><td>Bounces</td><td>3–4, by scene complexity</td><td>Crushed or washed shadows</td></tr>
 <tr><td>Denoise</td><td>Last, preserve detail</td><td>Plastic skin, lost texture</td></tr>
 <tr><td>Output</td><td>Multi-channel EXR</td><td>No separate light control in post</td></tr>
-</tbody></table></div>
+</tbody></table></div></div>
 <h3>Project-level checks</h3>
 <ol><li>Render a 50% test first to confirm composition, materials and light. Do not wait for 4K to discover a problem.</li><li>Double samples; noise should drop clearly. If it does not, the problem is lighting or materials, not samples.</li><li>Save before/after denoise and compare pores, cloth and hair. If detail disappears, lower the strength.</li><li>Output EXR with Beauty, Light, Reflection and Depth. Keep an adjustable version, not only the MP4.</li></ol>
 <p>When the farm is queued, submit a low-sample preview to hold the shot, then render final. Do not use final settings as a test.</p></section>

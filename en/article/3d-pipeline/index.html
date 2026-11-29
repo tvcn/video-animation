@@ -67,7 +67,7 @@
 <p>The task is to move one 3D shot from a timing and composition draft to reproducible final output while leaving the next artist the current version, dependencies and unresolved issues. Lock software, shot specifications and output conditions first. Then pass five gates: blockout, layout, assets and rigging, animation, and lighting and render. Each gate accepts an explicit handoff, not a general sense that the shot looks close.</p>
 <p>Judge timing and composition before assets and motion, then lighting and image quality. A failure returns to the earliest affected gate, changes one variable and retests the affected range. Delivery is not an isolated movie file: it combines the shot file or cache, dependency list, render record, fix record and acceptance result.</p>
 <h2 id="section-3">When to use it</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Input or condition</th>
@@ -112,7 +112,7 @@
 <td>Assuming the original artist can open it, so the package is complete</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Use this workflow for 3D characters, props and sets with a shot ID and a downstream compositing or editing stage. The artist must be able to open the scene, play the timeline, render test frames, inspect dependency paths and save versions. A personal still exercise can simplify records but cannot omit timing and composition review. Real-time engines, virtual production and procedural assets need additional pipeline checks.</p>
 <h2 id="section-4">How to do it</h2>
 <h3>1. Lock conditions and create a rollback baseline</h3>
@@ -166,7 +166,7 @@
 <h2 id="section-5">Five stages, each with a handoff</h2>
 <h3>3D pipeline: blockout to comp</h3>
 <p>The five stages are blockout, layout, assets and rigging, animation, and lighting and render. Condition locking happens before them; compositing and output acceptance happen after them. Every handoff answers four questions: which shot, which version, who checked it and what the next stage depends on.</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Stage</th>
@@ -207,12 +207,12 @@
 <td>Lighting, sampling or output conditions</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Listing handoffs before scheduling production prevents a team from moving files while no one knows which gate the shot has actually passed.</p>
 <h2 id="section-6">Worked example</h2>
 <p>Exercise disclosure: the shot, versions, frame numbers and settings below demonstrate the method. They are not a client case, render-speed result or software benchmark.</p>
 <p>Conditions: shot SH014 shows a character pushing a card across a table to the right and stopping; 4 seconds, 24 fps, 96 frames, 1920 × 1080; locked side-view camera. The exercise environment is written as Blender 4.2 LTS with Cycles CPU, delivering an EXR sequence to After Effects. Card contact with the table edge occurs at f48 and the card stops at f96.</p>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Step</th>
@@ -257,10 +257,10 @@
 <td>Check the 24-frame section, dimensions, passes and endpoint interpretation</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <p>Final decision: mark SH014 v004 deliverable only after rig, action, lighting tests and the short output all pass. If contact at f48 moves earlier or the table edge changes, return to layout and animation. If higher final sampling changes only noise, return to render settings rather than changing the animation.</p>
 <h2 id="section-7">Decision table</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Situation</th>
@@ -319,9 +319,9 @@
 <td>Record fixed version and retest range</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-8">Failures and fixes</h2>
-<table>
+<div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th>Symptom</th>
@@ -371,7 +371,7 @@
 <td>Stop raising samples, restore the approved camera in layout and rerender tests</td>
 </tr>
 </tbody>
-</table>
+</table></div>
 <h2 id="section-9">Acceptance checklist</h2>
 <ul>
 <li>[ ] Shot ID, approved version, frame rate, range, resolution and output format are recorded.</li>
