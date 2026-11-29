@@ -51,20 +51,26 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
   <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>动效系统：从一条线到一套语法</span></div>
-  <header class="article-hero"><p class="eyebrow">动画 / 动效</p><h1>动效系统：从一条线到一套语法</h1><p class="article-deck">动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法；一条线只讲一件事。</p><div class="article-meta"><span>7 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">先看结论</a></li><li><a href="#section-2">适用条件</a></li><li><a href="#section-3">完整例子</a></li><li><a href="#section-4">决策表</a></li><li><a href="#section-5">可复用产出</a></li><li><a href="#section-1">现场</a></li><li><a href="#section-2">判断</a></li><li><a href="#section-3">怎么做</a></li><li><a href="#section-4">失败</a></li><li><a href="#section-5">边界</a></li><li><a href="#section-6">验收</a></li><li><a href="#section-12">深读</a></li><li><a href="#section-13">参考与延伸阅读</a></li><li><a href="#section-14">相关内容</a></li></ol></nav>
+  <header class="article-hero"><p class="eyebrow">动画 / 动效</p><h1>动效系统：从一条线到一套语法</h1><p class="article-deck">动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法；一条线只讲一件事。</p><div class="article-meta"><span>7 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#diagram">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">深读</a></li><li><a href="#section-11">参考与延伸阅读</a></li><li><a href="#section-12">相关内容</a></li></ol></nav>
   <article class="article-body"><p>信息动效最常见的失败，是每个元素都在动：标题飞入、图标旋转、数字跳动、背景粒子飘。观众看见很多动作，却不知道先看哪一个。动效不是装饰，是注意力的排序。</p>
+<!-- DIAGRAM_START -->
+<h2 id="diagram">图解</h2>
+<figure class="diagram" data-media-id="deep-motion-graphics-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-motion-graphics.svg" alt="看“层级、路径、时间、停顿”四层；如果所有元素同时动、同时停，观众只会记住热闹，不会记住信息。">
+  <figcaption>看“层级、路径、时间、停顿”四层；如果所有元素同时动、同时停，观众只会记住热闹，不会记住信息。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
-
-<h2 id="section-1">先看结论</h2>
-<p>任务：把「动效系统：从一条线到一套语法」转成一次可执行的工作判断，而不是停留在参数或名词。</p>
-<p>结论：动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法；一条线只讲一件事。 先看它解决什么问题，再按步骤复现一次，最后用验收清单判断是否可用。</p>
-<h2 id="section-2">适用条件</h2>
+<h2 id="section-2">先看结论</h2>
+<p>任务：这套语法适合信息图、数据解释、产品说明</p>
+<p>结论：动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法；一条线只讲一件事。</p>
+<h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>输入/条件</th>
-<th>从哪里确认</th>
-<th>不适用或常见错误</th>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
 </tr>
 </thead>
 <tbody>
@@ -85,81 +91,90 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-3">完整例子</h2>
-<p>条件：TVCN 教学复盘，用现有材料复现一次判断；不是实验室测试，也不是厂商宣称。</p>
+<p>这套语法适合信息图、数据解释、产品说明；不适合叙事片头、MV 或实验影像，那些类型需要冲突和意外。动效也不能替代平面设计：层级不清，动得再好也只是把混乱加速。先做一张静态版，静态能读，动态才有意义。</p>
+
+<h2 id="section-4">怎么做</h2>
+<p>一条 30 秒数据解释片，要讲三个数字：增长 40%、成本下降 18%、用户停留 2 分钟。设计师给三个数字都加了弹跳、旋转和粒子；客户觉得“很有科技感”。粗剪放给五个人看，三个人只记住了 40%，没人记得另外两个数字。</p>
+
+<ol><li>先写信息层级：观众第一眼、第二眼、第三眼各看什么；用一句话写，不用分镜。</li><li>给每条信息一条主运动：出现、移动、落定；不要同时加旋转、缩放、变色。</li><li>用同一组缓动：入场用 ease-out，移动用 ease-in-out，落定用轻微回弹；全片不超过三种。</li><li>在落定后留 0.5–1 秒停顿；停顿不是空帧，是让观众读完。</li><li>做成系统：颜色、线宽、圆角、间距、节奏各定一个规则；下一张图直接套，不重新发明。</li></ol>
+
+<h2 id="section-5">完整例子</h2>
+<p>条件：动效不是让每条线都动</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>步骤</th>
-<th>操作</th>
-<th>可观察结果</th>
+<th scope="col">步骤</th>
+<th scope="col">操作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>先写信息层级：观众第一眼、第二眼、第三眼各看什么；用一句话写，不用分镜</td>
-<td>能复述动作并指出判断依据</td>
+<td>一条线只讲一件事： 主运动只有一个方向</td>
 </tr>
 <tr>
 <td>2</td>
 <td>给每条信息一条主运动：出现、移动、落定；不要同时加旋转、缩放、变色</td>
-<td>能复述动作并指出判断依据</td>
+<td>运动方向一致： 所有元素从左到右或从下到上</td>
 </tr>
 <tr>
 <td>3</td>
 <td>用同一组缓动：入场用 ease-out，移动用 ease-in-out，落定用轻微回弹；全片不超过三种</td>
-<td>能复述动作并指出判断依据</td>
+<td>停得够久： 数字落定后至少留 0.5 秒</td>
 </tr>
 <tr>
 <td>4</td>
 <td>在落定后留 0.5–1 秒停顿；停顿不是空帧，是让观众读完</td>
-<td>能复述动作并指出判断依据</td>
+<td>缓动统一： 同一条片用同一组缓动</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">决策表</h2>
+<h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现场情况</th>
-<th>优先动作</th>
-<th>替代动作</th>
-<th>验证方法</th>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>结论适用范围不清</td>
-<td>回到来源块核对适用边界</td>
-<td>只引用可确认的部分</td>
-<td>能说出结论的适用范围</td>
+<td>这套语法适合信息图、数据解释、产品说明</td>
+<td>先写信息层级：观众第一眼、第二眼、第三眼各看什么</td>
+<td>给每条信息一条主运动：出现、移动、落定</td>
+<td>一条线只讲一件事： 主运动只有一个方向</td>
 </tr>
 <tr>
-<td>现场条件变化时</td>
-<td>停止类比，先确认设备与场景</td>
-<td>换一个更小的观察点</td>
-<td>现象可以被第二个人复述</td>
+<td>这套语法适合信息图、数据解释、产品说明</td>
+<td>用同一组缓动：入场用 ease-out</td>
+<td>全屏都在动： 背景粒子、标题、数字、图标同时动</td>
+<td>运动方向一致： 所有元素从左到右或从下到上</td>
 </tr>
 <tr>
-<td>关键判据无法复现</td>
-<td>本页步骤与现场不一致</td>
-<td>降低一档配置重测</td>
-<td>验收清单逐条通过</td>
+<td>动效不是让每条线都动</td>
+<td>这套语法适合信息图、数据解释、产品说明</td>
+<td>字和图形同时动： 观众读字时图形在抢，读完字图形已经走了</td>
+<td>停得够久： 数字落定后至少留 0.5 秒</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-5">可复用产出</h2>
+<h2 id="section-7">失败与修复</h2>
+<ul><li><strong>全屏都在动：</strong>背景粒子、标题、数字、图标同时动，观众不知道看哪。</li><li><strong>每条线不同缓动：</strong>有的弹、有的滑、有的闪，像五个设计师各做各的。</li><li><strong>字和图形同时动：</strong>观众读字时图形在抢，读完字图形已经走了。</li></ul>
+
+<h2 id="section-8">可复用产出</h2>
 <p><a href="../../assets/templates/deep-motion-graphics-record.zh.md" download>下载动效系统：从一条线到一套语法工作记录模板（Markdown）</a></p>
 <p>模板含条件表、步骤记录、失败归因与验收栏；只记录可观察事实，不用参数或风格标签代替判断。</p>
-<section><h2 id="section-1">现场</h2><p>一条 30 秒数据解释片，要讲三个数字：增长 40%、成本下降 18%、用户停留 2 分钟。设计师给三个数字都加了弹跳、旋转和粒子；客户觉得“很有科技感”。粗剪放给五个人看，三个人只记住了 40%，没人记得另外两个数字。</p></section>
-<section><h2 id="section-2">判断</h2><ul><li><strong>一条线只讲一件事：</strong>主运动只有一个方向；出现第二条同等强度的运动，注意力就分叉。</li><li><strong>运动方向一致：</strong>所有元素从左到右或从下到上；方向相反，观众会以为发生冲突。</li><li><strong>停得够久：</strong>数字落定后至少留 0.5 秒；没有停顿，观众读不完。</li><li><strong>缓动统一：</strong>同一条片用同一组缓动；每条线不同，画面会显得散。</li></ul></section>
-<section><h2 id="section-3">怎么做</h2><ol><li>先写信息层级：观众第一眼、第二眼、第三眼各看什么；用一句话写，不用分镜。</li><li>给每条信息一条主运动：出现、移动、落定；不要同时加旋转、缩放、变色。</li><li>用同一组缓动：入场用 ease-out，移动用 ease-in-out，落定用轻微回弹；全片不超过三种。</li><li>在落定后留 0.5–1 秒停顿；停顿不是空帧，是让观众读完。</li><li>做成系统：颜色、线宽、圆角、间距、节奏各定一个规则；下一张图直接套，不重新发明。</li></ol></section>
-<section><h2 id="section-4">失败</h2><ul><li><strong>全屏都在动：</strong>背景粒子、标题、数字、图标同时动，观众不知道看哪。</li><li><strong>每条线不同缓动：</strong>有的弹、有的滑、有的闪，像五个设计师各做各的。</li><li><strong>字和图形同时动：</strong>观众读字时图形在抢，读完字图形已经走了。</li></ul></section>
-<section><h2 id="section-5">边界</h2><p>这套语法适合信息图、数据解释、产品说明；不适合叙事片头、MV 或实验影像，那些类型需要冲突和意外。动效也不能替代平面设计：层级不清，动得再好也只是把混乱加速。先做一张静态版，静态能读，动态才有意义。</p></section>
-<section><h2 id="section-6">验收</h2><ul><li>静音看一遍，能说出第一、第二、第三眼各看什么。</li><li>全片不超过三种缓动，方向一致。</li><li>每个数字落定后至少 0.5 秒停顿。</li><li>把最后一帧截成静态图，信息仍然成立。</li></ul></section>
+<h2 id="section-9">验收</h2>
+<ul><li><strong>一条线只讲一件事：</strong>主运动只有一个方向；出现第二条同等强度的运动，注意力就分叉。</li><li><strong>运动方向一致：</strong>所有元素从左到右或从下到上；方向相反，观众会以为发生冲突。</li><li><strong>停得够久：</strong>数字落定后至少留 0.5 秒；没有停顿，观众读不完。</li><li><strong>缓动统一：</strong>同一条片用同一组缓动；每条线不同，画面会显得散。</li></ul>
+
+<ul><li>静音看一遍，能说出第一、第二、第三眼各看什么。</li><li>全片不超过三种缓动，方向一致。</li><li>每个数字落定后至少 0.5 秒停顿。</li><li>把最后一帧截成静态图，信息仍然成立。</li></ul>
+
 <!-- DEEP_DIVE_START -->
-<h2 id="section-12">深读</h2>
+<h2 id="section-10">深读</h2>
 <p><strong>约 8 分钟。</strong> 下面把同一套判断放进两个不同条件，再看一个反例和一个可复用模型；不是重复前文，而是决定什么时候该换做法。</p>
 <h3>条件 A：数据/信息图</h3>
 <p>数据动效的第一任务是“可读”，第二才是“好看”。数字不要从 0 滚到目标值，除非滚动本身是信息；多数时候，数字直接落定，配一个短促的 scale，观众更快读到。比较关系用位置，不用颜色：两根柱子一高一低，比红蓝更直接。</p>
@@ -173,21 +188,21 @@
 <h3>可复用模型</h3>
 <p><strong>层级 → 路径 → 时间 → 停顿。</strong> 层级决定观众先看什么；路径决定运动是否可信；时间决定动作多快；停顿决定信息是否被读完。四层都定好，再谈风格；风格是第四层之后的事。</p>
 <p>做一套 5 页的动效规范：主色、辅色、线宽、圆角、三种缓动、两种停顿。下一张图直接套规范，不重新调；规范越简单，系统越稳。</p>
-<!-- DEEP_DIVE_END -->
-<p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="diagram" data-image-nature="editorial-illustration">
-  <img src="../../assets/notes/deep-motion-graphics.svg" alt="看“层级、路径、时间、停顿”四层；如果所有元素同时动、同时停，观众只会记住热闹，不会记住信息。">
-  <figcaption>看“层级、路径、时间、停顿”四层；如果所有元素同时动、同时停，观众只会记住热闹，不会记住信息。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span></figcaption>
-</figure>
+<!-- DEEP_DIVE_END --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
-<h2 id="section-13">参考与延伸阅读</h2>
+<h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe：After Effects 用户指南</a> — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。</li>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender Foundation：Blender 官方手册</a> — 2026-11-26 访问。用于核对“边界”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。</li>
 </ul></aside>
-<div class="related"><h2 id="section-14">相关内容</h2><ul><li><a href="../../article/mg-infographic/">信息动画：一条线只讲一件事</a></li><li><a href="../../article/mg-rhythm/">动效节奏：音乐点与帧</a></li><li><a href="https://post.tvcn.org/article/title-design/">片头字：先读清，再谈酷</a></li></ul></div>
-</div>
+<div class="related"><h2 id="section-12">相关内容</h2><ul><li><a href="../../article/mg-infographic/">信息动画：一条线只讲一件事</a></li><li><a href="../../article/mg-rhythm/">动效节奏：音乐点与帧</a></li><li><a href="https://post.tvcn.org/article/title-design/">片头字：先读清，再谈酷</a></li></ul></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/deep-animation-qc/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a href="../../article/deep-animation-acting/">下一篇 →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -199,5 +214,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

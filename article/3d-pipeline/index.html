@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>3D 动画管线：从 blockout 到渲染</span></div>
-    <header class="article-hero"><p class="eyebrow">动画 / 3D</p><h1>3D 动画管线：从 blockout 到渲染</h1><p class="article-deck">用五道交接门控制一个 3D 镜头：先锁版本与输出，再按 blockout、layout、资产与绑定、animation、灯光与渲染逐段验收；附 96 帧构造例子、决策表与可下载记录表。</p><div class="article-meta"><span>2 分钟速读 + 13 分钟深读 · 中级</span><span>TVCN 动画组</span><span>编辑 2026-11</span><span class="deep-badge">DEEP / 7 MIN</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">任务与结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">五段管线，每段都有交接物</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">继续往下：给已经在拍的人</a></li><li><a href="#section-13">参考与延伸阅读</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">动画 / 3D</p><h1>3D 动画管线：从 blockout 到渲染</h1><p class="article-deck">用五道交接门控制一个 3D 镜头：先锁版本与输出，再按 blockout、layout、资产与绑定、animation、灯光与渲染逐段验收；附 96 帧构造例子、决策表与可下载记录表。</p><div class="article-meta"><span>2 分钟速读 + 13 分钟深读 · 中级</span><span>TVCN 动画组</span><span>最后核对 2026-11-20</span><span class="deep-badge">DEEP / 7 MIN</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">任务与结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">五段管线，每段都有交接物</a></li><li><a href="#section-6">完整例子</a></li><li><a href="#section-7">决策表</a></li><li><a href="#section-8">失败与修复</a></li><li><a href="#section-9">验收清单</a></li><li><a href="#section-10">可复用产出</a></li><li><a href="#section-11">边界</a></li><li><a href="#section-12">继续往下：给已经在拍的人</a></li><li><a href="#section-13">参考与延伸阅读</a></li></ol></nav>
     
     
     <article class="article-body"><!-- DEEP_DIVE_START -->
@@ -70,9 +70,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>输入/条件</th>
-<th>从哪里确认</th>
-<th>不适用或常见错误</th>
+<th scope="col">输入/条件</th>
+<th scope="col">从哪里确认</th>
+<th scope="col">不适用或常见错误</th>
 </tr>
 </thead>
 <tbody>
@@ -169,10 +169,10 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>阶段</th>
-<th>必须留下</th>
-<th>进入下一门的条件</th>
-<th>回退位置</th>
+<th scope="col">阶段</th>
+<th scope="col">必须留下</th>
+<th scope="col">进入下一门的条件</th>
+<th scope="col">回退位置</th>
 </tr>
 </thead>
 <tbody>
@@ -215,9 +215,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>步骤</th>
-<th>计算或操作</th>
-<th>结果</th>
+<th scope="col">步骤</th>
+<th scope="col">计算或操作</th>
+<th scope="col">结果</th>
 </tr>
 </thead>
 <tbody>
@@ -263,10 +263,10 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现场情况</th>
-<th>优先动作</th>
-<th>替代动作</th>
-<th>验证方法</th>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">替代动作</th>
+<th scope="col">验证方法</th>
 </tr>
 </thead>
 <tbody>
@@ -324,9 +324,9 @@
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>现象</th>
-<th>真正原因</th>
-<th>修复动作</th>
+<th scope="col">现象</th>
+<th scope="col">真正原因</th>
+<th scope="col">修复动作</th>
 </tr>
 </thead>
 <tbody>
@@ -424,7 +424,11 @@
 <p>方法说明：五道门、交接物和记录字段是 TVCN 的可复用构造演练，未统计客户项目或渲染次数。帧数由算术得出，设置与文件名仅作示例；实际项目必须重新记录版本、依赖、问题和复测结果。</p><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="/article/animatic-pipeline/">Animatic：配音、定时、改镜头 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/animation-case/">短片复盘：从分镜到成片 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/documentary-template/">纪录模板：一个人、一件事、一个变化 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/stop-motion"><span class="mono">上一篇</span>定格动画：一张一张拍</a><a href="/article/animation-timing"><span class="mono">下一篇</span>动画的时间感：两张原画之间，决定重量</a></nav>
-  </div>
+  </div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/stop-motion/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a href="../../article/animation-timing/">下一篇 →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -436,5 +440,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

@@ -51,21 +51,42 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Motion Typography: Read, Then Move</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / Motion graphics</p><h1>Motion Typography: Read, Then Move</h1><p class="article-deck">Type must read at rest before it moves; reading while moving cuts comprehension in half.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Start with the answer</a></li><li><a href="#section-2">Conditions</a></li><li><a href="#section-3">Worked example</a></li><li><a href="#section-4">Decision table</a></li><li><a href="#section-5">Reusable output</a></li><li><a href="#section-1">Type animation is readable before beautiful</a></li><li><a href="#section-2">Limits</a></li><li><a href="#section-3">MG typography: grid first, animation second</a></li><li><a href="#section-4">On set</a></li><li><a href="#section-5">Do this</a></li><li><a href="#section-6">Avoid</a></li><li><a href="#section-12">Judge</a></li><li><a href="#section-13">Failures</a></li><li><a href="#section-14">Extend</a></li><li><a href="#section-15">Check</a></li><li><a href="#section-16">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / Motion graphics</p><h1>Motion Typography: Read, Then Move</h1><p class="article-deck">Type must read at rest before it moves; reading while moving cuts comprehension in half.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>The usual mistake is every letter flying, spinning and morphing while nobody finishes reading. Give the line enough hold time, then animate the entrance: under 0.3 seconds in, at least 1.5 seconds hold.</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">Diagram</h2>
+<figure data-media-id="mg-typography-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/mg-typography-en.svg" alt="Structure diagram for Motion Typography: Read, Then Move.">
+  <figcaption>Watch “Make a static version and check it at” and “Animate a six-frame entrance using only position and”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
 
+<h2 id="section-2">Start with the answer</h2>
+<p>Task：One move per line: fade, rise or mask, not three…</p>
+<p>Conclusion：Type must read at rest before it moves; reading while moving cuts comprehension in half.</p>
+<p><strong>Type animation is readable before beautiful</strong></p>
+<p>One move per line: fade, rise or mask, not three at once.</p>
 
-<h2 id="section-1">Start with the answer</h2>
-<p>Task: turn Motion Typography: Read, Then Move into one executable work judgement instead of staying at the level of specs or labels.</p>
-<p>Conclusion: Type must read at rest before it moves; reading while moving cuts comprehension in half. See the problem it solves, reproduce it once with the steps, then use the checklist to decide whether it works.</p>
-<h2 id="section-2">Conditions</h2>
+<p><strong>MG typography: grid first, animation second</strong></p>
+<p>Type animation looks messy not because of the animation, but because there is no grid. Set baseline, tracking and safe area first, then move the type. Without a grid, more motion means more mess.</p>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Define first</th><th scope="col">Value</th><th scope="col">Purpose</th></tr></thead><tbody>
+<tr><td>Baseline grid</td><td>Divide frame height into 8–12 rows</td><td>Align multiple lines</td></tr>
+<tr><td>Tracking</td><td>Chinese 0, English -2% to +2%</td><td>Avoid loose or cramped lines</td></tr>
+<tr><td>Safe area</td><td>12% top and bottom on vertical</td><td>Platform UI does not cover text</td></tr>
+<tr><td>Weights</td><td>Two maximum</td><td>Clear hierarchy</td></tr>
+</tbody></table></div></div>
+<h3>Project-level checks</h3>
+<ol><li>Check the font license for commercial use. Display and body fonts are licensed separately; “downloadable” is not “usable.”</li><li>Use two or three motions only: position, mask, weight change. Do not fly every letter.</li><li>In mixed Chinese/English, set English at 80–90% of the Chinese size on the same baseline.</li><li>Review at phone size; minimum type is 24px at 1080 width.</li></ol>
+<p>If the client asks for “all the type to move,” cut a five-second sample first. Too much motion eats the message.</p>
+
+<h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Input or condition</th>
-<th>Where to confirm</th>
-<th>Not applicable / common error</th>
+<th scope="col">Input or condition</th>
+<th scope="col">Where to confirm</th>
+<th scope="col">Not applicable / common error</th>
 </tr>
 </thead>
 <tbody>
@@ -86,95 +107,96 @@
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-3">Worked example</h2>
-<p>Conditions: a TVCN teaching exercise reproducing one judgement with available material. Not a lab test and not a vendor claim.</p>
+<p>Type is not decoration. Readability first: contrast, size, leading. Use display faces for titles, not long sentences.</p>
+
+<h2 id="section-4">Do this</h2>
+<p>Make a still version that reads at phone width. Then animate six frames of entrance using position and opacity only; do not rotate, scale, and glow at once.</p>
+
+<p>Motion typography must read at rest before it moves; reading while moving cuts speed in half.</p>
+<ol><li>Make a static version and check it at phone width.</li><li>Animate a six-frame entrance using only position and opacity.</li><li>Do not add rotation, scale, and glow at once; protect the information.</li></ol>
+
+<h2 id="section-5">Worked example</h2>
+<p>Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not every version behaves the same.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Step</th>
-<th>Operation</th>
-<th>Observable result</th>
+<th scope="col">Step</th>
+<th scope="col">Operation</th>
+<th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
 <td>Check the font license for commercial use. Display and body fonts are licensed separately; “downloadable” is not “usable.”</td>
-<td>The action can be restated and its basis identified</td>
+<td>The static version reads at phone width and the longest…</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Use two or three motions only: position, mask, weight change. Do not fly every letter</td>
-<td>The action can be restated and its basis identified</td>
+<td>The entrance moves only position and opacity, not rotation and…</td>
 </tr>
 <tr>
 <td>3</td>
 <td>In mixed Chinese/English, set English at 80–90% of the Chinese size on the same baseline</td>
-<td>The action can be restated and its basis identified</td>
+<td>Muted playback still communicates the order of information.</td>
 </tr>
 <tr>
 <td>4</td>
 <td>Review at phone size; minimum type is 24px at 1080 width</td>
-<td>The action can be restated and its basis identified</td>
+<td>The static version reads at phone width and the longest…</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-4">Decision table</h2>
+<h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
-<th>Situation</th>
-<th>Preferred action</th>
-<th>Alternative</th>
-<th>Verification</th>
+<th scope="col">Situation</th>
+<th scope="col">Preferred action</th>
+<th scope="col">Alternative</th>
+<th scope="col">Verification</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>Scope of the claim is unclear</td>
-<td>Check the boundary against the source block</td>
-<td>Quote only what can be confirmed</td>
-<td>The scope of the claim is explicit</td>
+<td>Type is not decoration.</td>
+<td>Make a static version and check it at phone width.</td>
+<td>Animate a six-frame entrance using only position and opacity.</td>
+<td>The static version reads at phone width and the longest…</td>
 </tr>
 <tr>
-<td>Field conditions change</td>
-<td>Confirm gear and scene before analogy</td>
-<td>Move to a smaller observation point</td>
-<td>Another person can restate the phenomenon</td>
+<td>Do not use white flashes and pushes as universal transitions…</td>
+<td>Do not add rotation, scale, and glow at once; protect…</td>
+<td>Check 1 is only staged (“The static version reads at…</td>
+<td>The entrance moves only position and opacity, not rotation and…</td>
 </tr>
 <tr>
-<td>Key check cannot be reproduced</td>
-<td>Recheck gear and scene, then retest</td>
-<td>Retest one setting lower</td>
-<td>The checklist passes item by item</td>
+<td>Type must read at rest before it moves;</td>
+<td>One move per line: fade, rise or mask, not three…</td>
+<td>Do not use white flashes and pushes as universal transitions…</td>
+<td>Muted playback still communicates the order of information.</td>
 </tr>
 </tbody>
 </table></div>
-<h2 id="section-5">Reusable output</h2>
+<h2 id="section-7">Failure and fix</h2>
+<p>Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion.</p>
+<aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
+
+<p>Any one of these means stop and fix it before post:</p>
+<ul><li><strong>1.</strong> Check 1 is only staged (“The static version reads at phone width and th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The entrance moves only position and opacity…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion.</li></ul>
+
+<h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/mg-typography-record.en.md" download>Download the Motion Typography: Read, Then Move work record (Markdown)</a></p>
 <p>The template has a condition sheet, step log, failure attribution and acceptance column. Record only observable facts.</p>
-<section><h2 id="section-1">Type animation is readable before beautiful</h2><p>One move per line: fade, rise or mask, not three at once.</p><h2 id="section-2">Limits</h2><p>Type is not decoration. Readability first: contrast, size, leading. Use display faces for titles, not long sentences.</p><h2 id="section-3">MG typography: grid first, animation second</h2>
-<p>Type animation looks messy not because of the animation, but because there is no grid. Set baseline, tracking and safe area first, then move the type. Without a grid, more motion means more mess.</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>Define first</th><th>Value</th><th>Purpose</th></tr></thead><tbody>
-<tr><td>Baseline grid</td><td>Divide frame height into 8–12 rows</td><td>Align multiple lines</td></tr>
-<tr><td>Tracking</td><td>Chinese 0, English -2% to +2%</td><td>Avoid loose or cramped lines</td></tr>
-<tr><td>Safe area</td><td>12% top and bottom on vertical</td><td>Platform UI does not cover text</td></tr>
-<tr><td>Weights</td><td>Two maximum</td><td>Clear hierarchy</td></tr>
-</tbody></table></div></div>
-<h3>Project-level checks</h3>
-<ol><li>Check the font license for commercial use. Display and body fonts are licensed separately; “downloadable” is not “usable.”</li><li>Use two or three motions only: position, mask, weight change. Do not fly every letter.</li><li>In mixed Chinese/English, set English at 80–90% of the Chinese size on the same baseline.</li><li>Review at phone size; minimum type is 24px at 1080 width.</li></ol>
-<p>If the client asks for “all the type to move,” cut a five-second sample first. Too much motion eats the message.</p></section>
-<section><h2 id="section-4">On set</h2><p>Make a still version that reads at phone width. Then animate six frames of entrance using position and opacity only; do not rotate, scale, and glow at once.</p></section>
-<section><h2 id="section-5">Do this</h2><p>Motion typography must read at rest before it moves; reading while moving cuts speed in half.</p><ol><li>Make a static version and check it at phone width.</li><li>Animate a six-frame entrance using only position and opacity.</li><li>Do not add rotation, scale, and glow at once; protect the information.</li></ol></section>
-<section><h2 id="section-6">Avoid</h2><p>Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion.</p></section>
-<aside class="regional-note"><p><strong>Regional note for US / UK / EU readers</strong></p><p>This English page keeps mainland-China examples where they are part of the method. Read platform names as examples, not as the only market: Douyin ↔ TikTok/Reels, Bilibili ↔ YouTube, Xiaohongshu ↔ Instagram/Pinterest; RMB figures are not converted here. Contracts, tax, insurance and consent rules differ by market; use the local currency and local counsel before signing or invoicing.</p></aside>
-<section><h2 id="section-12">Judge</h2><p>This page passes on three observable checks, not slogans:</p><ul><li><strong>1.</strong> The static version reads at phone width and the longest line stays in frame.</li><li><strong>2.</strong> The entrance moves only position and opacity, not rotation and scale together.</li><li><strong>3.</strong> Muted playback still communicates the order of information.</li></ul></section>
-<section><h2 id="section-13">Failures</h2><p>Any one of these means stop and fix it before post:</p><ul><li><strong>1.</strong> Check 1 is only staged (“The static version reads at phone width and th…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The entrance moves only position and opacity…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not use white flashes and pushes as universal transitions; unreadable type wastes the motion.</li></ul></section>
-<section><h2 id="section-14">Extend</h2><p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Animate a six-frame entrance using only position and”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p></section>
-<h2 id="section-15">Check</h2>
-<ul><li>The static version reads at phone width and the longest line stays in frame.</li><li>The entrance moves only position and opacity, not rotation and scale together.</li><li>Muted playback still communicates the order of information.</li></ul><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration"><img src="../../../assets/notes/mg-typography-en.svg" alt="Editorial cover for Motion Typography: Read, Then Move" loading="lazy" decoding="async" width="1280" height="720"><figcaption><span>Editorial cover illustration for this page, not a set photo.</span><span class="mono">TVCN 图解</span> <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure><figure class="diagram" data-image-nature="editorial-illustration"><div class="diagram-head"><div><div class="diagram-kicker">DIAGRAM / ANIMATION</div><h3 class="diagram-title">Structure</h3></div><span class="mono">TVCN</span></div><div class="diagram-body"><img class="diagram-svg" src="../../../assets/notes/mg-typography-steps.svg" alt="Structure diagram for Motion Typography: Read, Then Move." loading="lazy" decoding="async" width="1280" height="720"></div><figcaption>Watch “Make a static version and check it at” and “Animate a six-frame entrance using only position and”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span></figcaption></figure>
+<h2 id="section-9">Check</h2>
+<p>This page passes on three observable checks, not slogans:</p>
+<ul><li><strong>1.</strong> The static version reads at phone width and the longest line stays in frame.</li><li><strong>2.</strong> The entrance moves only position and opacity, not rotation and scale together.</li><li><strong>3.</strong> Muted playback still communicates the order of information.</li></ul>
 
+<ul><li>The static version reads at phone width and the longest line stays in frame.</li><li>The entrance moves only position and opacity, not rotation and scale together.</li><li>Muted playback still communicates the order of information.</li></ul>
 
+<h2 id="section-10">Extend</h2>
+<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Animate a six-frame entrance using only position and”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -186,13 +208,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
-<h2 id="section-16">References and further reading</h2>
+<h2 id="section-11">References and further reading</h2>
 <ul>
 <li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “MG typography: grid first, animation second” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Type animation is readable before beautiful” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
-<div class="related"><a href="/article/modeling/">Modeling: Silhouette Before Polygons <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/render/">Render: Samples and Noise <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+<div class="related"><a href="../../../en/article/modeling/">Modeling: Silhouette Before Polygons <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/render/">Render: Samples and Noise <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
+</div><nav class="article-pager" aria-label="Article navigation">
+    <a href="../../../en/article/rigging/">← Previous</a>
+    <button type="button" class="copy-link" data-copy-link>Copy link</button>
+    <a href="../../../en/article/weight/">Next →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="Footer site navigation"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">Animation</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
@@ -204,5 +230,6 @@
 <nav class="static-tabbar" aria-label="Bottom site navigation"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">Main</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">Story</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">Shoot</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">Post</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">Animation</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">Formats</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">Tools</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">History</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>

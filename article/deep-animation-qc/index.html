@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>动画 QC：从镜头到资产</span></div>
-<header class="article-hero"><p class="eyebrow">动画 / 深读</p><h1>动画 QC：从镜头到资产</h1><p class="article-deck">用固定版本重建镜头、按依赖到输出顺序检查，并把每次失败、修复和复测写进可交接的交付记录。</p><div class="article-meta"><span>12 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>编辑 2026-11</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#task">任务与结论</a></li><li><a href="#conditions">适用条件与版本表</a></li><li><a href="#order">检查顺序：六道关口</a></li><li><a href="#example">完整例子：12 秒推镜头的构造演练</a></li><li><a href="#decisions">决策表</a></li><li><a href="#failures">失败、原因与修复</a></li><li><a href="#delivery">交付记录</a></li><li><a href="#acceptance">验收清单</a></li><li><a href="#reuse">可复用产出</a></li><li><a href="#limits">边界</a></li><li><a href="#section-12">参考与延伸阅读 / 方法依据</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">动画 / 深读</p><h1>动画 QC：从镜头到资产</h1><p class="article-deck">用固定版本重建镜头、按依赖到输出顺序检查，并把每次失败、修复和复测写进可交接的交付记录。</p><div class="article-meta"><span>12 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#task">任务与结论</a></li><li><a href="#conditions">适用条件与版本表</a></li><li><a href="#order">检查顺序：六道关口</a></li><li><a href="#example">完整例子：12 秒推镜头的构造演练</a></li><li><a href="#decisions">决策表</a></li><li><a href="#failures">失败、原因与修复</a></li><li><a href="#delivery">交付记录</a></li><li><a href="#acceptance">验收清单</a></li><li><a href="#reuse">可复用产出</a></li><li><a href="#limits">边界</a></li><li><a href="#section-12">参考与延伸阅读 / 方法依据</a></li></ol></nav>
 
 <article class="article-body"><!-- DEEP_DIVE_START -->
 <!-- DIAGRAM_START -->
@@ -68,7 +68,7 @@
 
 <h2 id="conditions">适用条件与版本表</h2>
 <p>适合有明确镜头号、动画场景文件和下游合成环节的二维或三维制作。执行者需要能读取场景、播放时间线、渲染测试帧并访问项目共享目录；现场没有项目管理器时，用本文的记录表代替。</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>输入或条件</th><th>从哪里确认</th><th>不适用或常见错误</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">输入或条件</th><th scope="col">从哪里确认</th><th scope="col">不适用或常见错误</th></tr></thead><tbody>
 <tr><td>主软件与补丁版本</td><td>打开软件关于页；记录主版本、补丁和渲染器版本</td><td>只写“最新版 Blender”；升级后场景行为可能改变</td></tr>
 <tr><td>镜头规格</td><td>镜头表、分镜和交付规范：帧率、总帧数、分辨率、画幅</td><td>拿预览窗口尺寸代替交付分辨率</td></tr>
 <tr><td>色彩链路</td><td>项目色彩管理设置、显示变换、 Look 和输出色彩空间</td><td>合成端按另一套显示变换解释同一张图</td></tr>
@@ -134,7 +134,7 @@
 <h2 id="example">完整例子：12 秒推镜头的构造演练</h2>
 <p class="case-disclosure">演练说明：这是为说明流程构造的 QC 场景，不是客户案例，也不是软件性能实测。镜头、版本和文件名为示例；帧数由 12 秒 × 24 fps 得出，验收结果应按实际操作填写。</p>
 <p>条件：镜头 SH010，时长 12 秒，24 fps，总帧数 288，1920 × 1080；Blender 5.3、Cycles CPU；资产映射为角色 rig_link_v004、角色模型 hero_v012、桌面 prop_desk_v006；输出给合成端 EXR 序列。</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>步骤</th><th>操作</th><th>可验证结果</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">步骤</th><th scope="col">操作</th><th scope="col">可验证结果</th></tr></thead><tbody>
 <tr><td>1. 建检查副本</td><td>把镜头复制到 SH010/v012/qc，记录 5.3 与 Cycles CPU</td><td>原文件保持只读，检查目录可独立打开</td></tr>
 <tr><td>2. 查依赖</td><td>从干净目录重开，对照资产映射逐项检查</td><td>发现桌面贴图仍指向个人盘，记下失效路径</td></tr>
 <tr><td>3. 修依赖</td><td>将批准贴图复制到 assets/prop_desk_v006，重映射相对路径，关闭再重开</td><td>同一目录内不再缺贴图；只改变依赖路径</td></tr>
@@ -146,7 +146,7 @@
 <p>最终决定：只有依赖、绑定、镜头、测试渲染和接收者复测均通过，才冻结 v012 交付。若软件补丁、资产批准版本或输出色彩空间改变，即使画面相似，也要重新走受影响关口。</p>
 
 <h2 id="decisions">决策表</h2>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>现场情况</th><th>优先动作</th><th>替代动作</th><th>验证方法</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">现场情况</th><th scope="col">优先动作</th><th scope="col">替代动作</th><th scope="col">验证方法</th></tr></thead><tbody>
 <tr><td>主文件能开，但贴图丢失</td><td>恢复批准贴图并重映射路径</td><td>打包所有可随项目交付的小资源</td><td>清空缓存后关闭再重开</td></tr>
 <tr><td>目标版本打不开或行为异常</td><td>回到锁定的制作版本检查</td><td>由管线负责人做受控升级并重跑 QC</td><td>比较版本说明和同一组测试帧</td></tr>
 <tr><td>角色在极端姿势穿插</td><td>回绑定层修权重或约束</td><td>由动画层修改姿势，附影响范围</td><td>复测原帧和相邻动作段</td></tr>
@@ -156,7 +156,7 @@
 </tbody></table></div></div>
 
 <h2 id="failures">失败、原因与修复</h2>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>现象</th><th>真正原因</th><th>修复动作</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">现象</th><th scope="col">真正原因</th><th scope="col">修复动作</th></tr></thead><tbody>
 <tr><td>交付包在接收者机器上全部贴图变粉</td><td>依赖仍在原作者个人盘，或主文件移动后相对路径失效</td><td>复制批准资源、重映射路径、打包必要资源，再断开原路径重开</td></tr>
 <tr><td>同一镜头在另一台机器上动作不同</td><td>软件补丁、插件或脚本版本不同</td><td>锁定版本与依赖版本；升级前保存基线，升级后重跑全时间线</td></tr>
 <tr><td>第 96 帧肘部塌陷，其他帧正常</td><td>极限姿势超过当前权重或约束的稳定范围</td><td>在绑定层修正并保存新版本；复测第 96 帧及前后各 12 帧</td></tr>
@@ -168,7 +168,7 @@
 
 <h2 id="delivery">交付记录</h2>
 <p>交付记录必须能回答“谁在什么版本、检查了哪些帧、发现什么、改了什么、谁复测通过”。不要把聊天记录当作唯一凭据。</p>
-<div class="table-scroll"><table class="data-table"><thead><tr><th>记录项</th><th>必填内容</th><th>例子</th></tr></thead><tbody>
+<div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">记录项</th><th scope="col">必填内容</th><th scope="col">例子</th></tr></thead><tbody>
 <tr><td>身份与条件</td><td>项目、镜头、版本、帧率、帧范围、输出规格</td><td>SH010 / v012 / 24 fps / 1–288 / 1920 × 1080</td></tr>
 <tr><td>环境</td><td>软件、补丁、渲染器、系统、色彩设置</td><td>Blender 5.3 / Cycles CPU / 项目 AgX 设置</td></tr>
 <tr><td>依赖</td><td>资产、贴图、缓存、插件、脚本及批准版本</td><td>rig_link_v005、hero_v012、prop_desk_v006</td></tr>
@@ -222,7 +222,11 @@
 </ul>
 <p>经验说明：六道关口和记录字段是 TVCN 的可复用工作方法，不声称来自某一部客户项目。帧号抽查、相邻帧复测和双人重开是降低遗漏的操作建议，应按镜头风险调整。</p></aside>
 <div class="related"><a href="/article/deep-blockout-to-animatic/">从 Blockout 到 Animatic：一条可审的动画链 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/deep-compositing-2d3d/">2D/3D 合成：深度、边缘与运动 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/brand-film/">品牌片：先让人相信一句话 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
-</div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/deep-render-budget/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a href="../../article/deep-motion-graphics/">下一篇 →</a>
+  </nav>
 </main>
 <footer class="static-footer">
   <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
@@ -234,5 +238,6 @@
 <nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
 <script>(function(){var h=location.hostname.replace(/^www./i,'');var m={'tvcn.org':'main','story.tvcn.org':'story','shoot.tvcn.org':'shoot','post.tvcn.org':'post','ai.tvcn.org':'ai','animation.tvcn.org':'animation','formats.tvcn.org':'formats','tools.tvcn.org':'tools','context.tvcn.org':'context'};var c=m[h];if(!c)return;document.querySelectorAll('[data-site-nav]').forEach(function(a){if(a.getAttribute('data-site-nav')===c)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')})})();</script>
 <script>document.querySelectorAll('[data-theme-toggle]').forEach(function(b){b.addEventListener('click',function(){var cur=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=cur;document.documentElement.dataset.themePref=cur;try{localStorage.setItem('tvcn.theme',cur)}catch(e){}})});</script>
+<script>document.querySelectorAll('[data-copy-link]').forEach(function(b){b.addEventListener('click',function(){var t=location.href;var done=function(){var old=b.textContent;b.textContent='✓';setTimeout(function(){b.textContent=old},1600)};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(done)}else{var i=document.createElement('textarea');i.value=t;document.body.appendChild(i);i.select();try{document.execCommand('copy');done()}catch(e){}i.remove()}})});</script>
 </body>
 </html>
