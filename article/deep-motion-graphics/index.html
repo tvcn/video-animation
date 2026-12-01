@@ -51,13 +51,18 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
   <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>动效系统：从一条线到一套语法</span></div>
-  <header class="article-hero"><p class="eyebrow">动画 / 动效</p><h1>动效系统：从一条线到一套语法</h1><p class="article-deck">动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法；一条线只讲一件事。</p><div class="article-meta"><span>7 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#diagram">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">深读</a></li><li><a href="#section-11">参考与延伸阅读</a></li><li><a href="#section-12">相关内容</a></li></ol></nav>
+  <header class="article-hero"><p class="eyebrow">动画 / 动效</p><h1>动效系统：从一条线到一套语法</h1><p class="article-deck">动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法；一条线只讲一件事。</p><div class="article-meta"><span>8 分钟阅读 · 进阶</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#diagram">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">深读</a></li><li><a href="#section-11">参考与延伸阅读</a></li><li><a href="#section-12">相关内容</a></li></ol></nav>
   <article class="article-body"><p>信息动效最常见的失败，是每个元素都在动：标题飞入、图标旋转、数字跳动、背景粒子飘。观众看见很多动作，却不知道先看哪一个。动效不是装饰，是注意力的排序。</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">图解</h2>
 <figure class="diagram" data-media-id="deep-motion-graphics-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/deep-motion-graphics.svg" alt="看“层级、路径、时间、停顿”四层；如果所有元素同时动、同时停，观众只会记住热闹，不会记住信息。">
   <figcaption>看“层级、路径、时间、停顿”四层；如果所有元素同时动、同时停，观众只会记住热闹，不会记住信息。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="animation-timing-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/animation-timing.svg" width="1280" height="720" alt="动效系统：从一条线到一套语法与动画的时间感：两张原画之间，决定重量的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/animation-timing/">动画的时间感：两张原画之间，决定重量</a>：看“两条时间轨使用相同的总距离和采样帧”，再回本页核“动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -76,12 +81,12 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：一条 30 秒数据解释片，要讲三个数字：增长 40%、成本下降 1…</td>
+<td>摘要与现场说明：一条 30 秒数据解释片，要讲三个数字：增长 40%、成本下降 18%、用户停留 2 分钟</td>
 <td>这套语法适合信息图、数据解释、产品说明；不适合叙事片头、MV 或实验影像，那些类型需要冲突和意外。动效也不能替代平面设计：层级不清，动得再好也只是把混乱加速。先做一张静态版，静态能读，动态才有意义</td>
 </tr>
 <tr>
 <td>现场条件</td>
-<td>现场做法：先写信息层级：观众第一眼、第二眼、第三眼各看什么；用一句话…</td>
+<td>现场做法：先写信息层级：观众第一眼、第二眼、第三眼各看什么；用一句话写，不用分镜</td>
 <td>现场条件变化时结论可能失效</td>
 </tr>
 <tr>
@@ -99,38 +104,44 @@
 <ol><li>先写信息层级：观众第一眼、第二眼、第三眼各看什么；用一句话写，不用分镜。</li><li>给每条信息一条主运动：出现、移动、落定；不要同时加旋转、缩放、变色。</li><li>用同一组缓动：入场用 ease-out，移动用 ease-in-out，落定用轻微回弹；全片不超过三种。</li><li>在落定后留 0.5–1 秒停顿；停顿不是空帧，是让观众读完。</li><li>做成系统：颜色、线宽、圆角、间距、节奏各定一个规则；下一张图直接套，不重新发明。</li></ol>
 
 <h2 id="section-5">完整例子</h2>
-<p>条件：动效不是让每条线都动</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。30 秒数据片讲 3 个数字（增长 40%、成本降 18%、停留 2 分钟），缓动不超过 3 种，落定后留 0.5 秒，请 5 人静音看 1 遍。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>先写信息层级：观众第一眼、第二眼、第三眼各看什么；用一句话写，不用分镜</td>
-<td>一条线只讲一件事： 主运动只有一个方向</td>
+<td>写 3 层信息：第一眼 40%、第二眼 18%、第三眼 2 分钟</td>
+<td>3 层各 1 句，静音 1 遍能说出顺序</td>
 </tr>
 <tr>
 <td>2</td>
-<td>给每条信息一条主运动：出现、移动、落定；不要同时加旋转、缩放、变色</td>
-<td>运动方向一致： 所有元素从左到右或从下到上</td>
+<td>给 3 个数字各 1 条主运动，方向一致</td>
+<td>3 条主运动只有 1 个方向，0 条旋转缩放</td>
 </tr>
 <tr>
 <td>3</td>
-<td>用同一组缓动：入场用 ease-out，移动用 ease-in-out，落定用轻微回弹；全片不超过三种</td>
-<td>停得够久： 数字落定后至少留 0.5 秒</td>
+<td>只用 3 种缓动：入场、移动、落定回弹</td>
+<td>30 秒片里只有 3 种缓动，方向 0 次反转</td>
 </tr>
 <tr>
 <td>4</td>
-<td>在落定后留 0.5–1 秒停顿；停顿不是空帧，是让观众读完</td>
-<td>缓动统一： 同一条片用同一组缓动</td>
+<td>每个数字落定后留 0.5 秒</td>
+<td>3 个数字各有 0.5 秒停顿，读得完</td>
+</tr>
+<tr>
+<td>5</td>
+<td>请 5 人静音看 1 遍，报出 3 个数字</td>
+<td>5 人中至少 4 人报出 3 个数字</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 3 步若给 3 个数字各配 1 套不同缓动，5 人里 3 人只记住 40%；收回到 3 种缓动、1 个方向再测 5 人。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -192,6 +203,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/first-film/">7 天第一条片</a>，下游读 <a href="https://shoot.tvcn.org/article/deep-sound-rig/">声音吊杆：双系统、无线、杆操</a>，横向读 <a href="https://animation.tvcn.org/article/mg-infographic/">信息动画：一条线只讲一件事</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe：After Effects 用户指南</a> — 2026-11-26 访问。用于核对“判断”一节的术语、方法或规则；不核对本页由经验得出的数字、型号与现场结论，也不替代测试或合同。</li>
@@ -199,9 +211,9 @@
 </ul></aside>
 <div class="related"><h2 id="section-12">相关内容</h2><ul><li><a href="../../article/mg-infographic/">信息动画：一条线只讲一件事</a></li><li><a href="../../article/mg-rhythm/">动效节奏：音乐点与帧</a></li><li><a href="https://post.tvcn.org/article/title-design/">片头字：先读清，再谈酷</a></li></ul></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/deep-animation-qc/">← 上一篇</a>
+    <a href="../../article/deep-loop-cycle-design/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/deep-animation-acting/">下一篇 →</a>
+    <a href="../../article/deep-render-budget/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
   <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Motion Graphics Systems: From One Line to a Grammar</span></div>
-  <header class="article-hero"><p class="eyebrow">Animation / Motion Graphics</p><h1>Motion Graphics Systems: From One Line to a Grammar</h1><p class="article-deck">Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.</p><div class="article-meta"><span>9 min read · Intermediate</span><span><a href="https://tvcn.org/en/about/#desk-animation">TVCN Animation Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#diagram">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Deep dive</a></li><li><a href="#section-11">Further reading</a></li><li><a href="#section-12">Related</a></li></ol></nav>
+  <header class="article-hero"><p class="eyebrow">Animation / Motion Graphics</p><h1>Motion Graphics Systems: From One Line to a Grammar</h1><p class="article-deck">Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.</p><div class="article-meta"><span>10 min read · Intermediate</span><span><a href="https://tvcn.org/en/about/#desk-animation">TVCN Animation Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#diagram">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Deep dive</a></li><li><a href="#section-11">Further reading</a></li><li><a href="#section-12">Related</a></li></ol></nav>
   <article class="article-body"><p>The most common failure in information motion is that every element moves: the title flies in, icons rotate, numbers count, background particles drift. The audience sees a lot of motion and does not know where to look first. Motion is not decoration; it is the order of attention.</p>
 <!-- DIAGRAM_START -->
 <h2 id="diagram">Diagram</h2>
@@ -59,13 +59,18 @@
   <img src="../../../assets/notes/deep-motion-graphics-en.svg" alt="Check hierarchy, path, timing and pause. If everything moves and stops together, the audience remembers the noise, not the information.">
   <figcaption>Check hierarchy, path, timing and pause. If everything moves and stops together, the audience remembers the noise, not the information. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="animation-timing-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/animation-timing-en.svg" width="1280" height="720" alt="Comparison diagram of Motion Graphics Systems: From One Line to a Grammar and Timing in Animation: The Weight Lives Between Two Keys.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/animation-timing/">Timing in Animation: The Weight Lives Between Two Keys</a>: check whether Two timing tracks share the same distance and sampled frames, then verify Motion graphics is not making every line move here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：A thirty-second data explainer needs three numbers: 40% growth, 18%…</p>
-<p>Conclusion：Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.</p>
+<p>Task:A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time</p>
+<p>Conclusion:Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.</p>
 <p><strong>On location</strong></p>
-<p>A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time. The designer gives all three bounce, rotation and particles; the client calls it “techy”. In a rough screening with five people, three remember only 40%, and nobody remembers the other two numbers.</p>
+<p>A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time. The designer gives all three bounce, rotation and particles; the client calls it "techy". In a rough screening with five people, three remember only 40%, and nobody remembers the other two numbers.</p>
 
 <p><strong>What to look for</strong></p>
 <ul><li><strong>One line, one idea:</strong> the main motion has one direction; a second motion of equal strength splits attention.</li><li><strong>Consistent direction:</strong> everything moves left-to-right or bottom-to-top; opposite directions read as conflict.</li><li><strong>Enough pause:</strong> after a number lands, hold at least half a second; without a pause, the audience cannot finish reading.</li><li><strong>One easing family:</strong> the same easing set across the film; a different curve on every line makes the frame feel scattered.</li></ul>
@@ -85,12 +90,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Confirm gear, scene and acceptanc…</td>
+<td>Summary and field note: Confirm gear, scene and acceptance column</td>
 <td>This grammar suits infographics, data explainers and product explainers. It is not for narrative titles, music videos or experimental film, which need conflict and surprise. Motion cannot replace graphic design either: if the hierarchy is unclear, motion only accelerates the confusion. Make a static version first; if it reads static, motion has meaning</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: One line, one idea: the main…</td>
+<td>Field practice: One line, one idea: the main motion has one direction</td>
 <td>Conclusions may fail when conditions change</td>
 </tr>
 <tr>
@@ -103,40 +108,46 @@
 <p>This grammar suits infographics, data explainers and product explainers. It is not for narrative titles, music videos or experimental film, which need conflict and surprise. Motion cannot replace graphic design either: if the hierarchy is unclear, motion only accelerates the confusion. Make a static version first; if it reads static, motion has meaning.</p>
 
 <h2 id="section-4">Do this</h2>
-<p>One line, one idea: the main motion has one direction…</p>
+<p>One line, one idea: the main motion has one direction; a second motion of equal strength splits attention</p>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Motion graphics is not making every line move.</p>
+<p>Conditions: TVCN-authored walkthrough, not a client case or measurement. A 30-second data film explains 3 numbers (growth 40 percent, cost down 18 percent, dwell 2 minutes), at most 3 easings, a 0.5-second hold, and 5 viewers watching 1 muted pass.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>One line, one idea: the main motion has one direction; a second motion of equal strength splits attention</td>
-<td>With sound off, a viewer can name the first, second…</td>
+<td>Write 3 levels: 40 percent first, 18 percent second, 2 minutes third</td>
+<td>3 levels each take 1 line and read in order in 1 muted pass</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read as conflict</td>
-<td>The film uses no more than three easings and one…</td>
+<td>Give 3 numbers 1 main motion each, all in 1 direction</td>
+<td>3 motions share 1 direction with 0 rotations or zooms</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Enough pause: after a number lands, hold at least half a second; without a pause, the audience cannot finish reading</td>
-<td>Each number holds at least half a second after landing.</td>
+<td>Use only 3 easings: enter, move, settle with a small rebound</td>
+<td>The 30-second film holds 3 easings and 0 direction reversals</td>
 </tr>
 <tr>
 <td>4</td>
-<td>One easing family: the same easing set across the film; a different curve on every line makes the frame feel scattered</td>
-<td>The final frame, frozen as a still, still communicates the…</td>
+<td>Hold 0.5 seconds after each number lands</td>
+<td>All 3 numbers get 0.5 seconds and are readable</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ask 5 viewers to watch 1 muted pass and name 3 numbers</td>
+<td>At least 4 of 5 viewers name all 3 numbers</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: If step 3 gives 3 numbers 3 different easings, 3 of 5 viewers remember only 40 percent. Return to 3 easings in 1 direction and retest 5 viewers.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -150,20 +161,20 @@
 <tbody>
 <tr>
 <td>This grammar suits infographics, data explainers and product explainers.</td>
-<td>One line, one idea: the main motion has one direction…</td>
-<td>Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read…</td>
-<td>With sound off, a viewer can name the first, second…</td>
+<td>One line, one idea: the main motion has one direction; a second motion of equal strength splits attention</td>
+<td>Consistent direction: everything moves left-to-right or bottom-to-top; opposite directions read as conflict</td>
+<td>With sound off, a viewer can name the first, second and third thing they see</td>
 </tr>
 <tr>
 <td>This grammar suits infographics, data explainers and product explainers.</td>
-<td>Enough pause: after a number lands, hold at least half…</td>
-<td>Everything moves: background particles, title, numbers and icons all move…</td>
-<td>The film uses no more than three easings and one…</td>
+<td>Enough pause: after a number lands, hold at least half a second</td>
+<td>Everything moves: background particles, title, numbers and icons all move at once</td>
+<td>The film uses no more than three easings and one direction</td>
 </tr>
 <tr>
 <td>Motion graphics is not making every line move.</td>
-<td>A thirty-second data explainer needs three numbers: 40% growth, 18%…</td>
-<td>Text and graphics move together: the graphic competes while the…</td>
+<td>A thirty-second data explainer needs three numbers: 40% growth, 18% lower cost and a two-minute dwell time</td>
+<td>Text and graphics move together: the graphic competes while the audience reads, and by the time they finish, the graphic has left</td>
 <td>Each number holds at least half a second after landing.</td>
 </tr>
 </tbody>
@@ -196,16 +207,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/first-film/">Your First Film in 7 Days</a> upstream, <a href="https://shoot.tvcn.org/en/article/deep-sound-rig/">Sound rig: dual system, wireless, boom</a> downstream and <a href="https://animation.tvcn.org/en/article/mg-infographic/">Infographic Animation: One Line, One Claim</a> sideways.</p>
 <h2 id="section-11">Further reading</h2>
 <ul>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects User Guide</a> — accessed 2026-11-26. Used to check the terms, method or rule in the “What to look for” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.</li>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender Foundation: Blender Manual</a> — accessed 2026-11-26. Used to check the terms, method or rule in the “Limits” section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects User Guide</a> — accessed 2026-11-26. Used to check the terms, method or rule in the "What to look for" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender Foundation: Blender Manual</a> — accessed 2026-11-26. Used to check the terms, method or rule in the "Limits" section; not the page's field numbers, gear models or conclusions, and not a substitute for a test or contract.</li>
 </ul></aside>
 <div class="related"><h2 id="section-12">Related</h2><ul><li><a href="../../../en/article/mg-infographic/">Infographic Animation: One Line, One Claim</a></li><li><a href="../../../en/article/mg-rhythm/">Motion Rhythm: Music Beats and Frames</a></li><li><a href="https://post.tvcn.org/en/article/title-design/">Title Design: Readable Before Cool</a></li></ul></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/deep-animation-qc/">← Previous</a>
+    <a href="../../../en/article/deep-loop-cycle-design/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/deep-animation-acting/">Next →</a>
+    <a href="../../../en/article/deep-render-budget/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

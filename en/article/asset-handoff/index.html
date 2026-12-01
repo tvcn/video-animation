@@ -51,22 +51,22 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Asset Handoff: Names, Versions, Cache</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / Pipeline</p><h1>Asset Handoff: Names, Versions, Cache</h1><p class="article-deck">Handoff states names, versions, cache, and dependencies. Miss one and the next person rebuilds.</p><div class="article-meta"><span>5 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / Pipeline</p><h1>Asset Handoff: Names, Versions, Cache</h1><p class="article-deck">Handoff states names, versions, cache, and dependencies. Miss one and the next person rebuilds.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
-<article class="article-body"><p>A handoff must open on someone else&#x27;s machine without you: relative texture paths, versioned caches, filenames with scene and date. Never use “final final” as a version.</p>
+<article class="article-body"><p>A handoff must open on someone else&#x27;s machine without you: relative texture paths, versioned caches, filenames with scene and date. Never use "final final" as a version.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="asset-handoff-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/asset-handoff-en.svg" alt="Structure diagram for Asset Handoff: Names, Versions, Cache.">
-  <figcaption>Watch “Name assets project_asset_version.” and “Deliver to a shared drive with a dependency”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Name assets project_asset_version." and "Deliver to a shared drive with a dependency"; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：A handoff must open on someone else's machine without you…</p>
-<p>Conclusion：Handoff states names, versions, cache, and dependencies. Miss one and the next person rebuilds.</p>
+<p>Task:A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date</p>
+<p>Conclusion:Handoff states names, versions, cache, and dependencies. Miss one and the next person rebuilds.</p>
 <p><strong>Names, versions and paths must open on their own</strong></p>
-<p>A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date. Never use “final final” as a version.</p>
+<p>A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date. Never use "final final" as a version.</p>
 <p>Give each asset one line: who made it, what it is for, what it depends on, which version is current. The receiver should rebuild from the note without asking you.</p>
 
 <h2 id="section-3">Conditions</h2>
@@ -81,12 +81,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Name assets project_asset_versi…</td>
+<td>Summary and field note: Name assets project_asset_version and deliver to a shared drive with a dependency list and cache path</td>
 <td>A handoff is not zipping the entire project. Deliver only assets and caches for the current shot; archive old versions, or the package becomes too big to touch</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Name assets project_asset_v…</td>
+<td>Field practice: Name assets project_asset_version and deliver to a shared drive with a dependency list and cache path</td>
 <td>Do not leave assets on a personal desktop; the next person cannot find them</td>
 </tr>
 <tr>
@@ -128,7 +128,7 @@
 <tr>
 <td>3</td>
 <td>Have the next person open it once before taking over</td>
-<td>The next person opens the asset from the list without…</td>
+<td>The next person opens the asset from the list without asking the original artist</td>
 </tr>
 </tbody>
 </table></div>
@@ -146,20 +146,20 @@
 <tr>
 <td>A handoff is not zipping the entire project.</td>
 <td>Name assets project_asset_version.</td>
-<td>Deliver to a shared drive with a dependency list and…</td>
+<td>Deliver to a shared drive with a dependency list and cache path</td>
 <td>Asset names include project, asset, and version and sort cleanly.</td>
 </tr>
 <tr>
-<td>Do not leave assets on a personal desktop; the next…</td>
+<td>Do not leave assets on a personal desktop; the next person cannot find them</td>
 <td>Have the next person open it once before taking over.</td>
-<td>Check 1 is only staged (“Asset names include project, asset…</td>
+<td>Check 1 is only staged ("Asset names include project, asset, and version and sort cleanly</td>
 <td>The shared drive holds a dependency list and cache path.</td>
 </tr>
 <tr>
 <td>Handoff states names</td>
-<td>A handoff must open on someone else's machine without you…</td>
-<td>Do not leave assets on a personal desktop; the next…</td>
-<td>The next person opens the asset from the list without…</td>
+<td>A handoff must open on someone else's machine without you: relative texture paths, versioned caches, filenames with scene and date</td>
+<td>Do not leave assets on a personal desktop; the next person cannot find them</td>
+<td>The next person opens the asset from the list without asking the original artist</td>
 </tr>
 </tbody>
 </table></div>
@@ -167,7 +167,7 @@
 <p>Do not leave assets on a personal desktop; the next person cannot find them.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Asset names include project, asset, and versio…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The shared drive holds a dependency list and c…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave assets on a personal desktop; the next person cannot find them.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("Asset names include project, asset, and version and sort cleanly"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The shared drive holds a dependency list and cache path"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave assets on a personal desktop; the next person cannot find them.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/asset-handoff-record.en.md" download>Download the Asset Handoff: Names, Versions, Cache work record (Markdown)</a></p>
@@ -179,7 +179,7 @@
 <ul><li>Asset names include project, asset, and version and sort cleanly.</li><li>The shared drive holds a dependency list and cache path.</li><li>The next person opens the asset from the list without asking the original artist.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Deliver to a shared drive with a dependency”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong>Condition: an asset folder to hand to the next person. Action: write one line stating author, purpose, dependencies and current version. Pass signal: the next person can open it alone and name the current version. Failure: a missing dependency or version forces a full rebuild. Next: fill in the dependency and version fields before handoff.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -191,17 +191,18 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/method-scene-boring/">A Scene Has No Change</a> upstream, <a href="https://post.tvcn.org/en/article/deep-asset-management/">Asset management: structure, proxies, versions</a> downstream and <a href="https://animation.tvcn.org/en/article/layout/">Layout: Camera and Asset Handoff</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Names, versions and paths must open on their own” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S63] <a href="https://docs.toonboom.com/">Toon Boom: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “On set” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Names, versions and paths must open on their own" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S63] <a href="https://docs.toonboom.com/">Toon Boom: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "On set" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/blockout/">Blockout: Proportions and Camera First <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/deep-2d-layer-depth/">2D layer depth: from layers to final <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/animatic-pipeline/">← Previous</a>
+    <a href="../../../en/article/armature/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/animation-case/">Next →</a>
+    <a href="../../../en/article/blockout/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

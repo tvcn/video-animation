@@ -51,20 +51,20 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Modeling: Silhouette Before Polygons</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Modeling: Silhouette Before Polygons</h1><p class="article-deck">Read the silhouette before polygon count. A wrong outline stays wrong at any density.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Modeling: Silhouette Before Polygons</h1><p class="article-deck">Read the silhouette before polygon count. A wrong outline stays wrong at any density.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Check the silhouette: fill the model black—can you still recognize the character? Then thickness: bevels at edges, volume at joints. If the silhouette fails, detail will not identify it.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="modeling-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/modeling-en.svg" alt="Structure diagram for Modeling: Silhouette Before Polygons.">
-  <figcaption>Watch “Render the model black and check the silhouette.” and “Subdivide only after the outline identifies the character.”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Render the model black and check the silhouette." and "Subdivide only after the outline identifies the character."; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Start with big planes, add edges gradually; do not begin…</p>
-<p>Conclusion：Read the silhouette before polygon count. A wrong outline stays wrong at any density.</p>
+<p>Task:Start with big planes, add edges gradually; do not begin with pores</p>
+<p>Conclusion:Read the silhouette before polygon count. A wrong outline stays wrong at any density.</p>
 <p><strong>Modeling protects silhouette and thickness</strong></p>
 <p>Start with big planes, add edges gradually; do not begin with pores. Every detail pass returns to the silhouette check.</p>
 
@@ -92,12 +92,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Check the silhouette first: ren…</td>
+<td>Summary and field note: Check the silhouette first: render the model black and see if the shape reads</td>
 <td>Polygon count is not precision. Round what should be round, hard what should be hard; polygons in unseen places only slow render</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Block out proportions and c…</td>
+<td>Field practice: Block out proportions and camera relationship before topology</td>
 <td>Do not fix a silhouette with subdivision; more polygons will not make it recognizable</td>
 </tr>
 <tr>
@@ -148,6 +148,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>Recompute: build 3 primary forms at 24 fps, rotate 1 full turn to check the silhouette, fix proportion before subdivision, and lock the shape within 10 minutes before materials.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -166,15 +167,15 @@
 <td>The black silhouette identifies the character without color or texture.</td>
 </tr>
 <tr>
-<td>Do not fix a silhouette with subdivision; more polygons will…</td>
+<td>Do not fix a silhouette with subdivision; more polygons will not make it recognizable</td>
 <td>Allocate polygons by shot distance: more close, fewer far.</td>
-<td>Check 1 is only staged (“The black silhouette identifies the…</td>
+<td>Check 1 is only staged ("The black silhouette identifies the character without color or texture</td>
 <td>Subdivision happens after silhouette approval, not before.</td>
 </tr>
 <tr>
 <td>Read the silhouette before polygon count.</td>
-<td>Start with big planes, add edges gradually; do not begin…</td>
-<td>Do not fix a silhouette with subdivision; more polygons will…</td>
+<td>Start with big planes, add edges gradually; do not begin with pores</td>
+<td>Do not fix a silhouette with subdivision; more polygons will not make it recognizable</td>
 <td>Close shots carry more polygons than wide shots by plan.</td>
 </tr>
 </tbody>
@@ -183,7 +184,7 @@
 <p>Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“The black silhouette identifies the character…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Subdivision happens after silhouette approval…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("The black silhouette identifies the character without color or texture"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Subdivision happens after silhouette approval, not before"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not fix a silhouette with subdivision; more polygons will not make it recognizable.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/modeling-record.en.md" download>Download the Modeling: Silhouette Before Polygons work record (Markdown)</a></p>
@@ -195,7 +196,7 @@
 <ul><li>The black silhouette identifies the character without color or texture.</li><li>Subdivision happens after silhouette approval, not before.</li><li>Close shots carry more polygons than wide shots by plan.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Subdivide only after the outline identifies the character.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong>Condition: a character model. Action: start with large forms and return to the silhouette view after each edge loop. Pass signal: the silhouette alone identifies the character and its thickness. Failure: starting with pore detail leaves a wrong outline no matter how much you subdivide. Next: strip the detail and rebuild the silhouette from large forms.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -207,16 +208,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://story.tvcn.org/en/article/table-read/">Table Read: Listen for Three Problems Only</a> upstream, <a href="https://post.tvcn.org/en/article/keying/">Keying: Edge First, Color Second</a> downstream and <a href="https://animation.tvcn.org/en/article/blockout/">Blockout: Proportions and Camera First</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Modeling protects silhouette and thickness” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Modeling protects silhouette and thickness" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="../../../en/article/render/">Render: Samples and Noise <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/rigging/">Rigging: Make the Joints Turn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/blockout/">← Previous</a>
+    <a href="../../../en/article/mg-typography/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/materials/">Next →</a>
+    <a href="../../../en/article/render/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

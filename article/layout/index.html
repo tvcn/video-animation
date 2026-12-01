@@ -51,14 +51,14 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>Layout：镜头与资产交接</span></div>
-<header class="article-hero"><p class="eyebrow">动画 / 三维</p><h1>Layout：镜头与资产交接</h1><p class="article-deck">Layout 把机位、比例、资产版本锁死，再交给动画；交接不清，动画师只能猜。</p><div class="article-meta"><span>5 分钟阅读 · 现场手册</span><span>TVCN 动画组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">动画 / 三维</p><h1>Layout：镜头与资产交接</h1><p class="article-deck">Layout 把机位、比例、资产版本锁死，再交给动画；交接不清，动画师只能猜。</p><div class="article-meta"><span>6 分钟阅读 · 现场手册</span><span>TVCN 动画组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>三维 Layout 不是摆好看。先画地面线、摄影机高度和焦距，再放角色；三者一定，空间才成立。角色比例错了，后面动画再顺也像贴纸。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="layout-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/layout.svg" alt="Layout：镜头与资产交接的结构示意图。">
-  <figcaption>看“交付前锁三样：机位、角色比例、资产版…”和“在文件头写版本号”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“交付前锁三样：机位、角色比例、资产版本三项都锁死并有版本号”和“在文件头写版本号”两处，核对本页“Layout 把机位、比例、资产版本锁死，再交给动画”是否在同一次回放里成立；只说有变化不算通过。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -92,7 +92,7 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：交付前锁三样：机位、角色比例、资产版本；在文件头写版本号，动画…</td>
+<td>摘要与现场说明：交付前锁三样：机位、角色比例、资产版本；在文件头写版本号，动画师按 layout 做</td>
 <td>Layout 不是最终镜头。它允许粗糙，但摄影机、比例和时间必须已经定下；这三项后面改，成本最高</td>
 </tr>
 <tr>
@@ -162,7 +162,7 @@
 <tr>
 <td>别在 layout 里留活机位</td>
 <td>动画师按 layout 做，不自行改机位。</td>
-<td>只做到“机位、角色比例、资产版本三项都锁死并有版本号…</td>
+<td>只做到“机位、角色比例、资产版本三项都锁死并有版本号”的形式，换一个机位或场景就重现不了</td>
 <td>文件头能看到版本和依赖，动画师不用猜。</td>
 </tr>
 <tr>
@@ -189,7 +189,7 @@
 <ul><li>机位、角色比例、资产版本三项都锁死并有版本号。</li><li>文件头能看到版本和依赖，动画师不用猜。</li><li>动画段没有擅自改机位，最终镜头和 layout 一致。</li></ul>
 
 <h2 id="section-10">延伸</h2>
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“在文件头写版本号”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
+<p><strong>10 分钟练习：</strong>条件：简单方块和一版 playblast。动作：锁机位、比例、资产版本，检查遮挡与剪影。通过信号：剪影清楚，遮挡关系在方块阶段就能判断。失败现象：交接不清，动画师只能猜机位和版本。下一步：在交接表写死机位号、比例和资产版本。</p><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">作者与测试说明</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -201,6 +201,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/method-no-coverage/">镜头不够剪</a>，下游读 <a href="https://post.tvcn.org/article/archive-reuse/">归档与资产复用：让下一条片子更快</a>，横向读 <a href="https://animation.tvcn.org/article/asset-handoff/">资产交接：命名、版本、缓存</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender：官方手册</a> — 2026-11-26 访问。用于核对「Layout 先定“摄影机与地面”」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -208,9 +209,9 @@
 </ul><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="/article/lighting-3d/">三维灯光：三点与 HDRI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/loop-cycle/">循环动作：首尾怎么接 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/documentary-template/">纪录模板：一个人、一件事、一个变化 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/render/">← 上一篇</a>
+    <a href="../../article/deep-rig-handoff/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/armature/">下一篇 →</a>
+    <a href="../../article/lighting-3d/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

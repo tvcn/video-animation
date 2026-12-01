@@ -51,25 +51,25 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Render: Samples and Noise</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Render: Samples and Noise</h1><p class="article-deck">Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Render: Samples and Noise</h1><p class="article-deck">Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Confirm frame rate, resolution, color space and audio sample rate; render settings must match the delivery sheet. Do not edit while rendering; the file will not match.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="render-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/render-en.svg" alt="Structure diagram for Render: Samples and Noise.">
-  <figcaption>Watch “Render at 50 percent resolution and low samples” and “Adjust light samples and material samples separately.”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Render at 50 percent resolution and low samples" and "Adjust light samples and material samples separately."; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Play three points after render: opening, mid action, end credits.…</p>
-<p>Conclusion：Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt.</p>
+<p>Task:Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow</p>
+<p>Conclusion:Samples and noise come before resolution; unresolved noise at 4K is just bigger dirt.</p>
 <p><strong>Lock the timeline, then the settings</strong></p>
 <p>Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow. Verify size and duration.</p>
 
 <p><strong>Rendering: lock samples before denoising</strong></p>
-<p>Render noise is not something denoise “wipes away.” With too few samples, denoise flattens detail. With enough samples, denoise is the last 10%. Stabilize samples and light bounces first, then denoise.</p>
+<p>Render noise is not something denoise "wipes away." With too few samples, denoise flattens detail. With enough samples, denoise is the last 10%. Stabilize samples and light bounces first, then denoise.</p>
 <div class="table-scroll"><table class="data-table"><thead><tr><th scope="col">Setting</th><th scope="col">Tune first</th><th scope="col">Symptom</th></tr></thead><tbody>
 <tr><td>Samples</td><td>Start at 64, double up</td><td>Shadow noise, edge flicker</td></tr>
 <tr><td>Bounces</td><td>3–4, by scene complexity</td><td>Crushed or washed shadows</td></tr>
@@ -92,12 +92,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Render at 50 percent resolution…</td>
+<td>Summary and field note: Render at 50 percent resolution with low samples to see where noise lives</td>
 <td>Rendering is not delivery. A successful render proves the file exists, not that it is correct; QC is a separate pass</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Render a 50% test first to…</td>
+<td>Field practice: Render a 50% test first to confirm composition, materials and light</td>
 <td>Do not brute-force noise with total samples; without the source, render time burns</td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@
 <tr>
 <td>1</td>
 <td>Render a 50% test first to confirm composition, materials and light. Do not wait for 4K to discover a problem</td>
-<td>A 50 percent low-sample pass shows whether noise comes from…</td>
+<td>A 50 percent low-sample pass shows whether noise comes from light or material</td>
 </tr>
 <tr>
 <td>2</td>
@@ -144,7 +144,7 @@
 <tr>
 <td>4</td>
 <td>Output EXR with Beauty, Light, Reflection and Depth. Keep an adjustable version, not only the MP4</td>
-<td>A 50 percent low-sample pass shows whether noise comes from…</td>
+<td>A 50 percent low-sample pass shows whether noise comes from light or material</td>
 </tr>
 </tbody>
 </table></div>
@@ -161,20 +161,20 @@
 <tbody>
 <tr>
 <td>Rendering is not delivery.</td>
-<td>Render at 50 percent resolution and low samples to see…</td>
+<td>Render at 50 percent resolution and low samples to see noise distribution</td>
 <td>Adjust light samples and material samples separately.</td>
-<td>A 50 percent low-sample pass shows whether noise comes from…</td>
+<td>A 50 percent low-sample pass shows whether noise comes from light or material</td>
 </tr>
 <tr>
-<td>Do not brute-force noise with total samples; without the source…</td>
-<td>Do not only raise total samples; find which source causes…</td>
-<td>Check 1 is only staged (“A 50 percent low-sample pass…</td>
+<td>Do not brute-force noise with total samples; without the source, render time burns</td>
+<td>Do not only raise total samples; find which source causes the noise</td>
+<td>Check 1 is only staged ("A 50 percent low-sample pass shows whether noise comes from light or material</td>
 <td>Light and material samples were adjusted separately.</td>
 </tr>
 <tr>
 <td>Samples and noise come before resolution;</td>
-<td>Play three points after render: opening, mid action, end credits.…</td>
-<td>Do not brute-force noise with total samples; without the source…</td>
+<td>Play three points after render: opening, mid action, end credits. Check black frames, freezes, audio dropouts and caption overflow</td>
+<td>Do not brute-force noise with total samples; without the source, render time burns</td>
 <td>Final noise is traced to a specific source, not brute-forced.</td>
 </tr>
 </tbody>
@@ -183,7 +183,7 @@
 <p>Do not brute-force noise with total samples; without the source, render time burns.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“A 50 percent low-sample pass shows whether noi…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Light and material samples were adjusted separ…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not brute-force noise with total samples; without the source, render time burns.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("A 50 percent low-sample pass shows whether noise comes from light or material"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Light and material samples were adjusted separately"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not brute-force noise with total samples; without the source, render time burns.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/render-record.en.md" download>Download the Render: Samples and Noise work record (Markdown)</a></p>
@@ -195,7 +195,7 @@
 <ul><li>A 50 percent low-sample pass shows whether noise comes from light or material.</li><li>Light and material samples were adjusted separately.</li><li>Final noise is traced to a specific source, not brute-forced.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Adjust light samples and material samples separately.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong>Condition: a locked timeline. Action: lock sampling and reduce noise before setting resolution, then replay three points: start, mid-action and end caption. Pass signal: noise is consistent across the three points and captions stay legible. Failure: unresolved noise makes 4K just a bigger dirty image. Next: return to sampling, bring noise down, then rerender.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -207,16 +207,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://story.tvcn.org/en/article/actor-adjustment/">Adjusting Actors: Give Verbs, Not Adjectives</a> upstream, <a href="https://shoot.tvcn.org/en/article/deep-low-light/">Low-Light Shooting: Noise, Shutter, Practicals</a> downstream and <a href="https://animation.tvcn.org/en/article/blockout/">Blockout: Proportions and Camera First</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Rendering: lock samples before denoising” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Lock the timeline, then the settings” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Rendering: lock samples before denoising" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Lock the timeline, then the settings" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="../../../en/article/rigging/">Rigging: Make the Joints Turn <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/run-cycle/">Run Cycle: Feet and Center of Gravity <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/lighting-3d/">← Previous</a>
+    <a href="../../../en/article/modeling/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/layout/">Next →</a>
+    <a href="../../../en/article/rigging/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

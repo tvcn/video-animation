@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>2D/3D 合成：深度、边缘与运动</span></div>
-<header class="article-hero"><p class="eyebrow">动画 / 深读</p><h1>2D/3D 合成：深度、边缘与运动</h1><p class="article-deck">合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。</p><div class="article-meta"><span>8 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">动画 / 深读</p><h1>2D/3D 合成：深度、边缘与运动</h1><p class="article-deck">合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。</p><div class="article-meta"><span>7 分钟阅读 · 深读</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。 本页把「二维合成：背景、前景、光」「渲染：采样与噪点」「图形转场：形状接形状」接成一条可交付的工作链：先写条件，再按三道门槛做最小实验，最后用同一份记录表验收。</p>
 <!-- DEEP_DIVE_START -->
@@ -61,11 +61,16 @@
   <img src="../../assets/notes/deep-compositing-2d3d.svg" width="1280" height="720" alt="2D/3D 合成：深度、边缘与运动 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「二维合成：背景、前景、光」向右看：先用「背景、角色、前景、光效四层分开，文件结构清楚」定输入，再用「影子在独立层，没有画死在角色身上」做动作，最后用「改角色动作时只动角色层，背景和光效不用重画」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-motion-graphics-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-motion-graphics.svg" width="1280" height="720" alt="2D/3D 合成：深度、边缘与运动与动效系统：从一条线到一套语法的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-motion-graphics/">动效系统：从一条线到一套语法</a>：看“动效语法的四层 结构图：看各步之间的顺序与判断点 层级：谁先出现 路径：从哪到哪 时间：多久、何时停 停顿：让观众读完”，再回本页核“合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话中把「二维合成：背景、前景、光」「渲染：采样与噪点」「图形转场：形状接形状」串成闭环，产出一条保底方案、一条只差一个变量的候选方案，以及一张可交接的记录表。</p>
-<p>结论：先用「背景、角色、前景、光效四层分开，文件结构清楚」确定输入；再用「影子在独立层，没有画死在角色身上」做一次最小动作；最后用「改角色动作时只动角色层，背景和光效不用重画」判断是否可以交接。三条门槛任意一条不成立，就回到对应单页修复单点，不要用整条链掩盖它。</p>
+<p>任务：在一次工作会话里把分层合成、采样定位与形状转场接成闭环，交出一张写有四层清单、采样结论和转场边界的记录。</p>
+<p>结论：背景、角色、前景、光效四层分开；影子单独成层，角色动 1 次背景不用重画；用 50% 低采样图定位噪点，去掉白闪后转场两边形状仍能对齐。每一条都要能指到具体文件或帧。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -106,48 +111,57 @@
 <p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
 <h2 id="section-4">怎么做</h2>
 <ol>
-<li>用三行表写下素材、环境与验收判据，第一行直接抄入「背景、角色、前景、光效四层分开，文件结构清楚」。</li>
-<li>只按「二维合成：背景、前景、光」做 20 分钟最小动作，不加入「渲染：采样与噪点」的方法。</li>
-<li>接上「渲染：采样与噪点」：把「影子在独立层，没有画死在角色身上」作为中途检查点，达不到就停在这里修。</li>
-<li>用「图形转场：形状接形状」做对照，按「改角色动作时只动角色层，背景和光效不用重画」判断变化是否可见。</li>
-<li>每轮只改一个变量，把失败版本和成功版本一起存档。</li>
-<li>让下一个人按记录复做 10 分钟；他能复述顺序与判据才算完成。</li>
+<li>拆背景、角色、前景、光效 4 层，逐层隐藏 1 次，说出少了什么。</li>
+<li>影子单独成层，角色平移 1 个身位取 2 帧，检查原位置残影。</li>
+<li>渲 1 张 50% 低采样图，分别看灯光与材质落点。</li>
+<li>只调材质采样 1 次，总采样保持不变，对比 2 张图。</li>
+<li>前后镜头各取 1 个可对齐形状，去掉白闪检查 1 条边。</li>
+<li>附层名、采样参数与失败版截图，请接手人按文件重排 1 遍。</li>
 </ol>
-<p>这个顺序先让输入可核对，再让动作可观察，最后才谈交接。反过来先追求完整效果，通常会把单点问题误判成整体能力问题。</p>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的复合演练，不是客户案例或实测；单次 20 分钟，A/B 两版只差一个变量，按三道门槛逐项判定。</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。四层各隐藏 1 次，低采样固定 50%，转场去掉白闪后检查 1 条边。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
-<th scope="col">结果与判据</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>按「背景、角色、前景、光效四层分开，文件结构清楚」写条件表并锁定素材与设备</td>
-<td>三行齐全，下一个人能读出输入</td>
+<td>拆背景、角色、前景、光效 4 层，逐层隐藏 1 次</td>
+<td>4 层各说出少了什么，整张画面没有消失</td>
 </tr>
 <tr>
 <td>2</td>
-<td>做 A 版，只执行「二维合成：背景、前景、光」</td>
-<td>「背景、角色、前景、光效四层分开，文件结构清楚」成立再继续，否则停在单点</td>
+<td>影子单独成层，角色平移 1 个身位取 2 帧</td>
+<td>原位置 0 处残留影子，光效层 0 次重画</td>
 </tr>
 <tr>
 <td>3</td>
-<td>做 B 版，加入「渲染：采样与噪点」并检查「影子在独立层，没有画死在角色身上」</td>
-<td>两版只有一个变量不同</td>
+<td>渲 1 张 50% 低采样图，分开看灯光与材质落点</td>
+<td>能指出噪点落在 1 项，不是一片均匀颗粒</td>
 </tr>
 <tr>
 <td>4</td>
-<td>用「图形转场：形状接形状」复核「改角色动作时只动角色层，背景和光效不用重画」</td>
-<td>能指出可观察变化则保留，否则撤销</td>
+<td>只调材质采样 1 次，总采样不变，对比 2 张图</td>
+<td>噪点变化可归因到材质，不再靠翻倍总采样</td>
+</tr>
+<tr>
+<td>5</td>
+<td>前后镜头各取 1 个形状，去掉白闪检查 1 条边</td>
+<td>哪条边接哪条边可说出，转场不靠闪光掩盖</td>
+</tr>
+<tr>
+<td>6</td>
+<td>附层名、采样参数和失败版截图，请人按文件重排 1 遍</td>
+<td>对方不看说明能指出哪层先动、哪层最后停</td>
 </tr>
 </tbody>
 </table></div>
-<p>最终决定：保留一条满足三道门槛的保底版本；只有当候选版本在同一条件下仍显示可观察差异时才替换它，否则退回保底并记录失败原因。</p>
+<p>失败对照：第 2 步若只剩 3 层、影子画死在角色层，角色平移后原位置留残影，先把影子拆到独立层再平移 1 个身位重测。不要用白闪遮住形状接不上的转场，去掉闪光后 1 条边对不上就说明转场没做完。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,28 +174,28 @@
 </thead>
 <tbody>
 <tr>
-<td>别把所有东西画在一层；改一笔就要重画全图</td>
-<td>回到条件表第一行，把「背景、角色、前景、光效四层分开，文件结构清楚」写成可勾选判据</td>
-<td>先退回「二维合成：背景、前景、光」单页</td>
-<td>第三个人能照表复述输入</td>
+<td>背景、角色、前景和光效画在一层</td>
+<td>先拆成四层并检查文件结构</td>
+<td>只隐藏光效层，确认角色仍可读</td>
+<td>隐藏任一层都能说出少了什么，而不是整张画面消失</td>
 </tr>
 <tr>
-<td>别用总采样硬压噪点；找不到来源，时间全烧在渲染上</td>
-<td>退回保底版本，只保留一个改动再重做</td>
-<td>缩短到 10 分钟只测这一点</td>
-<td>两版回放只有一个变量不同</td>
+<td>影子画死在角色身上，换动作就留残影</td>
+<td>把影子单独成层，用角色的位移驱动</td>
+<td>只移动角色层，看影子是否跟着变</td>
+<td>角色移位后原位置没有残留影子</td>
 </tr>
 <tr>
-<td>别用白闪和推拉当万能转场；形状接不上，观众就断片</td>
-<td>把「改角色动作时只动角色层，背景和光效不用重画」改写成能看见或听到的动作</td>
-<td>换一个更近的观察点</td>
-<td>不看说明也能指出变化</td>
+<td>噪点靠总采样硬压，仍不知来自哪</td>
+<td>做 50% 低采样图分开看灯光和材质</td>
+<td>只调材质采样一遍作对照</td>
+<td>低采样图上能指出噪点落在灯还是材质</td>
 </tr>
 <tr>
-<td>交接后对方复做不出来</td>
-<td>补齐变量日志与失败版本</td>
-<td>约定同条件复核时间</td>
-<td>对方按记录独立完成一次</td>
+<td>用白闪遮住形状接不上的转场</td>
+<td>让前后镜头各取一个可对齐的形状</td>
+<td>退回硬切，检查形状边界是否能接上</td>
+<td>去掉白闪后仍能说出哪条边接哪条边</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,41 +210,38 @@
 </thead>
 <tbody>
 <tr>
-<td>别把所有东西画在一层；改一笔就要重画全图</td>
-<td>输入条件没有落到可核对的记录</td>
-<td>用「背景、角色、前景、光效四层分开，文件结构清楚」重写条件表第一行</td>
+<td>改一次角色动作，背景和光效都要重画</td>
+<td>层次合并，光效和影子没有独立层</td>
+<td>拆出光效、影子层后重做该动作</td>
 </tr>
 <tr>
-<td>别用总采样硬压噪点；找不到来源，时间全烧在渲染上</td>
-<td>两版同时改动多个因素，无法归因</td>
-<td>退回保底版本，只保留一个改动</td>
+<td>角色移动后在原位置留下影子</td>
+<td>影子烘焙在角色层里</td>
+<td>把影子移到独立层，重测位移</td>
 </tr>
 <tr>
-<td>别用白闪和推拉当万能转场；形状接不上，观众就断片</td>
-<td>验收句只写结论，没有可观察信号</td>
-<td>把「改角色动作时只动角色层，背景和光效不用重画」改成具体动作或状态</td>
+<td>总采样翻倍，噪点仍集中在暗部</td>
+<td>没分开灯光与材质采样</td>
+<td>用 50% 低采样图定位来源，只调对应项</td>
 </tr>
 <tr>
-<td>下一个人照记录做不出同样结果</td>
-<td>失败版本与变量日志没有留存</td>
-<td>存档失败版本并补写变量日志</td>
+<td>白闪一去掉，转场两边形状对不上</td>
+<td>转场靠闪光掩盖形状断裂</td>
+<td>选一对可对齐的边界重做转场，再验一次</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-8">验收清单</h2>
 <ul>
-<li>[ ] 背景、角色、前景、光效四层分开，文件结构清楚</li>
-<li>[ ] 影子在独立层，没有画死在角色身上</li>
-<li>[ ] 改角色动作时只动角色层，背景和光效不用重画</li>
-<li>[ ] 50% 低采样下能看出噪点集中在灯光还是材质</li>
-<li>[ ] 灯光采样和材质采样分开调整过</li>
-<li>[ ] 最终噪点来自具体一项，不是靠无脑拉高总采样</li>
-<li>[ ] 已用「背景、角色、前景、光效四层分开，文件结构清楚」「影子在独立层，没有画死在角色身上」「改角色动作时只动角色层，背景和光效不用重画」逐项判定并留下勾选记录。</li>
-<li>[ ] 保底版本与候选版本各有记录，失败原因可追溯。</li>
+<li>[ ] 背景、角色、前景、光效 4 层分开，隐藏任 1 层能说出少了什么</li>
+<li>[ ] 影子在独立层，角色平移 1 个身位后原位置 0 处残影</li>
+<li>[ ] 50% 低采样图能指出噪点落在 1 项</li>
+<li>[ ] 只调材质采样 1 次，总采样不变，2 张图差异可归因</li>
+<li>[ ] 去掉白闪后转场两边 1 条边仍能对齐</li>
+<li>[ ] 层名、采样参数与失败版截图齐全，接手人按文件重排 1 遍；失败原因可追溯。</li>
 </ul>
 <h2 id="section-9">可复用产出</h2>
-<p><a href="../../assets/templates/deep-compositing-2d3d-record.zh.md" download>下载2D/3D 合成：深度、边缘与运动记录模板（Markdown）</a></p>
-<p>模板包含条件表、A/B 变量日志、三道门槛判定、失败记录和验收栏。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<p><a href="../../assets/templates/deep-compositing-2d3d-record.zh.md" download>下载 2D/3D 合成记录模板（Markdown）</a> 模板包含本页专属字段：4 层清单与逐层隐藏结果、影子独立层与 1 个身位平移测试、50% 低采样落点、材质采样 1 次调整、转场 1 条对齐边、失败版截图。每份只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
 <h2 id="section-10">边界</h2>
 <ul>
 <li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
@@ -248,6 +259,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://context.tvcn.org/article/animation-history/">动画史：从赛璐珞到 3D</a>，下游读 <a href="https://post.tvcn.org/article/cg-integration/">CG 合成：光、影、雾一起对</a>，横向读 <a href="https://animation.tvcn.org/article/deep-loop-cycle-design/">循环动作：走、跑、呼吸的一次设计</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S63] <a href="https://docs.toonboom.com/">Toon Boom：官方文档</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -256,9 +268,9 @@
 </ul></aside>
 <div class="related"><a href="/article/deep-loop-cycle-design/">循环动作：走、跑、呼吸的一次设计 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/deep-render-budget/">渲染预算：先算，再渲 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/brand-film/">品牌片：先让人相信一句话 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/deep-3d-light-material/">← 上一篇</a>
+    <a href="../../article/deep-blockout-to-animatic/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/deep-render-budget/">下一篇 →</a>
+    <a href="../../article/deep-loop-cycle-design/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

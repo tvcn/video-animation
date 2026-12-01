@@ -51,19 +51,24 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>Animatic：配音、定时、改镜头</span></div>
-<header class="article-hero"><p class="eyebrow">动画 / 管线</p><h1>Animatic：配音、定时、改镜头</h1><p class="article-deck">Animatic 先放配音、定每条时长、再改分镜；没有声音，时间感是假的。</p><div class="article-meta"><span>2 分钟速读 + 7 分钟深读 · 现场手册</span><span>TVCN 动画组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">动画 / 管线</p><h1>Animatic：配音、定时、改镜头</h1><p class="article-deck">Animatic 先放配音、定每条时长、再改分镜；没有声音，时间感是假的。</p><div class="article-meta"><span>2 分钟速读 + 8 分钟深读 · 现场手册</span><span>TVCN 动画组</span><span>最后核对 2026-11-20</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">可复用产出</a></li><li><a href="#section-9">验收</a></li><li><a href="#section-10">延伸</a></li><li><a href="#section-11">深读</a></li><li><a href="#section-12">参考与延伸阅读</a></li></ol></nav>
 
 <article class="article-body"><p>Animatic 用临时配音、简单画面和准确时长，检查镜头能不能接、节奏是否成立。每个镜头标秒数，配音先录，不要等动画完成再配。</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">图解</h2>
 <figure data-media-id="animatic-pipeline-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/animatic-pipeline.svg" alt="Animatic：配音、定时、改镜头的结构示意图。">
-  <figcaption>看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110…”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“先录配音，按真实语速定时”和“每镜写秒数，总时长控制在目标 110%”两处，核对本页“Animatic 先放配音、定每条时长、再改分镜”是否在同一次回放里成立；只说有变化不算通过。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="method-ai-uncanny-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/method-ai-uncanny.svg" width="1280" height="720" alt="Animatic：配音、定时、改镜头与AI 不自然感诊断的对照示意图。">
+  <figcaption>对照<a href="https://tvcn.org/article/method-ai-uncanny/">AI 不自然感诊断</a>：看“脸、手、动作、声音、节奏分别定位，再选择重生成、修补或改镜头 没有时间和现象记录，就无法判断该重生成、修补还是改镜头”，再回本页核“Animatic 先放配音、定每条时长、再改分镜”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：把 animatic 当成可失败版本：如果这一版看不…</p>
+<p>任务：把 animatic 当成可失败版本：如果这一版看不懂故事，后面加原画和特效也不会补救</p>
 <p>结论：Animatic 先放配音、定每条时长、再改分镜；没有声音，时间感是假的。</p>
 <p><strong>先定时间，再定细节</strong></p>
 <p>把 animatic 当成可失败版本：如果这一版看不懂故事，后面加原画和特效也不会补救。</p>
@@ -85,7 +90,7 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：先录配音，按真实语速定时；每镜写秒数，总时长控制在目标 110…</td>
+<td>摘要与现场说明：先录配音，按真实语速定时；每镜写秒数，总时长控制在目标 110%</td>
 <td>Animatic 不是成品预览。不要在这里追求画面质量，但镜头长度和动作方向必须已经定下来</td>
 </tr>
 <tr>
@@ -108,33 +113,44 @@
 <ol><li>先录配音，按真实语速定时。</li><li>每镜写秒数，总时长控制在目标 110%。</li><li>再补画，先锁时间。</li></ol>
 
 <h2 id="section-5">完整例子</h2>
-<p>条件：Animatic 先放配音、定每条时长、再改分镜；</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。8 个镜头、24 fps、目标 30 秒、上限 33 秒（110%），scratch 配音按真实语速录 1 遍。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>先录配音，按真实语速定时</td>
-<td>配音按真实语速录好，每镜秒数来自它。</td>
+<td>按真实语速录 1 遍 scratch 配音，给 8 句台词各定 1 个时长</td>
+<td>8 个镜头时长都来自这 1 遍配音，逐句可核对</td>
 </tr>
 <tr>
 <td>2</td>
-<td>每镜写秒数，总时长控制在目标 110%</td>
-<td>总时长不超过目标 110%，时间先锁死。</td>
+<td>在 24 fps 时间线标 8 组入出点，每超 1 秒删 1 句</td>
+<td>8 组入出点齐全，总长停在 33 秒</td>
 </tr>
 <tr>
 <td>3</td>
-<td>再补画，先锁时间</td>
-<td>闭眼只听能听懂，睁眼静音能看懂。</td>
+<td>时间锁定后才补 1 版草图，按 8 个镜头画</td>
+<td>8 个镜头画面改动 0 个入出点</td>
+</tr>
+<tr>
+<td>4</td>
+<td>闭眼听 1 遍、睁眼静音看 1 遍</td>
+<td>2 遍都能说出 8 个镜头的先后顺序</td>
+</tr>
+<tr>
+<td>5</td>
+<td>temp 音乐只标 2 处留白，不进 1 条成品轨</td>
+<td>2 处留白可见，temp 音乐 0 条进交付</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 2 步若先画完 8 个镜头再配音，语速一改 8 组入出点全作废；退回第 1 步重录 1 遍配音，再重排 8 组入出点并复核 33 秒上限。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,7 +176,7 @@
 </tr>
 <tr>
 <td>Animatic 先放配音、定每条时长、再改分镜；</td>
-<td>把 animatic 当成可失败版本：如果这一版看不…</td>
+<td>把 animatic 当成可失败版本：如果这一版看不懂故事，后面加原画和特效也不会补救</td>
 <td>别先画完再配音；语速一改，所有镜头都要重排。</td>
 <td>闭眼只听能听懂，睁眼静音能看懂。</td>
 </tr>
@@ -182,7 +198,7 @@
 <ul><li>配音按真实语速录好，每镜秒数来自它。</li><li>总时长不超过目标 110%，时间先锁死。</li><li>闭眼只听能听懂，睁眼静音能看懂。</li></ul>
 
 <h2 id="section-10">延伸</h2>
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“每镜写秒数，总时长控制在目标 110…”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：30 秒配音和 6 格分镜。动作：先放配音，再给每格标秒数。通过信号：静音播放仍能看懂故事顺序。失败现象：没有声音时时间感是假的，后面加原画也救不回来。下一步：回到分镜重定每格时长，暂不加细节。</p>
 
 <!-- DEEP_DIVE_START -->
 <h2 id="section-11">深读</h2>
@@ -219,6 +235,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://story.tvcn.org/article/deep-coverage-board/">覆盖与分镜：从 Shot Sheet 到 Animatic</a>，下游读 <a href="https://post.tvcn.org/article/cutting-points/">剪辑点：信息、动作、视线与声音的交接</a>，横向读 <a href="https://animation.tvcn.org/article/deep-blockout-to-animatic/">从 Blockout 到 Animatic：一条可审的动画链</a>。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <ul>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender：官方手册</a> — 2026-11-26 访问。用于核对「Animatic 先锁三样，再进动画」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -227,9 +244,9 @@
 </ul><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="/article/animation-case/">短片复盘：从分镜到成片 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/animation-lip-sync/">口型：先对辅音，再画表情 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/documentary-template/">纪录模板：一个人、一件事、一个变化 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/mg-rhythm/">← 上一篇</a>
+    <a href="../../article/3d-pipeline/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/asset-handoff/">下一篇 →</a>
+    <a href="../../article/animation-case/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

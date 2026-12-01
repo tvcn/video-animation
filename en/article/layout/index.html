@@ -51,20 +51,20 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Layout: Camera and Asset Handoff</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Layout: Camera and Asset Handoff</h1><p class="article-deck">Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Layout: Camera and Asset Handoff</h1><p class="article-deck">Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>3D layout is not pretty placement. Draw the ground line, camera height and focal length first, then the character. With those three, space exists. Wrong scale makes later animation look pasted on.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="layout-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/layout-en.svg" alt="Structure diagram for Layout: Camera and Asset Handoff.">
-  <figcaption>Watch “Lock three things: camera, character scale, asset version.” and “Write the version number in the file header.”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Lock three things: camera, character scale, asset version." and "Write the version number in the file header."; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Block a playblast with simple boxes, check occlusion and silhouette…</p>
-<p>Conclusion：Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess.</p>
+<p>Task:Block a playblast with simple boxes, check occlusion and silhouette; do not add detail</p>
+<p>Conclusion:Layout locks camera, scale, and asset versions before animation. A vague handoff makes animators guess.</p>
 <p><strong>Layout starts with camera and ground</strong></p>
 <p>Block a playblast with simple boxes, check occlusion and silhouette; do not add detail.</p>
 
@@ -77,7 +77,7 @@
 <tr><td>Time</td><td>Shot length, key action beats</td><td>Animator invents the rhythm</td></tr>
 </tbody></table></div></div>
 <h3>Project-level checks</h3>
-<ol><li>Start with a grayscale blockout. Confirm silhouette and space before detail.</li><li>Mark camera move with three keys: start, middle, end. “Push in” is not a path.</li><li>Mark foot contact with the ground; floating feet are the most common layout failure.</li><li>Give animation, lighting and comp a shot-to-asset map so same-name assets do not overwrite each other.</li></ol>
+<ol><li>Start with a grayscale blockout. Confirm silhouette and space before detail.</li><li>Mark camera move with three keys: start, middle, end. "Push in" is not a path.</li><li>Mark foot contact with the ground; floating feet are the most common layout failure.</li><li>Give animation, lighting and comp a shot-to-asset map so same-name assets do not overwrite each other.</li></ol>
 <p>Review at final frame rate, not on stills. A beautiful still with bad motion means the layout path is wrong.</p>
 
 <h2 id="section-3">Conditions</h2>
@@ -92,12 +92,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Lock three things before handof…</td>
+<td>Summary and field note: Lock three things before handoff: camera, character scale, and asset version</td>
 <td>Layout is not the final shot. It can be rough, but camera, scale and timing must be locked; changing them later is the most expensive fix</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Start with a grayscale bloc…</td>
+<td>Field practice: Start with a grayscale blockout</td>
 <td>Do not leave the camera live in layout; changing it after animation starts is rework</td>
 </tr>
 <tr>
@@ -133,13 +133,13 @@
 </tr>
 <tr>
 <td>2</td>
-<td>Mark camera move with three keys: start, middle, end. “Push in” is not a path</td>
-<td>The file header shows version and dependencies so animators do…</td>
+<td>Mark camera move with three keys: start, middle, end. "Push in" is not a path</td>
+<td>The file header shows version and dependencies so animators do not guess</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Mark foot contact with the ground; floating feet are the most common layout failure</td>
-<td>Animation does not change the camera and the final shot…</td>
+<td>Animation does not change the camera and the final shot matches layout</td>
 </tr>
 <tr>
 <td>4</td>
@@ -166,16 +166,16 @@
 <td>Camera, character scale, and asset version are locked and versioned.</td>
 </tr>
 <tr>
-<td>Do not leave the camera live in layout; changing it…</td>
+<td>Do not leave the camera live in layout; changing it after animation starts is rework</td>
 <td>Animate to the layout without changing the camera.</td>
-<td>Check 1 is only staged (“Camera, character scale, and asset…</td>
-<td>The file header shows version and dependencies so animators do…</td>
+<td>Check 1 is only staged ("Camera, character scale, and asset version are locked and versioned</td>
+<td>The file header shows version and dependencies so animators do not guess</td>
 </tr>
 <tr>
 <td>Layout locks camera</td>
-<td>Block a playblast with simple boxes, check occlusion and silhouette…</td>
-<td>Do not leave the camera live in layout; changing it…</td>
-<td>Animation does not change the camera and the final shot…</td>
+<td>Block a playblast with simple boxes, check occlusion and silhouette; do not add detail.</td>
+<td>Do not leave the camera live in layout; changing it after animation starts is rework</td>
+<td>Animation does not change the camera and the final shot matches layout</td>
 </tr>
 </tbody>
 </table></div>
@@ -183,7 +183,7 @@
 <p>Do not leave the camera live in layout; changing it after animation starts is rework.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Camera, character scale, and asset version are…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The file header shows version and dependencies…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave the camera live in layout; changing it after animation starts is rework.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("Camera, character scale, and asset version are locked and versioned"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The file header shows version and dependencies so animators do not guess"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not leave the camera live in layout; changing it after animation starts is rework.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/layout-record.en.md" download>Download the Layout: Camera and Asset Handoff work record (Markdown)</a></p>
@@ -195,7 +195,7 @@
 <ul><li>Camera, character scale, and asset version are locked and versioned.</li><li>The file header shows version and dependencies so animators do not guess.</li><li>Animation does not change the camera and the final shot matches layout.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Write the version number in the file header.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong>Condition: simple blocks and a playblast. Action: lock camera, proportions and asset version, then check occlusion and silhouette. Pass signal: silhouettes read clearly and occlusion is decidable at block stage. Failure: an unclear handoff leaves the animator guessing camera and version. Next: write the camera number, proportions and asset version into the handoff sheet.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -207,16 +207,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://tvcn.org/en/article/method-no-coverage/">You Have No Coverage</a> upstream, <a href="https://post.tvcn.org/en/article/archive-reuse/">Archive and Asset Reuse: Make the Next Film Faster</a> downstream and <a href="https://animation.tvcn.org/en/article/asset-handoff/">Asset Handoff: Names, Versions, Cache</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Layout starts with camera and ground” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Layout starts with camera and ground" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="../../../en/article/lighting-3d/">3D Lighting: Three Points and HDRI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/loop-cycle/">Loop Cycle: Match the First and Last Frame <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/render/">← Previous</a>
+    <a href="../../../en/article/deep-rig-handoff/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/armature/">Next →</a>
+    <a href="../../../en/article/lighting-3d/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

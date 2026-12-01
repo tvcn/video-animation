@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap">
     <div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>定格动画：一张一张拍</span></div>
-    <header class="article-hero"><p class="eyebrow">动画 / 定格</p><h1>定格动画：一张一张拍</h1><p class="article-deck">先算曝光帧数与每帧位移，再锁相机、灯和场景，先拍稳定性测试片；附 48 次曝光构造例子、故障决策表和可下载拍摄记录表。</p><div class="article-meta"><span>2 分钟速读 + 10 分钟深读 · 入门</span><span>TVCN 动画组</span><span>最后核对 2026-11-20</span><span class="deep-badge">DEEP / 7 MIN</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">任务与结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">继续往下：给已经在拍的人</a></li><li><a href="#section-12">参考与延伸阅读</a></li><li><a href="#section-13">来源与方法说明</a></li></ol></nav>
+    <header class="article-hero"><p class="eyebrow">动画 / 定格</p><h1>定格动画：一张一张拍</h1><p class="article-deck">先算曝光帧数与每帧位移，再锁相机、灯和场景，先拍稳定性测试片；附 48 次曝光构造例子、故障决策表和可下载拍摄记录表。</p><div class="article-meta"><span>2 分钟速读 + 11 分钟深读 · 入门</span><span>TVCN 动画组</span><span>最后核对 2026-11-20</span><span class="deep-badge">DEEP / 7 MIN</span></div></header><nav class="article-toc" aria-label="本文目录"><span class="toc-label">本文目录</span><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">任务与结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收清单</a></li><li><a href="#section-9">可复用产出</a></li><li><a href="#section-10">边界</a></li><li><a href="#section-11">继续往下：给已经在拍的人</a></li><li><a href="#section-12">参考与延伸阅读</a></li><li><a href="#section-13">来源与方法说明</a></li></ol></nav>
     
     
     <article class="article-body"><!-- DEEP_DIVE_START -->
@@ -60,6 +60,11 @@
 <figure class="article-diagram" data-media-id="stop-motion-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/stop-motion.svg" width="1280" height="720" alt="定格拍摄先锁定相机、灯光、曝光与场景，再把总帧数拆成可测量的逐帧位移；测试片出现闪烁或支架漂移时回到对应锁定项，稳定后才进入正式拍摄。">
   <figcaption>看左侧四个锁定项是否共用同一份设置记录，再看右侧每段位移能否用尺子复现。测试片失败时只改一个变量并重拍；不要用后期稳定代替现场排查。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="stop-motion-set-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/stop-motion-set.svg" width="1280" height="720" alt="定格动画曝光位移与布景透视线的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/stop-motion-set/">定格布景</a>的透视线：看“相机、灯光、曝光锁定后，标尺是否还在原位”，再回本页数曝光张数与位移；布景漂移会让逐帧移动前功尽弃。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -331,6 +336,7 @@
 </ul>
 <h2 id="section-11">继续往下：给已经在拍的人</h2>
 <p>需要两遍曝光制作运动模糊时，读 <a href="https://animation.tvcn.org/article/stop-motion-motion-blur/">定格运动模糊：拍两遍</a>；需要布景尺度与透视线时，读 <a href="https://animation.tvcn.org/article/stop-motion-set/">定格布景：尺度与透视线</a>；需要让制作选择服务于一句话时，读 <a href="https://formats.tvcn.org/article/brand-film/">品牌片：先让人相信一句话</a>。</p>
+<p>要知道定格为什么要先锁住画面里的物理条件，先读 <a href="https://context.tvcn.org/article/animation-history/">动画史：从赛璐珞到 3D</a>。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <p>Kodak 资料用于理解胶片曝光与扫描背景，Blender 手册用于核对图像序列回放和帧率概念，Britannica 用于核对定格技术背景。它们不提供本例灯具、相机或轨道的实测参数。逐段用途见下方来源与方法说明。</p>
 <!-- DEEP_DIVE_END --><p class="media-disclosure"><strong>图片说明</strong>：本页封面、图解与步骤图是编辑示意或结构图，不是本页实测照片，也不能当作器材测试证据；AI 辅助生成的图会在图注标出。判断器材或画面，以正文的测试条件与现场记录为准。</p></article><figure class="article-media inline-media" data-image-nature="editorial-illustration">
@@ -362,9 +368,9 @@
 <div class="related"><a href="/article/stop-motion-motion-blur/">定格运动模糊：拍两遍 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/stop-motion-set/">定格布景：尺度与透视线 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/brand-film/">品牌片：先让人相信一句话 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
     <nav class="article-nav"><a href="/article/2d-animation"><span class="mono">上一篇</span>2D 动画：关键帧、Breakdown、循环</a><a href="/article/3d-pipeline"><span class="mono">下一篇</span>3D 动画管线：从 blockout 到渲染</a></nav>
   </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/2d-animation/">← 上一篇</a>
+    <a href="../../article/run-cycle/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/3d-pipeline/">下一篇 →</a>
+    <a href="../../article/stop-motion-motion-blur/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

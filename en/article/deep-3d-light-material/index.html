@@ -51,7 +51,7 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>3D light and material: one variable at a time</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / Deep guide</p><h1>3D light and material: one variable at a time</h1><p class="article-deck">Light and material disguise each other; lock one before judging the other.</p><div class="article-meta"><span>8 min read · Deep guide</span><span><a href="https://tvcn.org/en/about/#desk-animation">TVCN Animation Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Boundaries</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / Deep guide</p><h1>3D light and material: one variable at a time</h1><p class="article-deck">Light and material disguise each other; lock one before judging the other.</p><div class="article-meta"><span>9 min read · Deep guide</span><span><a href="https://tvcn.org/en/about/#desk-animation">TVCN Animation Desk</a></span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">How to do it</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Acceptance checklist</a></li><li><a href="#section-9">Reusable output</a></li><li><a href="#section-10">Boundaries</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Light and material disguise each other; lock one before judging the other. This page joins 3D Lighting: Three Points and HDRI, Materials: Roughness and Specular and Render: Samples and Noise into a deliverable chain: write the condition, run one small experiment against three gates, and accept with one shared record.</p>
 <!-- DEEP_DIVE_START -->
@@ -61,11 +61,16 @@
   <img src="../../../assets/notes/deep-3d-light-material-en.svg" width="1280" height="720" alt="Decision map for 3D light and material: one variable at a time: conditions, three gates, same-condition comparison and acceptance.">
   <figcaption>Read from 3D Lighting: Three Points and HDRI on the left: set the input with With HDRI off, the key already defines form, act with Fill and rim do their jobs without flattening the key, and accept with HDRI stays at 20 to 30 percent and does not take over. Return to the single page when a gate fails. Original TVCN diagram, not a photograph. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="3d-pipeline-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/3d-pipeline-en.svg" width="1280" height="720" alt="Comparison diagram of 3D light and material: one variable at a time and The 3D Pipeline: Blockout to Render.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/3d-pipeline/">The 3D Pipeline: Blockout to Render</a>: check whether A shot passes blockout, then verify Light and material disguise each other here; if the two do not match, return to the source record. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task: in one working session, join 3D Lighting: Three Points and HDRI, Materials: Roughness and Specular and Render: Samples and Noise into a closed loop. Deliver a fallback version, a candidate that differs in one variable, and a hand-off record.</p>
-<p>Conclusion: set the input with With HDRI off, the key already defines form, run one minimal action with Fill and rim do their jobs without flattening the key, and judge hand-off with HDRI stays at 20 to 30 percent and does not take over. If any gate fails, repair that single point on its own page; do not hide it inside the longer chain.</p>
+<p>Task: connect three-point lighting, material and render sampling in one session, and deliver a sheet with light intensity, HDRI share and roughness values.</p>
+<p>Conclusion: turn HDRI off so the key light alone shapes the form; compare roughness 0.2 and 0.8 on 2 spheres; keep HDRI at 20% to 30% and locate noise on a 50% low-sample image. If a step shows no difference, stop and fix that step.</p>
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -84,12 +89,12 @@
 <tr>
 <td>Intermediate result of Materials: Roughness and Specular</td>
 <td>Single page, sample or project file</td>
-<td>Do not hide material with texture; wrong roughness looks like pap…</td>
+<td>Do not hide material with texture; wrong roughness looks like paper even with fine detail.</td>
 </tr>
 <tr>
 <td>Hand-off gate of Render: Samples and Noise</td>
 <td>Single page and a third review</td>
-<td>Do not brute-force noise with total samples; without the source, …</td>
+<td>Do not brute-force noise with total samples; without the source, render time is spent in the wrong place.</td>
 </tr>
 <tr>
 <td>Record and playback</td>
@@ -106,48 +111,57 @@
 <p>This page is for creators who know the three single pages and need to join them inside a fixed time. It is not a substitute for formal training and does not present one tool workflow as the only answer.</p>
 <h2 id="section-4">How to do it</h2>
 <ol>
-<li>Write material, environment and acceptance in three rows; copy With HDRI off, the key already defines form into the first row.</li>
-<li>Run only 3D Lighting: Three Points and HDRI for 20 minutes. Do not add the method from Materials: Roughness and Specular.</li>
-<li>Attach Materials: Roughness and Specular: treat Fill and rim do their jobs without flattening the key as a mid-point gate and stop there if it fails.</li>
-<li>Use Render: Samples and Noise as a control and judge the visible change with HDRI stays at 20 to 30 percent and does not take over.</li>
-<li>Change one variable per round; archive the failed and successful versions together.</li>
-<li>Ask another person to repeat from the record for 10 minutes. The job is done only when they can restate the order and the gates.</li>
+<li>Turn HDRI off, render 1 sphere with the key light only and record 1 terminator edge.</li>
+<li>Render HDRI at 20% and 30%, one image each, and check that key direction and edge position stay the same.</li>
+<li>Under the same light, render 2 spheres at roughness 0.2 and 0.8 and describe the highlight-size difference.</li>
+<li>Delete the texture and judge the bare material first, then put 1 texture back.</li>
+<li>Render 1 image at 50% sampling, look at light and material samples separately and adjust each once.</li>
+<li>Put intensity, HDRI share and roughness in the hand-off sheet; ask for 1 test-sphere re-render.</li>
 </ol>
-<p>This order makes the input checkable, the action observable and the hand-off defensible. Starting with a complete result usually turns a single-point fault into a vague capability problem.</p>
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: a TVCN composite exercise, not a client case or a measurement. One 20-minute session; versions A and B differ in one variable; all three gates are judged item by item.</p>
+<p>Conditions: TVCN-written drill, not a client case or a field test. HDRI uses 20% and 30% settings, roughness uses 0.2 and 0.8 on 2 spheres, and the low-sample image is fixed at 50%.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
-<th scope="col">Result and check</th>
+<th scope="col">Input and action</th>
+<th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Write the condition sheet with With HDRI off, the key already defines form and lock material and equipment</td>
-<td>Three rows complete; another person can restate the input</td>
+<td>Turn HDRI off; render 1 sphere with key light only</td>
+<td>Form reads; 1 terminator edge has a clear direction and position</td>
 </tr>
 <tr>
 <td>2</td>
-<td>Make version A using only 3D Lighting: Three Points and HDRI</td>
-<td>Continue only when With HDRI off, the key already defines form holds</td>
+<td>Render HDRI at 20% and 30%, 1 image each</td>
+<td>Key direction stays the same in 2 images; the edge stays on the same side</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Make version B by adding Materials: Roughness and Specular and checking Fill and rim do their jobs without flattening the key</td>
-<td>The two versions differ in one variable</td>
+<td>Render 2 spheres at roughness 0.2 and 0.8 under 1 light</td>
+<td>Highlight-size difference is spoken aloud, not just a colour swap</td>
 </tr>
 <tr>
 <td>4</td>
-<td>Review with Render: Samples and Noise against HDRI stays at 20 to 30 percent and does not take over</td>
-<td>Keep the change if a difference is observable; otherwise revert</td>
+<td>Confirm highlights with texture off, then restore 1 texture</td>
+<td>Highlight difference remains; the texture does not hide the material</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Render 1 image at 50% sampling; adjust light and material samples once each</td>
+<td>Noise is traced to 1 source; total samples do not double</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Log intensity, share and roughness; ask for 1 sphere re-render</td>
+<td>The next person reproduces key direction in 1 attempt without guessing HDRI state</td>
 </tr>
 </tbody>
 </table></div>
-<p>Final decision: keep the fallback that passes all three gates. Replace it only when the candidate still shows an observable difference under the same conditions; otherwise revert and record why.</p>
+<p>Failure contrast: if the terminator disappears at 30% HDRI in step 2, return to the key-light-first check and drop the share back to 20% for 1 more render. Do not replace the test sphere with 1 finished frame full of ambient light; then the key direction cannot be located at re-render.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,28 +174,28 @@
 </thead>
 <tbody>
 <tr>
-<td>Do not start with HDRI; environment light hides the form.</td>
-<td>Rewrite row one of the condition sheet as a tickable version of With HDRI off, the key already defines form</td>
-<td>Return to the single page 3D Lighting: Three Points and HDRI</td>
-<td>A third person can restate the input</td>
+<td>HDRI hides the terminator created by the key light</td>
+<td>Turn HDRI off and render a sphere test with the key alone</td>
+<td>Bring HDRI back at 20 percent and compare</td>
+<td>With HDRI off the terminator stays clear; adding HDRI does not move its direction</td>
 </tr>
 <tr>
-<td>Do not hide material with texture; wrong roughness looks like pap…</td>
-<td>Revert to fallback and keep one change</td>
-<td>Isolate the point in a 10-minute test</td>
-<td>Playbacks differ in one variable only</td>
+<td>Roughness is shown only by swapping textures, and all three spheres have the same highlight</td>
+<td>Keep textures fixed and render 0.2 and 0.8 side by side</td>
+<td>Remove textures first and judge the bare material balls</td>
+<td>The highlight sizes under one light can be named on the spot</td>
 </tr>
 <tr>
-<td>Do not brute-force noise with total samples; without the source, …</td>
-<td>Rewrite HDRI stays at 20 to 30 percent and does not take over as a visible or audible action</td>
-<td>Move to a closer observation point</td>
-<td>The change is visible without explanation</td>
+<td>Total samples are raised to crush noise and render time doubles</td>
+<td>Run a 50 percent sample pass and inspect light samples and material samples separately</td>
+<td>Change only material samples and hold light samples still</td>
+<td>The low-sample pass shows whether noise comes from the light or the material, not an even grain</td>
 </tr>
 <tr>
-<td>The next person cannot repeat the result</td>
-<td>Complete the variable log and keep the failed version</td>
-<td>Agree a same-condition review time</td>
-<td>They finish one independent run from the record</td>
+<td>A colleague renders the same file with a different sense of form</td>
+<td>Write key intensity, HDRI share and roughness values into the hand-off sheet</td>
+<td>Ask them to render one HDRI-off sphere first</td>
+<td>They reproduce the key direction without guessing whether HDRI is on</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,41 +210,38 @@
 </thead>
 <tbody>
 <tr>
-<td>Do not start with HDRI; environment light hides the form.</td>
-<td>Input conditions were never written in a checkable form</td>
-<td>Rewrite row one with With HDRI off, the key already defines form</td>
+<td>Form and mood collapse into one ambient layer</td>
+<td>HDRI was set before the key and the key has no job shaping form</td>
+<td>Turn HDRI off, rebuild the key, then hold HDRI at 20–30 percent</td>
 </tr>
 <tr>
-<td>Do not hide material with texture; wrong roughness looks like pap…</td>
-<td>Both versions changed several factors, so nothing can be attributed</td>
-<td>Revert and keep a single change</td>
+<td>Finer textures look more like paper and the material never changes</td>
+<td>Texture was used instead of a roughness judgement</td>
+<td>Remove texture, compare 0.2 and 0.8 highlights, then put texture back</td>
 </tr>
 <tr>
-<td>Do not brute-force noise with total samples; without the source, …</td>
-<td>The acceptance line states a conclusion, not an observable signal</td>
-<td>Rewrite HDRI stays at 20 to 30 percent and does not take over as a concrete action or state</td>
+<td>Total samples double but noise stays in the shadows</td>
+<td>Light samples and material samples were never separated</td>
+<td>Adjust the matching sampler and check again on a 50 percent pass</td>
 </tr>
 <tr>
-<td>Another person cannot repeat the result</td>
-<td>Failed versions and the variable log were not kept</td>
-<td>Archive the failure and complete the log</td>
+<td>The key direction changes after another artist renders the file</td>
+<td>The hand-off recorded only the final image, not HDRI share or light values</td>
+<td>Add intensity, share and roughness values, then re-render the sphere test</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-8">Acceptance checklist</h2>
 <ul>
-<li>[ ] With HDRI off, the key already defines form</li>
-<li>[ ] Fill and rim do their jobs without flattening the key</li>
-<li>[ ] HDRI stays at 20 to 30 percent and does not take over</li>
-<li>[ ] Three spheres show clearly different highlight sizes under one light</li>
-<li>[ ] The difference between 0.2 and 0.8 roughness is nameable, not just color</li>
-<li>[ ] Texture is added after material approval and does not hide highlight issues</li>
-<li>[ ] All three gates (With HDRI off, the key already defines form; Fill and rim do their jobs without flattening the key; HDRI stays at 20 to 30 percent and does not take over) were checked and ticked in the record.</li>
-<li>[ ] Both the fallback and the candidate version have records and the failure reason is traceable.</li>
+<li>[ ] With HDRI off, 1 terminator edge is clear and the key light shapes the form</li>
+<li>[ ] 2 HDRI images at 20% and 30% keep the same key direction</li>
+<li>[ ] 2 spheres at roughness 0.2 and 0.8 show a describable highlight difference</li>
+<li>[ ] Texture is removed for the material check and then 1 texture is restored</li>
+<li>[ ] 1 image at 50% sampling locates noise; light and material samples are adjusted once each</li>
+<li>[ ] Intensity, share and roughness are logged; the next person re-renders 1 sphere; failures are archived with reasons.</li>
 </ul>
 <h2 id="section-9">Reusable output</h2>
-<p><a href="../../../assets/templates/deep-3d-light-material-record.en.md" download>Download the 3D light and material: one variable at a time record template (Markdown)</a></p>
-<p>The template contains a condition sheet, an A/B variable log, three gate checks, a failure record and an acceptance column. Copy one per session and record only observable facts.</p>
+<p><a href="../../../assets/templates/deep-3d-light-material-record.en.md" download>Download the lighting and material record template (Markdown)</a> Page-specific fields: 1 sphere with HDRI off, 2 images at 20% and 30%, 2 spheres at roughness 0.2 and 0.8, 50% low-sample noise location, 1 adjustment each to light and material samples, and logged intensity/share values. Record only observable facts, not "looks like paper".</p>
 <h2 id="section-10">Boundaries</h2>
 <ul>
 <li>This is a TVCN composite exercise with no named client, measurement sample or success rate. Every result is a judgement criterion, not measured data.</li>
@@ -248,16 +259,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://story.tvcn.org/en/article/scene-sequence/">A Sequence: Three Scenes, One Change</a> upstream, <a href="https://post.tvcn.org/en/article/secondary-correction/">Secondary Correction: Change One Area</a> downstream and <a href="https://animation.tvcn.org/en/article/deep-compositing-2d3d/">2D/3D compositing: depth, edge and motion</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Problem” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Judgement” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Problem" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Judgement" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/deep-animation-qc/">Animation QC: from shot to asset <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/deep-blockout-to-animatic/">From blockout to animatic: a reviewable animation chain <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/brand-film/">Brand Film: Make Them Believe One Sentence <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/deep-rig-handoff/">← Previous</a>
+    <a href="../../../en/article/deep-2d-layer-depth/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/deep-compositing-2d3d/">Next →</a>
+    <a href="../../../en/article/deep-animation-acting/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

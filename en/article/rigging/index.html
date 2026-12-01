@@ -51,20 +51,25 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Rigging: Make the Joints Turn</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Rigging: Make the Joints Turn</h1><p class="article-deck">Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">Deep dive</a></li><li><a href="#section-12">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Rigging: Make the Joints Turn</h1><p class="article-deck">Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.</p><div class="article-meta"><span>8 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">Deep dive</a></li><li><a href="#section-12">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>A rig must first do three things: elbows and knees bend one way, shoulders lift, head turns. Limit each joint and test weights before adding dozens of controls.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="rigging-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/rigging-en.svg" alt="Structure diagram for Rigging: Make the Joints Turn.">
-  <figcaption>Watch “Rotate shoulder, elbow, and knee, ten frames each.” and “If the mesh collapses, fix weights before adding”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Rotate shoulder, elbow, and knee, ten frames each." and "If the mesh collapses, fix weights before adding"; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-rig-handoff-core" data-image-nature="editorial-illustration">
+  <img src="../../../assets/notes/deep-rig-handoff-en.svg" width="1280" height="720" alt="Comparison diagram of Rigging: Make the Joints Turn and Rig handoff: from movable to deliverable.">
+  <figcaption>Compare <a href="https://animation.tvcn.org/en/article/deep-rig-handoff/">Rig handoff: from movable to deliverable</a>: see how a rig handoff turns "pullable" into "handover-ready", then verify here that your joints turn correctly first; fine weights are useless if the joint will not turn. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Test extreme poses: arms overhead, deep squat, turn.</p>
-<p>Conclusion：Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.</p>
+<p>Task:Test extreme poses: arms overhead, deep squat, turn.</p>
+<p>Conclusion:Rigging makes joints turn correctly before skin looks good; if the joint fails, weights cannot save it.</p>
 <p><strong>The joint turns, the weights do not tear</strong></p>
 <p>Test extreme poses: arms overhead, deep squat, turn. Check armpits, knees and hips for tearing. Fix weights first, not with corrective shapes.</p>
 
@@ -80,12 +85,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Rotate shoulder, elbow, and knee…</td>
+<td>Summary and field note: Rotate shoulder, elbow, and knee for ten frames each</td>
 <td>Complexity is not professionalism. A simple skeleton that survives the shots beats a feature-rich rig that breaks every time</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Rotate shoulder, elbow, and k…</td>
+<td>Field practice: Rotate shoulder, elbow, and knee for ten frames each</td>
 <td>Do not add bones to fix collapse; wrong weights get messier with more bones</td>
 </tr>
 <tr>
@@ -104,33 +109,39 @@
 <ol><li>Rotate shoulder, elbow, and knee, ten frames each.</li><li>If the mesh collapses, fix weights before adding bones.</li><li>Only animate after all three joints reach their limits.</li></ol>
 
 <h2 id="section-5">Worked example</h2>
-<p>Conditions: Windows 11; public Blender 4.x / After Effects 2025 workflows; not every version behaves the same.</p>
+<p>Conditions: TVCN-authored walkthrough, not a client case or measurement. Rotate shoulder, elbow and knee for 10 frames each (30 frames total), fix any collapse with 1 weight set and no new bones, and keep 1 rig version.</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">Step</th>
-<th scope="col">Operation</th>
+<th scope="col">Input and action</th>
 <th scope="col">Observable result</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>Rotate shoulder, elbow, and knee, ten frames each</td>
-<td>Shoulder, elbow, and knee reach their limits without mesh collapse.</td>
+<td>Rotate 3 joints — shoulder, elbow and knee — for 10 frames each</td>
+<td>3 joints give 30 frames and each reaches 1 limit</td>
 </tr>
 <tr>
 <td>2</td>
-<td>If the mesh collapses, fix weights before adding bones</td>
-<td>Collapse was fixed with weights, not covered by extra bones.</td>
+<td>Fix collapse with 1 weight set only, add 0 bones</td>
+<td>0 new bones appear and the collapse clears after 1 weight set</td>
 </tr>
 <tr>
 <td>3</td>
-<td>Only animate after all three joints reach their limits</td>
-<td>Ten-frame rotation playback shows no tearing or pinching.</td>
+<td>Replay 30 frames and find 1 first pinching frame</td>
+<td>30 frames show 0 tears and the pinch is locatable to 1 frame</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Keep 1 rig version and hand it to 1 animator to open</td>
+<td>They retrieve the same 3 joints from 1 version number</td>
 </tr>
 </tbody>
 </table></div>
+<p>Failure contrast: If step 2 adds 2 bones to cover the collapse, 30 frames reveal a new pinch. Remove the 2 bones, change 1 weight set and replay 30 frames.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -149,15 +160,15 @@
 <td>Shoulder, elbow, and knee reach their limits without mesh collapse.</td>
 </tr>
 <tr>
-<td>Do not add bones to fix collapse; wrong weights get…</td>
+<td>Do not add bones to fix collapse; wrong weights get messier with more bones</td>
 <td>Only animate after all three joints reach their limits.</td>
-<td>Check 1 is only staged (“Shoulder, elbow, and knee reach…</td>
+<td>Check 1 is only staged ("Shoulder, elbow, and knee reach their limits without mesh collapse</td>
 <td>Collapse was fixed with weights, not covered by extra bones.</td>
 </tr>
 <tr>
 <td>Rigging makes joints turn correctly before skin looks good;</td>
 <td>Test extreme poses: arms overhead, deep squat, turn.</td>
-<td>Do not add bones to fix collapse; wrong weights get…</td>
+<td>Do not add bones to fix collapse; wrong weights get messier with more bones</td>
 <td>Ten-frame rotation playback shows no tearing or pinching.</td>
 </tr>
 </tbody>
@@ -166,7 +177,7 @@
 <p>Do not add bones to fix collapse; wrong weights get messier with more bones.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Shoulder, elbow, and knee reach their limits w…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“Collapse was fixed with weights, not covered b…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("Shoulder, elbow, and knee reach their limits without mesh collapse"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("Collapse was fixed with weights, not covered by extra bones"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not add bones to fix collapse; wrong weights get messier with more bones.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/rigging-record.en.md" download>Download the Rigging: Make the Joints Turn work record (Markdown)</a></p>
@@ -178,7 +189,7 @@
 <ul><li>Shoulder, elbow, and knee reach their limits without mesh collapse.</li><li>Collapse was fixed with weights, not covered by extra bones.</li><li>Ten-frame rotation playback shows no tearing or pinching.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “If the mesh collapses, fix weights before adding”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p>
+<p><strong>10-minute exercise:</strong>Condition: a rigged character. Action: test three extreme poses: arms overhead, deep squat and torso twist. Pass signal: armpits, knees and hips show no tearing. Failure: a joint that cannot rotate makes fine weights useless. Next: fix the joint rotation axis first, then revisit torn weights.</p>
 
 <!-- DEEP_DIVE_START -->
 <h2 id="section-11">Deep dive</h2>
@@ -207,16 +218,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://story.tvcn.org/en/article/character-arc/">Character Arc: Not Better, Different Choices</a> upstream, <a href="https://tools.tvcn.org/en/article/animation-software/">Animation Software: 2D, 3D, Stop Motion</a> downstream and <a href="https://animation.tvcn.org/en/article/blockout/">Blockout: Proportions and Camera First</a> sideways.</p>
 <h2 id="section-12">References and further reading</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “The joint turns, the weights do not tear” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "The joint turns, the weights do not tear" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul></aside>
 <div class="related"><a href="../../../en/article/run-cycle/">Run Cycle: Feet and Center of Gravity <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/stop-motion/">Stop Motion: One Frame at a Time <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/animation-principles/">← Previous</a>
+    <a href="../../../en/article/render/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/mg-typography/">Next →</a>
+    <a href="../../../en/article/run-cycle/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

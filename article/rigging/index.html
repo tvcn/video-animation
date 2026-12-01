@@ -58,7 +58,12 @@
 <h2 id="section-1">图解</h2>
 <figure data-media-id="rigging-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/rigging.svg" alt="绑定：让关节能转的结构示意图。">
-  <figcaption>看“先转肩、肘、膝三个关节，各拍 10 …”和“如果网格塌陷，先调权重，不要加更多骨…”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“先先转肩、肘、膝三个关节，各拍 10 帧”和“如果网格塌陷，先调权重，不要加更多骨骼”两处，核对本页“绑定先让关节转得对，再让皮肤变形好看”是否在同一次回放里成立；只说有变化不算通过。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+
+<figure class="article-diagram" data-media-id="deep-rig-handoff-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-rig-handoff.svg" width="1280" height="720" alt="绑定：让关节能转与绑定交接：把“能拉”做成“能交”的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-rig-handoff/">绑定交接：把“能拉”做成“能交”</a>：看绑定交接怎么把“能拉”做成“能交”；再回本页核自己的关节是不是先转对了，权重再细但关节转不动就没用。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -80,7 +85,7 @@
 <tbody>
 <tr>
 <td>核心用途</td>
-<td>摘要与现场说明：先转肩、肘、膝三个关节，各拍 10 帧；如果网格塌陷，先调权重，不…</td>
+<td>摘要与现场说明：先转肩、肘、膝三个关节，各拍 10 帧；如果网格塌陷，先调权重，不要加更多骨骼</td>
 <td>绑定不是越复杂越专业。一个能稳定完成片中动作的简单骨架，胜过一个功能多但每次都炸的复杂 rig</td>
 </tr>
 <tr>
@@ -103,33 +108,39 @@
 <ol><li>先转肩、肘、膝三个关节，各拍 10 帧。</li><li>如果网格塌陷，先调权重，不要加更多骨骼。</li><li>三个关节都能转到极限再进动画。</li></ol>
 
 <h2 id="section-5">完整例子</h2>
-<p>条件：Windows 11；Blender 4.x / After Effects 2025 公开流程；不声称所有版本一致。</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。肩、肘、膝 3 个关节各转 10 帧（共 30 帧），塌陷处只调 1 组权重不加骨骼，留 1 个 rig 版本号。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
+<th scope="col">输入与动作</th>
 <th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>先转肩、肘、膝三个关节，各拍 10 帧</td>
-<td>肩、肘、膝三个关节都能转到极限，网格没有塌陷。</td>
+<td>转肩、肘、膝 3 个关节，各录 10 帧</td>
+<td>3 个关节共 30 帧，各到 1 次极限</td>
 </tr>
 <tr>
 <td>2</td>
-<td>如果网格塌陷，先调权重，不要加更多骨骼</td>
-<td>塌陷处先调权重，不是靠加骨骼盖住。</td>
+<td>塌陷处只调 1 组权重，不加骨骼</td>
+<td>0 根新骨骼，塌陷在 1 组权重后消失</td>
 </tr>
 <tr>
 <td>3</td>
-<td>三个关节都能转到极限再进动画</td>
-<td>十帧旋转回放，皮肤没有突然的撕裂或夹面。</td>
+<td>回放 30 帧，逐帧找 1 个夹面首帧</td>
+<td>30 帧里 0 处撕裂，夹面可定位到 1 帧</td>
+</tr>
+<tr>
+<td>4</td>
+<td>留 1 个 rig 版本号，交 1 位动画师打开</td>
+<td>对方按 1 个版本号取到同一套 3 关节</td>
 </tr>
 </tbody>
 </table></div>
+<p>失败对照：第 2 步若加 2 根骨骼盖塌陷，30 帧回放会出现新的夹面；减回 0 根新骨骼，只改 1 组权重再放 30 帧。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -177,7 +188,7 @@
 <ul><li>肩、肘、膝三个关节都能转到极限，网格没有塌陷。</li><li>塌陷处先调权重，不是靠加骨骼盖住。</li><li>十帧旋转回放，皮肤没有突然的撕裂或夹面。</li></ul>
 
 <h2 id="section-10">延伸</h2>
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“如果网格塌陷，先调权重，不要加更多骨…”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一个已绑定的角色。动作：做抬手过头、深蹲、转身三个极限姿势。通过信号：腋下、膝盖、胯部不撕裂。失败现象：关节点转不动，权重再细也救不了。下一步：先修关节旋转轴，再回头调撕裂处的权重。</p>
 
 <!-- DEEP_DIVE_START -->
 <h2 id="section-11">深读</h2>
@@ -206,6 +217,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://story.tvcn.org/article/character-arc/">人物弧光：不是变好，是选择变了</a>，下游读 <a href="https://tools.tvcn.org/article/animation-software/">动画软件：2D、3D、定格</a>，横向读 <a href="https://animation.tvcn.org/article/blockout/">Blockout：先定比例和机位</a>。</p>
 <h2 id="section-12">参考与延伸阅读</h2>
 <ul>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender：官方手册</a> — 2026-11-26 访问。用于核对「关节能转，权重不撕」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -213,9 +225,9 @@
 </ul></aside>
 <div class="related"><a href="/article/run-cycle/">跑步循环：脚与重心 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/stop-motion/">定格动画：一张一张拍 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/documentary-template/">纪录模板：一个人、一件事、一个变化 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/animation-principles/">← 上一篇</a>
+    <a href="../../article/render/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/mg-typography/">下一篇 →</a>
+    <a href="../../article/run-cycle/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

@@ -58,7 +58,7 @@
 <h2 id="section-1">图解</h2>
 <figure data-media-id="2d-compositing-core" data-image-nature="editorial-illustration">
   <img src="../../assets/notes/2d-compositing.svg" alt="二维合成：背景、前景、光的结构示意图。">
-  <figcaption>看“背景、角色、前景、光效分四层”和“每层单独调色，别把影子画在角色层”两处，判断前景、中景、背景的速度差能不能在一次移动里看出来。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>看“背景、角色、前景、光效分四层”和“每层单独调色，别把影子画在角色层”两处，核对本页“二维合成把背景、人物、光效分层”是否在同一次回放里成立；只说有变化不算通过。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
@@ -142,6 +142,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>复算：背景、角色、前景、光效分 4 层，每层单独调色；改角色动作时只动 1 层，背景和光效 0 次重画，合成先对位置再对光影。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -186,7 +187,7 @@
 <ul><li>背景、角色、前景、光效四层分开，文件结构清楚。</li><li>影子在独立层，没有画死在角色身上。</li><li>改角色动作时只动角色层，背景和光效不用重画。</li></ul>
 
 <h2 id="section-9">延伸</h2>
-<p><strong>10 分钟练习：</strong>用 24 fps 画 3 个关键帧，只改“每层单独调色，别把影子画在角色层”，导出 2 秒；如果重量仍读不出来，先加预备帧，不要加模糊。</p>
+<p><strong>10 分钟练习：</strong>条件：一张人物层和一张背景层，人物带投影。动作：对齐线与色，把投影从人物层分到背景层。通过信号：前景与背景的黑色一样黑，接缝处不跳色。失败现象：影子留在角色层，改一个动作就要重画全部。下一步：分层调色，重新叠合对比黑位。</p>
 
 <h2 id="section-10">可复用产出</h2>
 <p><a href="../../assets/templates/2d-compositing-record.zh.md" download>下载2d compositing工作记录模板（Markdown）</a></p>
@@ -202,6 +203,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://tvcn.org/article/method-story-slow/">开头太慢</a>，下游读 <a href="https://formats.tvcn.org/article/news-template/">新闻模板：现场、背景、影响</a>，横向读 <a href="https://animation.tvcn.org/article/2d-camera/">二维运镜：pan 与 multiplane</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S63] <a href="https://docs.toonboom.com/">Toon Boom：官方文档</a> — 2026-11-26 访问。用于核对「二维合成：先修边，再调色，最后加光」一节的术语/方法/规则（Toon Boom 官方文档，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -210,9 +212,9 @@
 </ul><p class="source-list" data-expansion-source>本条补充参考来源：<a href="https://tools.tvcn.org/article/test-protocols/">测试协议</a> · <a href="https://tvcn.org/about/">编辑标准</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="/article/3d-pipeline/">3D 动画管线：从 blockout 到渲染 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/animatic-pipeline/">Animatic：配音、定时、改镜头 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/documentary-template/">纪录模板：一个人、一件事、一个变化 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/loop-cycle/">← 上一篇</a>
+    <a href="../../article/2d-camera/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/2d-camera/">下一篇 →</a>
+    <a href="../../article/3d-pipeline/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

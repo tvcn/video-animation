@@ -51,20 +51,20 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>2D Camera: Pan and Multiplane</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / 2D</p><h1>2D Camera: Pan and Multiplane</h1><p class="article-deck">A 2D camera is not one big pan; multiple layers at different speeds create space.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / 2D</p><h1>2D Camera: Pan and Multiplane</h1><p class="article-deck">A 2D camera is not one big pan; multiple layers at different speeds create space.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
 <article class="article-body"><p>Camera moves in 2D start with layer layout: foreground, middle and background on separate planes, moving at different speeds to create space. Move them together and the audience sees a sliding drawing.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="2d-camera-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/2d-camera-en.svg" alt="Structure diagram for 2D Camera: Pan and Multiplane.">
-  <figcaption>Watch “Split the background into far mountain, midground, near” and “Pan at speeds of 1:2:4.”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Split the background into far mountain, midground, near" and "Pan at speeds of 1:2:4."; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：For a push-in, decide whether to move the camera or…</p>
-<p>Conclusion：A 2D camera is not one big pan; multiple layers at different speeds create space.</p>
+<p>Task:For a push-in, decide whether to move the camera or scale the layer</p>
+<p>Conclusion:A 2D camera is not one big pan; multiple layers at different speeds create space.</p>
 <p><strong>A 2D camera is a stage, not a 3D scene</strong></p>
 <p>For a push-in, decide whether to move the camera or scale the layer; scaling softens, camera movement stays sharp.</p>
 
@@ -77,7 +77,7 @@
 </tbody></table></div></div>
 <h3>Project-level checks</h3>
 <ol><li>Build the background at twice final size to give the camera room. Do not push a final-size plate.</li><li>Use two or three camera keyframes with ease in/out. Linear keys feel like a conveyor belt.</li><li>Tune motion blur per layer and speed; foreground and background should not share one setting.</li><li>Toggle each layer before output; check blank edges, seams and repeated texture.</li></ol>
-<p>For acceptance, watch the film at 50%. If space remains, the layers work. If it only “gets bigger,” return to layer speed.</p>
+<p>For acceptance, watch the film at 50%. If space remains, the layers work. If it only "gets bigger," return to layer speed.</p>
 
 <h2 id="section-3">Conditions</h2>
 <div class="table-scroll"><table class="data-table">
@@ -91,12 +91,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Split the background into far,…</td>
+<td>Summary and field note: Split the background into far, middle, and near layers and pan them at 1:2:4 speed</td>
 <td>A 2D camera cannot replace perspective. If layer scale is wrong, complex moves still look like paper; draw the space first</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Build the background at twi…</td>
+<td>Field practice: Build the background at twice final size to give the camera room</td>
 <td>Do not pan the whole image at one speed; equal layers flatten the space</td>
 </tr>
 <tr>
@@ -128,12 +128,12 @@
 <tr>
 <td>1</td>
 <td>Build the background at twice final size to give the camera room. Do not push a final-size plate</td>
-<td>Far, mid, and near layers move at different speeds near…</td>
+<td>Far, mid, and near layers move at different speeds near 1:2:4</td>
 </tr>
 <tr>
 <td>2</td>
 <td>Use two or three camera keyframes with ease in/out. Linear keys feel like a conveyor belt</td>
-<td>The character layer is separate and does not slide with…</td>
+<td>The character layer is separate and does not slide with the background</td>
 </tr>
 <tr>
 <td>3</td>
@@ -143,10 +143,11 @@
 <tr>
 <td>4</td>
 <td>Toggle each layer before output; check blank edges, seams and repeated texture</td>
-<td>Far, mid, and near layers move at different speeds near…</td>
+<td>Far, mid, and near layers move at different speeds near 1:2:4</td>
 </tr>
 </tbody>
 </table></div>
+<p>Recompute: set 3 layers at far, mid and near with a 1:2:4 speed ratio, and pass after 1 pan shows fast foreground and slow background with 0 slides of the character layer.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -162,18 +163,18 @@
 <td>A 2D camera cannot replace perspective.</td>
 <td>Split the background into far mountain, midground, near trees.</td>
 <td>Pan at speeds of 1:2:4.</td>
-<td>Far, mid, and near layers move at different speeds near…</td>
+<td>Far, mid, and near layers move at different speeds near 1:2:4</td>
 </tr>
 <tr>
-<td>Do not pan the whole image at one speed; equal…</td>
-<td>Keep the character on a separate layer, still or with…</td>
-<td>Check 1 is only staged (“Far, mid, and near layers…</td>
-<td>The character layer is separate and does not slide with…</td>
+<td>Do not pan the whole image at one speed; equal layers flatten the space</td>
+<td>Keep the character on a separate layer, still or with a small follow</td>
+<td>Check 1 is only staged ("Far, mid, and near layers move at different speeds near 1:2:4</td>
+<td>The character layer is separate and does not slide with the background</td>
 </tr>
 <tr>
 <td>A 2D camera is not one big pan;</td>
-<td>For a push-in, decide whether to move the camera or…</td>
-<td>Do not pan the whole image at one speed; equal…</td>
+<td>For a push-in, decide whether to move the camera or scale the layer</td>
+<td>Do not pan the whole image at one speed; equal layers flatten the space</td>
 <td>One pan shows near-fast, far-slow parallax.</td>
 </tr>
 </tbody>
@@ -182,7 +183,7 @@
 <p>Do not pan the whole image at one speed; equal layers flatten the space.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Far, mid, and near layers move at different sp…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The character layer is separate and does not s…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pan the whole image at one speed; equal layers flatten the space.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("Far, mid, and near layers move at different speeds near 1:2:4"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The character layer is separate and does not slide with the background"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not pan the whole image at one speed; equal layers flatten the space.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/2d-camera-record.en.md" download>Download the 2D Camera: Pan and Multiplane work record (Markdown)</a></p>
@@ -194,7 +195,7 @@
 <ul><li>Far, mid, and near layers move at different speeds near 1:2:4.</li><li>The character layer is separate and does not slide with the background.</li><li>One pan shows near-fast, far-slow parallax.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Pan at speeds of 1:2:4.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong>Condition: three layers (leaves, character, wall) in a 2-second push-in. Action: version A moves the 2D camera, version B scales the layer. Pass signal: in A the layers move at different speeds and edges stay sharp. Failure: B looks soft and flat. Next: delete B and redo the 2 seconds with camera movement.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -206,17 +207,18 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://story.tvcn.org/en/article/sequence-board/">Sequence Board: Shoot the Scene, Not the Script</a> upstream, <a href="https://shoot.tvcn.org/en/article/deep-camera-move/">Camera move: handheld, stabiliser, coverage</a> downstream and <a href="https://animation.tvcn.org/en/article/2d-compositing/">2D Compositing: Separate Background, Character, Light</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S63] <a href="https://docs.toonboom.com/">Toon Boom: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A 2D camera is a stage, not a 3D scene” section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Limits” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “A 2D camera is not a zoom; it is layered parallax” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S63] <a href="https://docs.toonboom.com/">Toon Boom: Documentation</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A 2D camera is a stage, not a 3D scene" section against Toon Boom documentation, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Limits" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "A 2D camera is not a zoom; it is layered parallax" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="../../../en/article/2d-compositing/">2D Compositing: Separate Background, Character, Light <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/3d-pipeline/">The 3D Pipeline: Blockout to Render <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/2d-compositing/">← Previous</a>
+    <a href="../../../en/article/2d-animation/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/blockout/">Next →</a>
+    <a href="../../../en/article/2d-compositing/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">

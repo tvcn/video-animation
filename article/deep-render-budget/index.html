@@ -61,11 +61,16 @@
   <img src="../../assets/notes/deep-render-budget.svg" width="1280" height="720" alt="渲染预算：先算，再渲 决策图：从条件经三道门槛到同条件对照与验收。">
   <figcaption>从左侧「渲染：采样与噪点」向右看：先用「50% 低采样下能看出噪点集中在灯光还是材质」定输入，再用「灯光采样和材质采样分开调整过」做动作，最后用「最终噪点来自具体一项，不是靠无脑拉高总采样」验收；任一门槛不成立就回到对应单页。图中为 TVCN 原创流程示意，不是实拍。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
+
+<figure class="article-diagram" data-media-id="deep-motion-graphics-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/deep-motion-graphics.svg" width="1280" height="720" alt="渲染预算：先算，再渲与动效系统：从一条线到一套语法的对照示意图。">
+  <figcaption>对照<a href="https://animation.tvcn.org/article/deep-motion-graphics/">动效系统：从一条线到一套语法</a>：看“动效语法的四层 结构图：看各步之间的顺序与判断点 层级：谁先出现 路径：从哪到哪 时间：多久、何时停 停顿：让观众读完”，再回本页核“渲染时间不是最后才出现的问题”；两处对不上就回到原始记录。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">先看结论</h2>
-<p>任务：在一次工作会话中把「渲染：采样与噪点」「云渲染：成本与传输」「资产交接：命名、版本、缓存」串成闭环，产出一条保底方案、一条只差一个变量的候选方案，以及一张可交接的记录表。</p>
-<p>结论：先用「50% 低采样下能看出噪点集中在灯光还是材质」确定输入；再用「灯光采样和材质采样分开调整过」做一次最小动作；最后用「最终噪点来自具体一项，不是靠无脑拉高总采样」判断是否可以交接。三条门槛任意一条不成立，就回到对应单页修复单点，不要用整条链掩盖它。</p>
+<p>任务：在一次工作会话里把采样定位、云渲染账单和资产交接接成闭环，交出一张写有 50% 低采样结论、10 GB 上传实测和 100 帧成本对比的记录。</p>
+<p>结论：先用 50% 低采样图指出噪点来自灯光还是材质；再实测上传 10 GB 与排队时间；最后把上传、排队、渲染三笔时间相加再和本地比。资产进共享路径并写清版本号，换人能按版本取到同一份。</p>
 <h2 id="section-3">适用条件</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -106,48 +111,57 @@
 <p>本页适合已经掌握三个单页、需要在限定时间内把它们接成可交付结果的创作者。它不替代系统训练，也不把某一种工具流程当成唯一答案。</p>
 <h2 id="section-4">怎么做</h2>
 <ol>
-<li>用三行表写下素材、环境与验收判据，第一行直接抄入「50% 低采样下能看出噪点集中在灯光还是材质」。</li>
-<li>只按「渲染：采样与噪点」做 20 分钟最小动作，不加入「云渲染：成本与传输」的方法。</li>
-<li>接上「云渲染：成本与传输」：把「灯光采样和材质采样分开调整过」作为中途检查点，达不到就停在这里修。</li>
-<li>用「资产交接：命名、版本、缓存」做对照，按「最终噪点来自具体一项，不是靠无脑拉高总采样」判断变化是否可见。</li>
-<li>每轮只改一个变量，把失败版本和成功版本一起存档。</li>
-<li>让下一个人按记录复做 10 分钟；他能复述顺序与判据才算完成。</li>
+<li>渲 1 张 50% 低采样图，分别看灯光和材质的噪点落点。</li>
+<li>只调材质采样 1 次，灯光采样不动，对比 2 张图。</li>
+<li>上传 10 GB 到云端，记下上传耗时和队列等待各 1 个数字。</li>
+<li>100 帧在本地与云端各跑 1 版，把上传、排队、渲染三笔时间相加。</li>
+<li>把工程、贴图和缓存移到共享路径，写清 1 个版本号。</li>
+<li>附采样参数与资产版本，请对方复渲 1 张 50% 图。</li>
 </ol>
-<p>这个顺序先让输入可核对，再让动作可观察，最后才谈交接。反过来先追求完整效果，通常会把单点问题误判成整体能力问题。</p>
 <h2 id="section-5">完整例子</h2>
-<p>条件：TVCN 编写的复合演练，不是客户案例或实测；单次 20 分钟，A/B 两版只差一个变量，按三道门槛逐项判定。</p>
+<p>条件：TVCN 编写的演练，不是客户案例或实测。低采样固定 50%，上传样本固定 10 GB，成本对比固定 100 帧，资产只留 1 个共享版本号。</p>
 <div class="table-scroll"><table class="data-table">
 <thead>
 <tr>
 <th scope="col">步骤</th>
-<th scope="col">操作</th>
-<th scope="col">结果与判据</th>
+<th scope="col">输入与动作</th>
+<th scope="col">可观察结果</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>1</td>
-<td>按「50% 低采样下能看出噪点集中在灯光还是材质」写条件表并锁定素材与设备</td>
-<td>三行齐全，下一个人能读出输入</td>
+<td>渲 1 张 50% 低采样图，分开看灯光与材质落点</td>
+<td>能指认噪点来自 1 项，预算知道花在哪</td>
 </tr>
 <tr>
 <td>2</td>
-<td>做 A 版，只执行「渲染：采样与噪点」</td>
-<td>「50% 低采样下能看出噪点集中在灯光还是材质」成立再继续，否则停在单点</td>
+<td>只调材质采样 1 次，灯光采样不动，对比 2 张图</td>
+<td>变化可归因到材质，总采样没有翻倍</td>
 </tr>
 <tr>
 <td>3</td>
-<td>做 B 版，加入「云渲染：成本与传输」并检查「灯光采样和材质采样分开调整过」</td>
-<td>两版只有一个变量不同</td>
+<td>上传 10 GB 到云端，记录上传与排队各 1 个数字</td>
+<td>2 项时间都有实测值，不是估算</td>
 </tr>
 <tr>
 <td>4</td>
-<td>用「资产交接：命名、版本、缓存」复核「最终噪点来自具体一项，不是靠无脑拉高总采样」</td>
-<td>能指出可观察变化则保留，否则撤销</td>
+<td>100 帧本地与云端各跑 1 版，三笔时间相加</td>
+<td>云端总时间仍比本地短，或明确判定不划算</td>
+</tr>
+<tr>
+<td>5</td>
+<td>工程、贴图和缓存进共享路径，写 1 个版本号</td>
+<td>对方按路径与版本打开同一版，0 次问文件名</td>
+</tr>
+<tr>
+<td>6</td>
+<td>附采样参数与资产版本，请对方复渲 1 张 50% 图</td>
+<td>低采样结果与交接图指向 1 个来源</td>
 </tr>
 </tbody>
 </table></div>
-<p>最终决定：保留一条满足三道门槛的保底版本；只有当候选版本在同一条件下仍显示可观察差异时才替换它，否则退回保底并记录失败原因。</p>
+<p>失败对照：第 4 步若云端每帧单价便宜，但 100 帧加上 10 GB 上传与排队后比本地多 10 分钟，回到「三笔账一起算」这条判据，按实测数字改写结论。不要把缓存留在个人桌面，换人打不开同一版本时，采样对照也无法复现。</p>
 <h2 id="section-6">决策表</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -160,28 +174,28 @@
 </thead>
 <tbody>
 <tr>
-<td>别用总采样硬压噪点；找不到来源，时间全烧在渲染上</td>
-<td>回到条件表第一行，把「50% 低采样下能看出噪点集中在灯光还是材质」写成可勾选判据</td>
-<td>先退回「渲染：采样与噪点」单页</td>
-<td>第三个人能照表复述输入</td>
+<td>总采样翻倍仍压不住噪点</td>
+<td>先跑 50% 低采样图，分别看灯光和材质落点</td>
+<td>只调材质采样一版作对照</td>
+<td>低采样图上能指认噪点来自哪一项，再决定预算花在哪</td>
 </tr>
 <tr>
-<td>别只看每帧单价；上传 10 GB 的时间可能比渲染还长</td>
-<td>退回保底版本，只保留一个改动再重做</td>
-<td>缩短到 10 分钟只测这一点</td>
-<td>两版回放只有一个变量不同</td>
+<td>云端每帧单价便宜，交期却更晚</td>
+<td>把上传 10 GB 的耗时和队列等待一起记进报价表</td>
+<td>用同一工程在本地跑一遍作对照</td>
+<td>上传、排队、渲染三笔时间相加后仍比本地短</td>
 </tr>
 <tr>
-<td>别把资产放在个人桌面；下一个人找不到</td>
-<td>把「最终噪点来自具体一项，不是靠无脑拉高总采样」改写成能看见或听到的动作</td>
-<td>换一个更近的观察点</td>
-<td>不看说明也能指出变化</td>
+<td>资产在个人桌面，换人找不到缓存</td>
+<td>把工程、贴图和缓存移到共享路径并写清版本</td>
+<td>只给对方路径与命名规则，让他自己取一次</td>
+<td>对方按路径能打开同一版本，不需要问文件名</td>
 </tr>
 <tr>
-<td>交接后对方复做不出来</td>
-<td>补齐变量日志与失败版本</td>
-<td>约定同条件复核时间</td>
-<td>对方按记录独立完成一次</td>
+<td>同一工程换人渲染，噪点落点不同</td>
+<td>交接表附上灯光/材质采样参数与资产版本</td>
+<td>让对方先渲一张 50% 低采样图</td>
+<td>低采样结果与交接图指向同一来源</td>
 </tr>
 </tbody>
 </table></div>
@@ -196,41 +210,38 @@
 </thead>
 <tbody>
 <tr>
-<td>别用总采样硬压噪点；找不到来源，时间全烧在渲染上</td>
-<td>输入条件没有落到可核对的记录</td>
-<td>用「50% 低采样下能看出噪点集中在灯光还是材质」重写条件表第一行</td>
+<td>总采样翻倍，噪点仍在暗部</td>
+<td>没先定位来源就把预算全压在总采样上</td>
+<td>用 50% 低采样图分开灯光与材质，只调对应项</td>
 </tr>
 <tr>
-<td>别只看每帧单价；上传 10 GB 的时间可能比渲染还长</td>
-<td>两版同时改动多个因素，无法归因</td>
-<td>退回保底版本，只保留一个改动</td>
+<td>云账单便宜但交期更晚</td>
+<td>只看单价，没算上传与排队</td>
+<td>记录上传 10 GB 和等待时间，重算三笔账</td>
 </tr>
 <tr>
-<td>别把资产放在个人桌面；下一个人找不到</td>
-<td>验收句只写结论，没有可观察信号</td>
-<td>把「最终噪点来自具体一项，不是靠无脑拉高总采样」改成具体动作或状态</td>
+<td>换人找不到缓存</td>
+<td>资产留在个人桌面</td>
+<td>移到共享路径，写清命名与版本</td>
 </tr>
 <tr>
-<td>下一个人照记录做不出同样结果</td>
-<td>失败版本与变量日志没有留存</td>
-<td>存档失败版本并补写变量日志</td>
+<td>同一工程渲出不同噪点</td>
+<td>采样参数和资产版本没进交接</td>
+<td>附参数与版本，先复渲低采样图</td>
 </tr>
 </tbody>
 </table></div>
 <h2 id="section-8">验收清单</h2>
 <ul>
-<li>[ ] 50% 低采样下能看出噪点集中在灯光还是材质</li>
-<li>[ ] 灯光采样和材质采样分开调整过</li>
-<li>[ ] 最终噪点来自具体一项，不是靠无脑拉高总采样</li>
-<li>[ ] 10 GB 上传时间有实测数字</li>
-<li>[ ] 100 帧本地与云端成本有对比</li>
-<li>[ ] 上传时间与渲染时间比较过，结论明确</li>
-<li>[ ] 已用「50% 低采样下能看出噪点集中在灯光还是材质」「灯光采样和材质采样分开调整过」「最终噪点来自具体一项，不是靠无脑拉高总采样」逐项判定并留下勾选记录。</li>
-<li>[ ] 保底版本与候选版本各有记录，失败原因可追溯。</li>
+<li>[ ] 50% 低采样图能指出噪点来自灯光或材质 1 项</li>
+<li>[ ] 材质采样单独调 1 次，总采样未翻倍</li>
+<li>[ ] 10 GB 上传与排队各有 1 个实测时间</li>
+<li>[ ] 100 帧本地与云端各 1 版，三笔时间相加后结论明确</li>
+<li>[ ] 工程、贴图、缓存在共享路径，版本号 1 份，对方按版本打开</li>
+<li>[ ] 对方复渲 1 张 50% 图指向同一来源；失败版与原因各有存档。</li>
 </ul>
 <h2 id="section-9">可复用产出</h2>
-<p><a href="../../assets/templates/deep-render-budget-record.zh.md" download>下载渲染预算：先算，再渲记录模板（Markdown）</a></p>
-<p>模板包含条件表、A/B 变量日志、三道门槛判定、失败记录和验收栏。每场复制一份，只记录可观察事实，不用「自然」「不对」这类无法复核的结论。</p>
+<p><a href="../../assets/templates/deep-render-budget-record.zh.md" download>下载渲染预算记录模板（Markdown）</a> 模板包含本页专属字段：50% 低采样噪点落点、材质采样 1 次调整、10 GB 上传与排队实测、100 帧两版成本、三笔时间合计、共享路径与 1 个版本号。每份只记录可观察事实，不用「更便宜」这类没有数字支撑的结论。</p>
 <h2 id="section-10">边界</h2>
 <ul>
 <li>本页为 TVCN 编写的复合演练，不含具名客户、实测样本或成功率；所有结果都是判据，不是测量数据。</li>
@@ -248,6 +259,7 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">来源 / Sources</p><span class="mono">公开来源与现场复核</span></div>
 <p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>上游读 <a href="https://context.tvcn.org/article/screen-size/">屏幕尺寸与观看距离：先算，再定景别</a>，下游读 <a href="https://shoot.tvcn.org/article/live-encoding/">直播编码：码率、推流、备份</a>，横向读 <a href="https://animation.tvcn.org/article/deep-loop-cycle-design/">循环动作：走、跑、呼吸的一次设计</a>。</p>
 <h2 id="section-11">参考与延伸阅读</h2>
 <ul>
 <li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender：官方手册</a> — 2026-11-26 访问。用于核对「问题」一节的术语/方法/规则（Blender 官方手册，不是行业流程标准）；不核对其中由本页经验得出的数字、型号与现场结论，也不替代测试。</li>
@@ -255,9 +267,9 @@
 </ul></aside>
 <div class="related"><a href="/article/deep-rig-handoff/">绑定交接：把“能拉”做成“能交” <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="/article/layout/">Layout：镜头与资产交接 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/article/deep-brand-film/">品牌片：模板、拆解、企业结构 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="上一篇下一篇">
-    <a href="../../article/deep-compositing-2d3d/">← 上一篇</a>
+    <a href="../../article/deep-motion-graphics/">← 上一篇</a>
     <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
-    <a href="../../article/deep-animation-qc/">下一篇 →</a>
+    <a href="../../article/deep-rig-handoff/">下一篇 →</a>
   </nav>
 </main>
 <footer class="static-footer">

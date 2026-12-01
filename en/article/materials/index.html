@@ -51,20 +51,20 @@
 <main id="main" class="static-main" tabindex="-1">
 <div class="wrap" data-content-v2="1">
 <div class="breadcrumbs"><a href="../../../en/">Home</a><span>/</span><a href="https://animation.tvcn.org/">Animation</a><span>/</span><span>Materials: Roughness and Specular</span></div>
-<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Materials: Roughness and Specular</h1><p class="article-deck">Roughness and specular decide plastic, wood, or metal before texture maps.</p><div class="article-meta"><span>6 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
+<header class="article-hero"><p class="eyebrow">Animation / 3D</p><h1>Materials: Roughness and Specular</h1><p class="article-deck">Roughness and specular decide plastic, wood, or metal before texture maps.</p><div class="article-meta"><span>7 min read · Field note</span><span>TVCN Animation Desk</span><span>Edited 2026-11</span></div></header><nav class="article-toc" aria-label="On this page"><span class="toc-label">On this page</span><ol><li><a href="#section-1">Diagram</a></li><li><a href="#section-2">Start with the answer</a></li><li><a href="#section-3">Conditions</a></li><li><a href="#section-4">Do this</a></li><li><a href="#section-5">Worked example</a></li><li><a href="#section-6">Decision table</a></li><li><a href="#section-7">Failure and fix</a></li><li><a href="#section-8">Reusable output</a></li><li><a href="#section-9">Check</a></li><li><a href="#section-10">Extend</a></li><li><a href="#section-11">References and further reading</a></li></ol></nav>
 
-<article class="article-body"><p>Do not start with “metal” or “wood”; start with behavior: reflection sharpness, roughness, edge translucency, dents. The same “metal” can be mirror, brushed or rusted. The difference is behavior, not the label.</p>
+<article class="article-body"><p>Do not start with "metal" or "wood"; start with behavior: reflection sharpness, roughness, edge translucency, dents. The same "metal" can be mirror, brushed or rusted. The difference is behavior, not the label.</p>
 <!-- DIAGRAM_START -->
 <h2 id="section-1">Diagram</h2>
 <figure data-media-id="materials-core" data-image-nature="editorial-illustration">
   <img src="../../../assets/notes/materials-en.svg" alt="Structure diagram for Materials: Roughness and Specular.">
-  <figcaption>Watch “Test three spheres under one light with roughness” and “Compare highlight size and edge softness.”; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+  <figcaption>Watch "Test three spheres under one light with roughness" and "Compare highlight size and edge softness."; judge whether the speed split between foreground, midground and background reads in one move. <span class="fig-nature">Editorial illustration, not a test photograph from this page.</span><span class="media-credit">Original TVCN diagram · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
 </figure>
 <!-- DIAGRAM_END -->
 
 <h2 id="section-2">Start with the answer</h2>
-<p>Task：Test with a gray ball and a grid: check reflection…</p>
-<p>Conclusion：Roughness and specular decide plastic, wood, or metal before texture maps.</p>
+<p>Task:Test with a gray ball and a grid: check reflection, roughness and normal</p>
+<p>Conclusion:Roughness and specular decide plastic, wood, or metal before texture maps.</p>
 <p><strong>Ask what the surface does before naming it</strong></p>
 <p>Test with a gray ball and a grid: check reflection, roughness and normal; set those three before color.</p>
 
@@ -92,12 +92,12 @@
 <tbody>
 <tr>
 <td>Core use</td>
-<td>Summary and field note: Under one light, test three sph…</td>
+<td>Summary and field note: Under one light, test three spheres with roughness from 0</td>
 <td>Materials cannot save a model. Without thickness, seams and bevels, the best texture still looks like paper. Fix shape first</td>
 </tr>
 <tr>
 <td>Field conditions</td>
-<td>Field practice: Place a known-size referenc…</td>
+<td>Field practice: Place a known-size reference (coin, A4 sheet) in the scene and calibrate texture repeats first</td>
 <td>Do not hide material with texture; wrong roughness looks like paper no matter the map</td>
 </tr>
 <tr>
@@ -134,12 +134,12 @@
 <tr>
 <td>2</td>
 <td>Use a grayscale roughness map, not one value. Paint oil, dry and worn areas separately</td>
-<td>The difference between 0.2 and 0.8 roughness is nameable, not…</td>
+<td>The difference between 0.2 and 0.8 roughness is nameable, not just color</td>
 </tr>
 <tr>
 <td>3</td>
 <td>Start normal strength at 0.3 and add gradually; maxed-out normals darken edges</td>
-<td>Texture is added after material approval and does not hide…</td>
+<td>Texture is added after material approval and does not hide highlight issues</td>
 </tr>
 <tr>
 <td>4</td>
@@ -148,6 +148,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>Recompute: test 3 spheres under 1 lamp with roughness from 0.2 to 0.8; state the highlight difference between the 0.2 and 0.8 balls before applying 1 texture.</p>
 <h2 id="section-6">Decision table</h2>
 <div class="table-scroll"><table class="data-table">
 <thead>
@@ -161,21 +162,21 @@
 <tbody>
 <tr>
 <td>Materials cannot save a model.</td>
-<td>Test three spheres under one light with roughness from 0.2…</td>
+<td>Test three spheres under one light with roughness from 0.2 to 0</td>
 <td>Compare highlight size and edge softness.</td>
 <td>Three spheres show clearly different highlight sizes under one light.</td>
 </tr>
 <tr>
-<td>Do not hide material with texture; wrong roughness looks like…</td>
+<td>Do not hide material with texture; wrong roughness looks like paper no matter the map</td>
 <td>Lock the material before adding texture.</td>
-<td>Check 1 is only staged (“Three spheres show clearly different…</td>
-<td>The difference between 0.2 and 0.8 roughness is nameable, not…</td>
+<td>Check 1 is only staged ("Three spheres show clearly different highlight sizes under one light</td>
+<td>The difference between 0.2 and 0.8 roughness is nameable, not just color</td>
 </tr>
 <tr>
 <td>Roughness and specular decide plastic</td>
-<td>Test with a gray ball and a grid: check reflection…</td>
-<td>Do not hide material with texture; wrong roughness looks like…</td>
-<td>Texture is added after material approval and does not hide…</td>
+<td>Test with a gray ball and a grid: check reflection, roughness and normal</td>
+<td>Do not hide material with texture; wrong roughness looks like paper no matter the map</td>
+<td>Texture is added after material approval and does not hide highlight issues</td>
 </tr>
 </tbody>
 </table></div>
@@ -183,7 +184,7 @@
 <p>Do not hide material with texture; wrong roughness looks like paper no matter the map.</p>
 
 <p>Any one of these means stop and fix it before post:</p>
-<ul><li><strong>1.</strong> Check 1 is only staged (“Three spheres show clearly different highlight…”); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation (“The difference between 0.2 and 0.8 roughness i…”); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide material with texture; wrong roughness looks like paper no matter the map.</li></ul>
+<ul><li><strong>1.</strong> Check 1 is only staged ("Three spheres show clearly different highlight sizes under one light"); another camera position or location exposes it.</li><li><strong>2.</strong> Check 2 is left to post or a verbal explanation ("The difference between 0.2 and 0.8 roughness is nameable, not just color"); nothing on set can be rechecked.</li><li><strong>3.</strong> Do not hide material with texture; wrong roughness looks like paper no matter the map.</li></ul>
 
 <h2 id="section-8">Reusable output</h2>
 <p><a href="../../../assets/templates/materials-record.en.md" download>Download the Materials: Roughness and Specular work record (Markdown)</a></p>
@@ -195,7 +196,7 @@
 <ul><li>Three spheres show clearly different highlight sizes under one light.</li><li>The difference between 0.2 and 0.8 roughness is nameable, not just color.</li><li>Texture is added after material approval and does not hide highlight issues.</li></ul>
 
 <h2 id="section-10">Extend</h2>
-<p><strong>10-minute exercise:</strong> Draw three keys at 24 fps, change only “Compare highlight size and edge softness.”, and export two seconds. If the weight still does not read, add anticipation before adding blur.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
+<p><strong>10-minute exercise:</strong>Condition: a grey sphere and a checker grid. Action: move roughness from 0.2 to 0.8 and watch only the highlight size. Pass signal: you can say which sphere reads as plastic and which as matte. Failure: applying texture first hides the material difference. Next: remove the texture, settle roughness on the grey sphere, then map it.</p><p class="media-disclosure"><strong>Image note.</strong> Covers, diagrams and step images on this page are editorial illustrations or structure diagrams, not photographs of a test performed here; they are not evidence of measured gear performance. Where an image is AI-assisted, the caption says so. Read the test conditions in the text before treating an image as proof.</p></article>
 <aside class="article-credit">
 <div class="article-credit-head"><p class="eyebrow">Author and test note</p><span class="mono">2026-11-29</span></div>
 <div class="article-credit-grid">
@@ -207,16 +208,17 @@
 <aside class="article-sources" data-source-kind="sourced">
 <div class="article-credit-head"><p class="eyebrow">Sources / 来源</p><span class="mono">Public references and field review</span></div>
 <p class="source-types">This page separates field judgement from public references; where there is no external source, it states the field limits.</p>
+<p>Read <a href="https://context.tvcn.org/en/article/media-literacy/">Media Literacy: Five Questions for Any Video</a> upstream, <a href="https://shoot.tvcn.org/en/article/false-color/">False Color: Find the Clip at a Glance</a> downstream and <a href="https://animation.tvcn.org/en/article/layout/">Layout: Camera and Asset Handoff</a> sideways.</p>
 <h2 id="section-11">References and further reading</h2>
 <ul>
-<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Materials: scale first, roughness second” section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
-<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the “Ask what the surface does before naming it” section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S62] <a href="https://docs.blender.org/manual/en/latest/">Blender: Official Manual</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Materials: scale first, roughness second" section against Blender manual, not an industry pipeline standard; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
+<li>[S59] <a href="https://helpx.adobe.com/after-effects/user-guide.html">Adobe: After Effects Guide</a> — Accessed 2026-11-26. Used to check the terminology/method/rule in the "Ask what the surface does before naming it" section against official After Effects guide, not a verdict on compositing aesthetics; it does not verify numbers, model choices or on-set conclusions derived from this page, and is not a substitute for a test.</li>
 </ul><p class="source-list" data-expansion-source>Additional sources：<a href="https://tools.tvcn.org/article/test-protocols/">Test protocol</a> · <a href="https://tvcn.org/about/">Editorial standards</a> · <a href="https://docs.blender.org/manual/en/latest/" target="_blank" rel="noopener">Blender Manual</a> · <a href="https://helpx.adobe.com/after-effects/user-guide.html" target="_blank" rel="noopener">After Effects User Guide</a> · <a href="https://docs.toonboom.com/" target="_blank" rel="noopener">Toon Boom Documentation</a></p></aside>
 <div class="related"><a href="../../../en/article/mg-infographic/">Infographic Animation: One Line, One Claim <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="../../../en/article/mg-rhythm/">Motion Rhythm: Music Beats and Frames <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a><a href="https://formats.tvcn.org/en/article/documentary-template/">Documentary Template: One Person, One Thing, One Change <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></a></div>
 </div><nav class="article-pager" aria-label="Article navigation">
-    <a href="../../../en/article/modeling/">← Previous</a>
+    <a href="../../../en/article/loop-cycle/">← Previous</a>
     <button type="button" class="copy-link" data-copy-link>Copy link</button>
-    <a href="../../../en/article/lighting-3d/">Next →</a>
+    <a href="../../../en/article/mg-infographic/">Next →</a>
   </nav>
 </main>
 <footer class="static-footer">
