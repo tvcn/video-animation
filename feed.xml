@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <title>动画 · TVCN</title>
+  <link href="https://animation.tvcn.org/"/>
+  <link rel="self" type="application/atom+xml" href="https://animation.tvcn.org/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://animation.tvcn.org/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>3D 布局阶段：先定 1 个镜头焦距再摆道具</title>
+    <link href="https://animation.tvcn.org/article/animation-3d-blockout-cam/"/>
+    <id>https://animation.tvcn.org/article/animation-3d-blockout-cam/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>3D 动画布局先锁镜头：用 1 个焦距、1 个机位高度和 1 条视线，把角色摆进画面后再摆道具，避免后期换焦距推翻整套走位。</summary>
+  </entry>
+  <entry>
+    <title>预备动作：3 帧反方向让动作更有力</title>
+    <link href="https://animation.tvcn.org/article/animation-anticipation-3f/"/>
+    <id>https://animation.tvcn.org/article/animation-anticipation-3f/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>动作前加预备才有力：跳起前向下蹲 3 帧、出拳前手后收 2 帧、转身前先反向拧肩 2 帧，反方向幅度约为主动作 10%–20%。</summary>
+  </entry>
+  <entry>
+    <title>关键帧间距：3 种间距让同一个动作快慢不同</title>
+    <link href="https://animation.tvcn.org/article/animation-keyframe-spacing/"/>
+    <id>https://animation.tvcn.org/article/animation-keyframe-spacing/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>二维动画动作快慢不靠加帧数，而靠关键帧间距：等距匀速、中间密两头疏做慢入慢出、中间疏两头密做加速，画 3 版同一动作对照就懂。</summary>
+  </entry>
+  <entry>
+    <title>口型同步：8 个口型怎么覆盖 90% 对白</title>
+    <link href="https://animation.tvcn.org/article/animation-lip-sync-vowels/"/>
+    <id>https://animation.tvcn.org/article/animation-lip-sync-vowels/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>口型同步不用每个字画一张：用 A/E/I/O/U/M/F 与闭合 8 个基础口型按音素归类，配合 2–3 帧提前量，能覆盖 90% 对白。</summary>
+  </entry>
+  <entry>
+    <title>循环动画接缝：让首尾 1 帧看不出来的 3 个修正</title>
+    <link href="https://animation.tvcn.org/article/animation-loop-seam-fix/"/>
+    <id>https://animation.tvcn.org/article/animation-loop-seam-fix/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>循环动画接缝明显，查 3 处：首尾姿势是否一致、运动曲线速度是否匹配、粒子相位是否偏移；把第 1 帧复制到末尾并用 1 个周期校验即可无缝。</summary>
+  </entry>
+  <entry>
+    <title>挤压拉伸：球落地反弹的 3 个变形节点</title>
+    <link href="https://animation.tvcn.org/article/animation-squash-stretch/"/>
+    <id>https://animation.tvcn.org/article/animation-squash-stretch/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>挤压拉伸不是乱压扁：球下落拉长、触地压扁、弹起再拉长，变形时保持体积不变，压扁高度约为原高 60%、宽度约 160%。</summary>
+  </entry>
+  <entry>
+    <title>分镜画幅与安全区：16:9 素材怎么留 9:16 裁切</title>
+    <link href="https://animation.tvcn.org/article/animation-storyboard-ratio/"/>
+    <id>https://animation.tvcn.org/article/animation-storyboard-ratio/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>同一动画要交横竖 2 版，分镜阶段就画 2 个安全框：主体放在中间 50% 宽内、字幕与关键动作避开上下边 10%，不要先做横版再硬裁。</summary>
+  </entry>
+  <entry>
+    <title>走路循环 12 帧：4 个关键姿势怎么排</title>
+    <link href="https://animation.tvcn.org/article/animation-walk-cycle-12/"/>
+    <id>https://animation.tvcn.org/article/animation-walk-cycle-12/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>走路循环 12 帧按 4 个关键姿势排：接触、下沉、经过、上升各占 3 帧，左右脚镜像成 24 帧完整循环，脚步不滑靠接触帧锁地面。</summary>
+  </entry>
+  <entry>
+    <title>动画口型与音效同步：把 24fps 误差压到 1 帧</title>
+    <link href="https://animation.tvcn.org/article/article-animation-sound-sync/"/>
+    <id>https://animation.tvcn.org/article/article-animation-sound-sync/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 24fps、3 个音轨和 1 张同步表完成动画声画对齐：先锁对白，再放动作音，最后检查 1 帧内误差。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：60 秒 2D 科普动画的 8 图层拆解</title>
+    <link href="https://animation.tvcn.org/article/case-2d-explainer-60s/"/>
+    <id>https://animation.tvcn.org/article/case-2d-explainer-60s/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 60 秒、4 段和最多 8 个图层完成 2D 科普动画：每 15 秒讲清 1 个动作，字幕与图形分层交付。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：45 秒 3D 建筑漫游的单镜头路径</title>
+    <link href="https://animation.tvcn.org/article/case-3d-arch-walkthrough/"/>
+    <id>https://animation.tvcn.org/article/case-3d-arch-walkthrough/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用一台虚拟相机、3 种材质和 45 秒路径完成建筑漫游：先锁镜头曲线，再定材质、灯光与 24fps 导出。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：8 帧循环游戏道具的 24fps 交付</title>
+    <link href="https://animation.tvcn.org/article/case-loop-game-asset/"/>
+    <id>https://animation.tvcn.org/article/case-loop-game-asset/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 8 帧、128 像素画布和 3 秒循环做一个游戏道具动画：锁首尾帧、导精灵图和 2 档分辨率。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：30 秒 MG 产品发布短片的 4 图层节奏</title>
+    <link href="https://animation.tvcn.org/article/case-mg-product-launch/"/>
+    <id>https://animation.tvcn.org/article/case-mg-product-launch/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 30 秒、4 个图层和 3 个场景说明 MG 产品发布短片：把卖点、数字、产品图与行动页按帧数拆开。</summary>
+  </entry>
+  <entry>
+    <title>案例拆解：15 秒黏土定格广告的 24fps 交接</title>
+    <link href="https://animation.tvcn.org/article/case-stop-motion-ad/"/>
+    <id>https://animation.tvcn.org/article/case-stop-motion-ad/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>3 人小组用 15 天完成 15 秒黏土定格广告：12fps 实拍 180 帧，按 5 镜交接、配音和母版交付。</summary>
+  </entry>
+  <entry>
+    <title>二维分层景深：从分层到成片</title>
+    <link href="https://animation.tvcn.org/article/deep-2d-layer-depth/"/>
+    <id>https://animation.tvcn.org/article/deep-2d-layer-depth/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>二维的空间不是画出来的，是分层、速度差和遮挡一起算出来的。</summary>
+  </entry>
+  <entry>
+    <title>3D 灯光与材质：一次只改一个变量</title>
+    <link href="https://animation.tvcn.org/article/deep-3d-light-material/"/>
+    <id>https://animation.tvcn.org/article/deep-3d-light-material/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>灯光和材质互相伪装；先固定一个，再判断另一个，才不会越调越糊。</summary>
+  </entry>
+  <entry>
+    <title>动画表演：给角色一个意图</title>
+    <link href="https://animation.tvcn.org/article/deep-animation-acting/"/>
+    <id>https://animation.tvcn.org/article/deep-animation-acting/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>角色能动不等于在表演；先给意图，再做预备、动作和反应，观众才会相信它在想。</summary>
+  </entry>
+  <entry>
+    <title>动画 QC：从镜头到资产</title>
+    <link href="https://animation.tvcn.org/article/deep-animation-qc/"/>
+    <id>https://animation.tvcn.org/article/deep-animation-qc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用固定版本重建镜头、按依赖到输出顺序检查，并把每次失败、修复和复测写进可交接的交付记录。</summary>
+  </entry>
+  <entry>
+    <title>从 Blockout 到 Animatic：一条可审的动画链</title>
+    <link href="https://animation.tvcn.org/article/deep-blockout-to-animatic/"/>
+    <id>https://animation.tvcn.org/article/deep-blockout-to-animatic/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>先看空间和时长，再看表演；blockout 与 animatic 是两道不同的审片门。</summary>
+  </entry>
+  <entry>
+    <title>2D/3D 合成：深度、边缘与运动</title>
+    <link href="https://animation.tvcn.org/article/deep-compositing-2d3d/"/>
+    <id>https://animation.tvcn.org/article/deep-compositing-2d3d/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>合成不是把两层叠在一起，而是让深度、边缘和运动方向同时说同一种空间。</summary>
+  </entry>
+  <entry>
+    <title>循环动作：走、跑、呼吸的一次设计</title>
+    <link href="https://animation.tvcn.org/article/deep-loop-cycle-design/"/>
+    <id>https://animation.tvcn.org/article/deep-loop-cycle-design/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>循环不是把首尾接上，而是让重心、接触和节奏在同一拍里闭合。</summary>
+  </entry>
+  <entry>
+    <title>动效系统：从一条线到一套语法</title>
+    <link href="https://animation.tvcn.org/article/deep-motion-graphics/"/>
+    <id>https://animation.tvcn.org/article/deep-motion-graphics/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>动效不是让每条线都动，而是建立层级、路径、时间和停顿的一套语法；一条线只讲一件事。</summary>
+  </entry>
+  <entry>
+    <title>渲染预算：先算，再渲</title>
+    <link href="https://animation.tvcn.org/article/deep-render-budget/"/>
+    <id>https://animation.tvcn.org/article/deep-render-budget/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>渲染时间不是最后才出现的问题；分辨率、采样、层数和返工次数要先算成预算。</summary>
+  </entry>
+  <entry>
+    <title>绑定交接：把“能拉”做成“能交”</title>
+    <link href="https://animation.tvcn.org/article/deep-rig-handoff/"/>
+    <id>https://animation.tvcn.org/article/deep-rig-handoff/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>绑定交付不是骨骼能动能拉，而是极限姿势、命名和权重都能被下一位接住。</summary>
+  </entry>
+  <entry>
+    <title>从赛璐珞到数码上色：动画制作流程的 3 次迁移</title>
+    <link href="https://animation.tvcn.org/article/history-cel-to-digital/"/>
+    <id>https://animation.tvcn.org/article/history-cel-to-digital/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用制作流程视角梳理赛璐珞、扫描上色与全数码 3 个阶段：看每个阶段如何改变分层、检查与交付方式。</summary>
+  </entry>
+  <entry>
+    <title>定格动画技术演进：从逐帧摆拍到数字合成</title>
+    <link href="https://animation.tvcn.org/article/history-stop-motion-evolution/"/>
+    <id>https://animation.tvcn.org/article/history-stop-motion-evolution/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>梳理定格动画 3 个技术阶段：手工逐帧、机械与电子控制、数字拍摄合成；说明每个阶段如何影响帧率与检查方式。</summary>
+  </entry>
+  <entry>
+    <title>AI 动画风格与授权边界：交付前要查的 3 层证据</title>
+    <link href="https://animation.tvcn.org/article/literacy-ai-animation-rights/"/>
+    <id>https://animation.tvcn.org/article/literacy-ai-animation-rights/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 3 层证据检查 AI 动画项目的风格与授权：输入素材、生成工具条款、输出相似度，避免把风格参考当成可商用授权。</summary>
+  </entry>
+  <entry>
+    <title>动画演示里的夸大识别：3 个问题拆穿效果示意</title>
+    <link href="https://animation.tvcn.org/article/literacy-animation-claim/"/>
+    <id>https://animation.tvcn.org/article/literacy-animation-claim/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>面对“3 秒变专业”“一键生成电影感”的动画演示，用 3 个问题检查画面来源、时间范围和失败样例。</summary>
+  </entry>
+  <entry>
+    <title>7 天 2D 短片学习路径</title>
+    <link href="https://animation.tvcn.org/article/path-2d-short/"/>
+    <id>https://animation.tvcn.org/article/path-2d-short/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 7 天、1 台电脑和免费绘图软件走完 2D 短片：定 15 秒故事、画 12 镜分镜、做样片、上色合成并导 1 条母版。</summary>
+  </entry>
+  <entry>
+    <title>5 天 3D 单镜头学习路径</title>
+    <link href="https://animation.tvcn.org/article/path-3d-shot/"/>
+    <id>https://animation.tvcn.org/article/path-3d-shot/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>用 5 天、1 台电脑和现成模型完成 5 秒 3D 单镜头：第 1 天白模、第 2 天材质、第 3 天灯光、第 4 天渲染、第 5 天合成交付。</summary>
+  </entry>
+</feed>

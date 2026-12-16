@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-theme-pref="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f1eb" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0d100f" media="(prefers-color-scheme: dark)">
+<title>定格动画技术演进：从逐帧摆拍到数字合成 · TVCN</title>
+<meta name="description" content="梳理定格动画 3 个技术阶段：手工逐帧、机械与电子控制、数字拍摄合成；说明每个阶段如何影响帧率与检查方式。">
+
+<meta name="author" content="TVCN 动画组">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://animation.tvcn.org/article/history-stop-motion-evolution/">
+<link rel="alternate" hreflang="zh-CN" href="https://animation.tvcn.org/article/history-stop-motion-evolution/">
+<link rel="alternate" hreflang="en" href="https://animation.tvcn.org/en/article/history-stop-motion-evolution/">
+<link rel="alternate" hreflang="x-default" href="https://animation.tvcn.org/article/history-stop-motion-evolution/">
+<meta property="og:site_name" content="TVCN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="定格动画技术演进：从逐帧摆拍到数字合成 · TVCN">
+<meta property="og:description" content="梳理定格动画 3 个技术阶段：手工逐帧、机械与电子控制、数字拍摄合成；说明每个阶段如何影响帧率与检查方式。">
+<meta property="og:url" content="https://animation.tvcn.org/article/history-stop-motion-evolution/">
+<meta property="og:image" content="https://animation.tvcn.org/assets/og-cover.jpg">
+<meta property="og:image:alt" content="定格动画技术演进：从逐帧摆拍到数字合成">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="定格动画技术演进：从逐帧摆拍到数字合成 · TVCN">
+<meta name="twitter:description" content="梳理定格动画 3 个技术阶段：手工逐帧、机械与电子控制、数字拍摄合成；说明每个阶段如何影响帧率与检查方式。">
+<meta name="twitter:image" content="https://animation.tvcn.org/assets/og-cover.jpg">
+<meta name="twitter:image:alt" content="定格动画技术演进：从逐帧摆拍到数字合成">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","name":"定格动画技术演进：从逐帧摆拍到数字合成","description":"梳理定格动画 3 个技术阶段：手工逐帧、机械与电子控制、数字拍摄合成；说明每个阶段如何影响帧率与检查方式。","image":[{"@type":"ImageObject","url":"https://animation.tvcn.org/assets/og-cover.jpg","contentUrl":"https://animation.tvcn.org/assets/og-cover.jpg","width":1200,"height":630,"caption":"定格动画技术演进：从逐帧摆拍到数字合成","creditText":"TVCN","creator":{"@type":"Organization","name":"TVCN"},"license":"https://creativecommons.org/licenses/by-sa/4.0/","acquireLicensePage":"https://tvcn.org/image-credits/"}],"inLanguage":"zh-CN","url":"https://animation.tvcn.org/article/history-stop-motion-evolution/","publisher":{"@type":"Organization","@id":"https://animation.tvcn.org/#organization","name":"TVCN","url":"https://animation.tvcn.org/","logo":{"@type":"ImageObject","url":"https://animation.tvcn.org/assets/icon-512.png"}},"headline":"定格动画技术演进：从逐帧摆拍到数字合成","author":{"@type":"Organization","name":"TVCN 动画组","url":"https://animation.tvcn.org/about/#desk-animation"},"mainEntityOfPage":"https://animation.tvcn.org/article/history-stop-motion-evolution/","datePublished":"2026-11-20","dateModified":"2026-11-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"TVCN","item":"https://animation.tvcn.org/"},{"@type":"ListItem","position":2,"name":"动画","item":"https://animation.tvcn.org/"},{"@type":"ListItem","position":3,"name":"定格动画技术演进：从逐帧摆拍到数字合成","item":"https://animation.tvcn.org/article/history-stop-motion-evolution/"}]}]}</script>
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="alternate" type="application/atom+xml" title="TVCN 中文" href="../../feed.xml">
+<link rel="stylesheet" href="../../assets/tokens.css?v=6863c66c">
+<link rel="stylesheet" href="../../assets/article.css?v=6863c66c">
+<link rel="stylesheet" href="../../assets/reading.css?v=6863c66c">
+<script>try{var t=localStorage.getItem('tvcn.theme')||'auto';var d=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;var r=t==='auto'?(d?'dark':'light'):t;document.documentElement.dataset.theme=r;document.documentElement.dataset.themePref=t;}catch(e){}</script>
+</head>
+<body class="static-page">
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="reading-progress" aria-hidden="true"><span></span></div>
+<header class="static-header">
+  <div class="static-header-inner">
+    <a class="static-brand" href="../../">TVCN<span>影像制作知识库</span></a>
+    <nav class="static-nav site-nav" aria-label="站点导航">
+      <a class="site-nav-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="site-nav-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="site-nav-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="site-nav-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="site-nav-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="site-nav-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="site-nav-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="site-nav-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="site-nav-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a>
+      <a class="icon-btn search-btn" href="../../search/" aria-label="搜索全站">搜索</a>
+      <a class="icon-btn lang-btn" href="../../en/article/history-stop-motion-evolution/" hreflang="en">EN</a>
+      <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换明暗">明暗</button>
+    </nav>
+  </div>
+</header>
+<main id="main" class="static-main" tabindex="-1">
+<div class="wrap" data-content-v2="1">
+<div class="breadcrumbs"><a href="../../">首页</a><span>/</span><a href="https://animation.tvcn.org/">动画</a><span>/</span><span>定格动画技术演进：从逐帧摆拍到数字合成</span></div>
+<header class="article-hero"><p class="eyebrow">动画 / 历史</p><h1>定格动画技术演进：从逐帧摆拍到数字合成</h1><p class="article-deck">梳理定格动画 3 个技术阶段：手工逐帧、机械与电子控制、数字拍摄合成；说明每个阶段如何影响帧率与检查方式。</p><div class="article-meta"><span>动画 · history · 入门</span><span><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></span><span>最后核对 2026-11-28</span></div></header><nav class="article-toc" aria-label="本文目录" data-collapsed="false"><div class="toc-head"><span class="toc-label">本文目录</span><div class="toc-tools" role="group" aria-label="阅读设置"><button type="button" data-font-size="sm" aria-pressed="false" aria-label="缩小字号">A−</button><button type="button" data-font-size="md" aria-pressed="true" aria-label="默认字号">A</button><button type="button" data-font-size="lg" aria-pressed="false" aria-label="放大字号">A+</button><button type="button" class="toc-toggle" data-toc-toggle aria-expanded="true">收起目录</button></div></div><ol><li><a href="#section-1">图解</a></li><li><a href="#section-2">先看结论</a></li><li><a href="#section-3">适用条件</a></li><li><a href="#section-4">怎么做</a></li><li><a href="#section-5">完整例子</a></li><li><a href="#section-6">决策表</a></li><li><a href="#section-7">失败与修复</a></li><li><a href="#section-8">验收</a></li><li><a href="#section-9">同站延伸</a></li><li><a href="#section-10">复测记录</a></li></ol></nav>
+
+<article class="article-body"><p>任务：想了解定格动画拍摄方式变化的读者，需要在 10 分钟内看清手工逐帧、机械与电子控制、数字合成 3 个阶段的帧率选择、拍摄工具和检查重点。</p>
+<!-- DIAGRAM_START -->
+<h2 id="section-1">图解</h2>
+<figure data-media-id="history-stop-motion-evolution-core" data-image-nature="editorial-illustration">
+  <img src="../../assets/notes/cr-history-stop-motion-evolution-zh.svg" width="1280" height="720" alt="定格动画技术演进：从逐帧摆拍到数字合成 四步检查示意图" loading="lazy" decoding="async">
+  <figcaption>看 3 个阶段共用的 3 个检查：机位、逐帧位移、帧率换算，数字合成没有改变这些底线。 <span class="fig-nature">编辑示意图，不是本页实测照片。</span><span class="media-credit">TVCN 原创图解 · CC BY-SA 4.0 · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC-BY-SA-4.0</a></span></figcaption>
+</figure>
+<!-- DIAGRAM_END -->
+
+<h2 id="section-2">先看结论</h2>
+<p>结论：3 个阶段都绕不开 3 件事：固定机位、逐帧检查位移、按成片帧率换算实拍帧数；数字合成只是让灯光与合成检查更方便。</p>
+<h2 id="section-3">适用条件</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">条件</th>
+<th scope="col">确认方式</th>
+<th scope="col">不适用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对定格动画流程感兴趣的读者</td>
+<td>本页 3 阶段对比表</td>
+<td>具体影片幕后访谈的引用考证</td>
+</tr>
+<tr>
+<td>阅读约 300 秒、含 1 个算例</td>
+<td>按 12fps/24fps 复算</td>
+<td>逐帧拍摄设备型号评测</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-4">怎么做</h2>
+<ol>
+<li>手工逐帧阶段：先锁定三脚架和灯位，每摆 1 个姿势拍 1 帧，24fps 下 1 秒需要 24 帧。</li>
+<li>机械与电子控制阶段：用运动控制器记录轨道位置，先试拍 2 秒再正式拍，减少重复摆位。</li>
+<li>数字拍摄合成阶段：拍完即在电脑回放，分别保存原始帧和合成工程，灯位和色温写进通告单。</li>
+<li>用 1 个 3 秒镜头按 12fps 实拍、24fps 交付复算帧数，对比 3 个阶段的检查重点并写 1 条结论。
+<a href="../../assets/templates/history-stop-motion-evolution-record.zh.md" download>下载本页记录模板（Markdown）</a></li>
+</ol>
+<h2 id="section-5">完整例子</h2>
+<p>条件：3 秒镜头、12fps 实拍、24fps 交付、每帧只拍 1 张。复算：3 秒 × 12fps = 36 帧实拍；交付 3 秒 × 24fps = 72 帧，需要每帧重复 1 次形成 2 倍帧率；3 个阶段各记 1 条检查重点共 3 条。复测：回放 36 帧确认无缺帧，灯位前后 2 张色卡比对一致。</p>
+<h2 id="section-6">决策表</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">现场情况</th>
+<th scope="col">优先动作</th>
+<th scope="col">验证方式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>定格动画技术演进中机位被碰歪</td>
+<td>三脚架没有锁定</td>
+<td>每镜前拍 1 张基准位照片并对照</td>
+</tr>
+<tr>
+<td>角色位移忽大忽小</td>
+<td>没有按帧记录移动距离</td>
+<td>每帧记录毫米数并设置不超过 3 毫米</td>
+</tr>
+<tr>
+<td>灯光亮度过一帧</td>
+<td>手碰了调光旋钮</td>
+<td>锁定调光并用胶带标出刻度</td>
+</tr>
+<tr>
+<td>交付帧率不对</td>
+<td>12fps 素材直接按 12fps 输出</td>
+<td>重采样到 24fps 后再导出</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="section-7">失败与修复</h2>
+<ul>
+<li>症状：画面闪烁；原因：灯与相机使用不同电源频率；修复：统一供电并锁定色温后重拍。</li>
+<li>症状：黏土表面有手印；原因：调整姿势时直接按压；修复：用工具摆姿并重拍该帧。</li>
+<li>症状：帧数少 1 帧；原因：漏拍第 18 帧；修复：补拍该姿势并核对 36 帧总数。</li>
+</ul>
+<h2 id="section-8">验收</h2>
+<ul>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>3 个阶段按时间顺序并排成 1 张对比表</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>每阶段写明帧率选择、拍摄工具和检查重点</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>示例按 12fps/24fps 复算 36 帧与 72 帧</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>没有把未核对的具体影片年份写入正文</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>3 项检查都给出可操作做法</span></label></li>
+<li class="check-item"><label><input type="checkbox" class="check-input" data-check> <span>结尾写清 1 条对当前制作的结论</span></label></li>
+</ul>
+<h2 id="section-9">同站延伸</h2>
+<p><a href="../literacy-animation-claim/">动画演示里的夸大识别：3 个问题拆穿效果示意</a> · <a href="../literacy-ai-animation-rights/">AI 动画风格与授权边界：交付前要查的 3 层证据</a></p>
+<p>延伸阅读：<a href="https://animation.tvcn.org/article/2d-animation/">2D 动画基础</a> · <a href="https://animation.tvcn.org/article/animation-principles/">动画十二原则</a></p>
+<h2 id="section-10">复测记录</h2>
+<div class="table-scroll"><table class="data-table">
+<thead>
+<tr>
+<th scope="col">项目</th>
+<th scope="col">记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>时间</td>
+<td>2026-12-16 登记；每 6 个月或条件变化时复测</td>
+</tr>
+<tr>
+<td>条件</td>
+<td>对定格动画流程感兴趣的读者（确认方式：本页 3 阶段对比表）</td>
+</tr>
+<tr>
+<td>设备与环境</td>
+<td>手工逐帧阶段：先锁定三脚架和灯位</td>
+</tr>
+<tr>
+<td>观测结果</td>
+<td>3 个阶段按时间顺序并排成 1 张对比表</td>
+</tr>
+<tr>
+<td>失效条件</td>
+<td>症状：画面闪烁；原因：灯与相机使用不同电源频率；修复：统一供电并锁定色温后重拍。</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="article-photo" data-media-id="photo-animation-stop-motion-val-ncia-22" data-image-nature="licensed-photo" data-image-nature="licensed-photo">
+<picture><source type="image/webp" srcset="/assets/media/derived/photo-animation-stop-motion-val-ncia-22-640.webp 640w, /assets/media/derived/photo-animation-stop-motion-val-ncia-22-960.webp 960w, /assets/media/derived/photo-animation-stop-motion-val-ncia-22-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 720px"><img src="/assets/media/derived/photo-animation-stop-motion-val-ncia-22-960.webp" alt="定格动画技术演进：从逐帧摆拍到数字合成 相关场景与器材的图库示意照片（非本页实测）" width="960" height="720" loading="lazy" decoding="async" style="width:100%;height:auto"></picture>
+<figcaption>图库/纪实示意，不是本页实测：定格动画技术演进：从逐帧摆拍到数字合成。 <span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · 许可与来源见 <a href="https://tvcn.org/image-credits/">图片来源与许可</a></span> <span class="fig-nature">授权照片，仅作场景说明，不是本页实测。</span><span class="media-credit">摄影：User:Coentor · CC BY SA 3.0 · Wikimedia Commons · <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC-BY-SA-3.0</a></span></figcaption>
+</figure><p class="media-disclosure"><strong>图片说明</strong>：本页可能包含用于场景说明的授权照片和原创解释图。照片不是本页实测证据，图解也不是测量结果；作者与许可见图注。</p></article>
+<aside class="article-credit"><div class="article-credit-head"><p class="eyebrow">作者与演练说明</p><span class="mono">2026-12-16</span></div><div class="article-credit-grid"><div><b>作者</b><p><a href="https://tvcn.org/about/#desk-animation">TVCN 动画组</a></p></div><div><b>性质</b><p>TVCN 编辑内容；经验说明只覆盖页内注明条件，不替代实测。</p></div><div><b>限制</b><p>方法与参数以页内来源块和原页为准。</p></div></div></aside>
+<aside class="article-sources" data-source-kind="experience">
+<div class="article-credit-head"><p class="eyebrow">经验说明 / Experience note</p><span class="mono">无外部引用</span></div>
+<p class="source-types">本页把现场判断和公开资料分开；没有外部来源时只写经验边界。</p>
+<p>经验说明：本页是 TVCN 教学演练页，数值、步骤与文件名为教学设定，不声称外部实测；方法边界以页内链接的既有指南为准。</p></aside>
+<div class="related"><a href="https://animation.tvcn.org/article/animation-principles/">十二原则：别一次全用</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://animation.tvcn.org/article/2d-animation/">2D 动画：关键帧、Breakdown、循环</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg><a href="https://animation.tvcn.org/article/mg-rhythm/">动效节奏：音乐点与帧</a> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></div>
+</div><nav class="article-pager" aria-label="上一篇下一篇">
+    <a href="../../article/history-cel-to-digital/">← 上一篇</a>
+    <button type="button" class="copy-link" data-copy-link>复制页面链接</button>
+    <a class="report-link" href="https://github.com/tvcn/video-site-kit/issues" rel="noopener" target="_blank">发现错误？反馈</a>
+    <a href="../../article/literacy-ai-animation-rights/">下一篇 →</a>
+  </nav>
+</main>
+<footer class="static-footer">
+  <nav class="footer-sites" aria-label="页脚站点导航"><a class="footer-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="footer-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="footer-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="footer-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="footer-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="footer-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="footer-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="footer-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="footer-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
+  <div class="static-footer-inner">
+    <span>文字与图解 CC BY-SA 4.0 · 代码 MIT</span>
+    <span><a href="https://tvcn.org/about/">关于与编辑标准</a> · <a href="https://tvcn.org/glossary/">术语表</a> · <a href="https://tvcn.org/image-credits/">图片来源</a> · <a href="https://tvcn.org/recent/">最近更新</a> · <a href="https://tvcn.org/about/#corrections">信任与更正</a> · <a href="https://tvcn.org/app/?r=site%2Fanimation" rel="nofollow">交互版</a> · <a href="../../search/">搜索</a> · <a href="../../">TVCN</a> · 2026-11-28</span>
+  </div>
+</footer>
+<nav class="static-tabbar" aria-label="底部站点导航"><a class="tab-site-link" href="https://tvcn.org/" data-site-nav="main">主站</a><a class="tab-site-link" href="https://story.tvcn.org/" data-site-nav="story">故事</a><a class="tab-site-link" href="https://shoot.tvcn.org/" data-site-nav="shoot">拍摄</a><a class="tab-site-link" href="https://post.tvcn.org/" data-site-nav="post">后期</a><a class="tab-site-link" href="https://ai.tvcn.org/" data-site-nav="ai">AI</a><a class="tab-site-link" href="https://animation.tvcn.org/" data-site-nav="animation" aria-current="page">动画</a><a class="tab-site-link" href="https://formats.tvcn.org/" data-site-nav="formats">片型</a><a class="tab-site-link" href="https://tools.tvcn.org/" data-site-nav="tools">工具</a><a class="tab-site-link" href="https://context.tvcn.org/" data-site-nav="context">影像史</a></nav>
+<button class="back-to-top" type="button" data-back-to-top aria-label="回到顶部">↑</button>
+<script src="../../assets/static-ui.zh.js?v=6863c66c" defer></script>
+</body>
+</html>

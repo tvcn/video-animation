@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Animation · TVCN</title>
+  <link href="https://animation.tvcn.org/en/"/>
+  <link rel="self" type="application/atom+xml" href="https://animation.tvcn.org/en/feed.xml"/>
+  <updated>2026-11-28T00:00:00Z</updated>
+  <id>https://animation.tvcn.org/en/</id>
+  <author><name>TVCN</name></author>
+  <entry>
+    <title>3D blockout: lock one camera focal length before placing props</title>
+    <link href="https://animation.tvcn.org/en/article/animation-3d-blockout-cam/"/>
+    <id>https://animation.tvcn.org/en/article/animation-3d-blockout-cam/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>In 3D layout, lock the camera first: choose one focal length, one camera height and one eyeline, block characters into frame before props, so a later focal change does not invalidate every position.</summary>
+  </entry>
+  <entry>
+    <title>Anticipation: three frames of counter-motion that give an action weight</title>
+    <link href="https://animation.tvcn.org/en/article/animation-anticipation-3f/"/>
+    <id>https://animation.tvcn.org/en/article/animation-anticipation-3f/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Anticipation gives action force: dip three frames before a jump, pull the fist back two frames before a punch and twist the shoulder the opposite way two frames before a turn, with counter-motion around 10-20% of the main action.</summary>
+  </entry>
+  <entry>
+    <title>Keyframe spacing: three spacings that change the speed of one action</title>
+    <link href="https://animation.tvcn.org/en/article/animation-keyframe-spacing/"/>
+    <id>https://animation.tvcn.org/en/article/animation-keyframe-spacing/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>In 2D animation, speed comes from keyframe spacing rather than more frames: even spacing reads linear, tight middle and open ends give ease in and out, open middle and tight ends accelerate; draw one action three ways to compare.</summary>
+  </entry>
+  <entry>
+    <title>Lip sync: how eight mouth shapes cover 90% of dialogue</title>
+    <link href="https://animation.tvcn.org/en/article/animation-lip-sync-vowels/"/>
+    <id>https://animation.tvcn.org/en/article/animation-lip-sync-vowels/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Lip sync does not need one drawing per syllable: eight base shapes for A, E, I, O, U, M, F and closed, mapped by phoneme with two to three frames of lead, cover about 90% of dialogue.</summary>
+  </entry>
+  <entry>
+    <title>Loop seams: three fixes that hide the first and last frame</title>
+    <link href="https://animation.tvcn.org/en/article/animation-loop-seam-fix/"/>
+    <id>https://animation.tvcn.org/en/article/animation-loop-seam-fix/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Visible loop seams come from three places: mismatched start and end poses, unmatched velocity curves and offset particle phases; copy frame one to the end and verify over one full cycle to make it seamless.</summary>
+  </entry>
+  <entry>
+    <title>Squash and stretch: three deformation beats in a bouncing ball</title>
+    <link href="https://animation.tvcn.org/en/article/animation-squash-stretch/"/>
+    <id>https://animation.tvcn.org/en/article/animation-squash-stretch/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Squash and stretch is not random flattening: stretch on the way down, squash on impact and stretch again on rebound, keeping volume constant with impact height about 60% and width about 160%.</summary>
+  </entry>
+  <entry>
+    <title>Storyboard frames and safe areas: composing 16:9 footage that survives 9:16 crop</title>
+    <link href="https://animation.tvcn.org/en/article/animation-storyboard-ratio/"/>
+    <id>https://animation.tvcn.org/en/article/animation-storyboard-ratio/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>When one animation needs both horizontal and vertical cuts, storyboard two safe frames: keep the subject within the central 50% of width and captions or key action out of the top and bottom 10%, instead of cropping after a horizontal build.</summary>
+  </entry>
+  <entry>
+    <title>A 12-frame walk cycle: ordering the four key poses</title>
+    <link href="https://animation.tvcn.org/en/article/animation-walk-cycle-12/"/>
+    <id>https://animation.tvcn.org/en/article/animation-walk-cycle-12/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A 12-frame walk cycle uses four key poses, contact, down, passing and up, three frames each; mirroring left and right gives a 24-frame loop, and locking contact frames to the ground prevents foot sliding.</summary>
+  </entry>
+  <entry>
+    <title>Animation lip-sync and sound sync: keeping 24fps drift within 1 frame</title>
+    <link href="https://animation.tvcn.org/en/article/article-animation-sound-sync/"/>
+    <id>https://animation.tvcn.org/en/article/article-animation-sound-sync/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Align animation picture and sound at 24fps with three audio tracks and one sync sheet: lock dialogue first, add action sound, then check drift stays within one frame.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: 8-layer structure of a 60-second 2D explainer animation</title>
+    <link href="https://animation.tvcn.org/en/article/case-2d-explainer-60s/"/>
+    <id>https://animation.tvcn.org/en/article/case-2d-explainer-60s/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A 60-second 2D explainer built in four 15-second sections with at most eight layers: one action per section, with subtitles and graphics handed off as separate layers.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough</title>
+    <link href="https://animation.tvcn.org/en/article/case-3d-arch-walkthrough/"/>
+    <id>https://animation.tvcn.org/en/article/case-3d-arch-walkthrough/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A 45-second architecture walkthrough with one virtual camera and three materials: lock the camera curve, then materials, lighting and a 24fps export.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: delivering an 8-frame looping game prop at 24fps</title>
+    <link href="https://animation.tvcn.org/en/article/case-loop-game-asset/"/>
+    <id>https://animation.tvcn.org/en/article/case-loop-game-asset/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>An 8-frame game prop loop on a 128-pixel canvas: lock the last frame to the first, then export a sprite sheet and two resolutions.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: 4-layer rhythm in a 30-second motion-graphics product launch</title>
+    <link href="https://animation.tvcn.org/en/article/case-mg-product-launch/"/>
+    <id>https://animation.tvcn.org/en/article/case-mg-product-launch/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A 30-second motion-graphics launch film explained through four layers and three scenes: selling point, number, product shot and call to action split by frames.</summary>
+  </entry>
+  <entry>
+    <title>Case breakdown: a 15-second clay stop-motion ad handoff at 24fps</title>
+    <link href="https://animation.tvcn.org/en/article/case-stop-motion-ad/"/>
+    <id>https://animation.tvcn.org/en/article/case-stop-motion-ad/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A three-person team makes a 15-second clay stop-motion ad in 15 days: 180 frames shot at 12fps, handed off across five shots, sound and master delivery.</summary>
+  </entry>
+  <entry>
+    <title>2D layer depth: from layers to final</title>
+    <link href="https://animation.tvcn.org/en/article/deep-2d-layer-depth/"/>
+    <id>https://animation.tvcn.org/en/article/deep-2d-layer-depth/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>2D space is not drawn; it is built from layers, speed differences and occlusion.</summary>
+  </entry>
+  <entry>
+    <title>3D light and material: one variable at a time</title>
+    <link href="https://animation.tvcn.org/en/article/deep-3d-light-material/"/>
+    <id>https://animation.tvcn.org/en/article/deep-3d-light-material/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Light and material disguise each other; lock one before judging the other.</summary>
+  </entry>
+  <entry>
+    <title>Animation Acting: Give the Character an Intention</title>
+    <link href="https://animation.tvcn.org/en/article/deep-animation-acting/"/>
+    <id>https://animation.tvcn.org/en/article/deep-animation-acting/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A character that moves is not necessarily acting. Give it an intention, then anticipation, action and reaction, and the audience will believe it thinks.</summary>
+  </entry>
+  <entry>
+    <title>Animation QC: from shot to asset</title>
+    <link href="https://animation.tvcn.org/en/article/deep-animation-qc/"/>
+    <id>https://animation.tvcn.org/en/article/deep-animation-qc/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Rebuild a shot on locked versions, check dependencies through output in order, and hand over a record of every failure, fix and retest.</summary>
+  </entry>
+  <entry>
+    <title>From blockout to animatic: a reviewable animation chain</title>
+    <link href="https://animation.tvcn.org/en/article/deep-blockout-to-animatic/"/>
+    <id>https://animation.tvcn.org/en/article/deep-blockout-to-animatic/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Space and duration first, performance second; blockout and animatic are two different review gates.</summary>
+  </entry>
+  <entry>
+    <title>2D/3D compositing: depth, edge and motion</title>
+    <link href="https://animation.tvcn.org/en/article/deep-compositing-2d3d/"/>
+    <id>https://animation.tvcn.org/en/article/deep-compositing-2d3d/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Compositing is not layering; depth, edge and motion must agree on the same space.</summary>
+  </entry>
+  <entry>
+    <title>Loop design: walk, run and breathing</title>
+    <link href="https://animation.tvcn.org/en/article/deep-loop-cycle-design/"/>
+    <id>https://animation.tvcn.org/en/article/deep-loop-cycle-design/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A loop is not a matching first and last frame; it is weight, contact and rhythm closing on the same beat.</summary>
+  </entry>
+  <entry>
+    <title>Motion Graphics Systems: From One Line to a Grammar</title>
+    <link href="https://animation.tvcn.org/en/article/deep-motion-graphics/"/>
+    <id>https://animation.tvcn.org/en/article/deep-motion-graphics/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Motion graphics is not making every line move. It is a grammar of hierarchy, path, timing and pause, where one line carries one idea.</summary>
+  </entry>
+  <entry>
+    <title>Render budget: count before you render</title>
+    <link href="https://animation.tvcn.org/en/article/deep-render-budget/"/>
+    <id>https://animation.tvcn.org/en/article/deep-render-budget/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Render time is not a final-stage surprise; resolution, samples, layers and retries are a budget.</summary>
+  </entry>
+  <entry>
+    <title>Rig handoff: from movable to deliverable</title>
+    <link href="https://animation.tvcn.org/en/article/deep-rig-handoff/"/>
+    <id>https://animation.tvcn.org/en/article/deep-rig-handoff/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A rig is delivered when extreme poses, naming and weights can be picked up by the next artist.</summary>
+  </entry>
+  <entry>
+    <title>From cel to digital paint: 3 shifts in animation production</title>
+    <link href="https://animation.tvcn.org/en/article/history-cel-to-digital/"/>
+    <id>https://animation.tvcn.org/en/article/history-cel-to-digital/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A production-workflow view of three eras, cel, scan-and-paint and fully digital, showing how each changed layering, checking and delivery.</summary>
+  </entry>
+  <entry>
+    <title>Stop-motion evolution: from frame-by-frame posing to digital compositing</title>
+    <link href="https://animation.tvcn.org/en/article/history-stop-motion-evolution/"/>
+    <id>https://animation.tvcn.org/en/article/history-stop-motion-evolution/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Three technical stages of stop-motion: manual frame posing, mechanical and electronic control, and digital capture and compositing, and how each shaped frame rate and checks.</summary>
+  </entry>
+  <entry>
+    <title>AI animation style and rights boundaries: 3 evidence layers before delivery</title>
+    <link href="https://animation.tvcn.org/en/article/literacy-ai-animation-rights/"/>
+    <id>https://animation.tvcn.org/en/article/literacy-ai-animation-rights/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>Check style and rights in an AI animation project with three evidence layers: input assets, tool terms and output similarity, so style reference is not mistaken for commercial clearance.</summary>
+  </entry>
+  <entry>
+    <title>Spotting exaggeration in animation demos: 3 questions for visual claims</title>
+    <link href="https://animation.tvcn.org/en/article/literacy-animation-claim/"/>
+    <id>https://animation.tvcn.org/en/article/literacy-animation-claim/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>When an animation demo promises professional results in 3 seconds or one-click cinematic output, use three questions to check image source, time span and failure examples.</summary>
+  </entry>
+  <entry>
+    <title>7-day 2D short film learning path</title>
+    <link href="https://animation.tvcn.org/en/article/path-2d-short/"/>
+    <id>https://animation.tvcn.org/en/article/path-2d-short/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A seven-day route to a 2D short with one computer and free drawing software: define a 15-second story, board 12 shots, build an animatic, color and composite, then export one master.</summary>
+  </entry>
+  <entry>
+    <title>5-day single-shot 3D learning path</title>
+    <link href="https://animation.tvcn.org/en/article/path-3d-shot/"/>
+    <id>https://animation.tvcn.org/en/article/path-3d-shot/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>A five-day route to a 5-second single 3D shot with one computer and existing models: blockout on day 1, materials on day 2, lighting on day 3, rendering on day 4 and composite delivery on day 5.</summary>
+  </entry>
+</feed>
