@@ -77,11 +77,25 @@
     <summary>A 60-second 2D explainer built in four 15-second sections with at most eight layers: one action per section, with subtitles and graphics handed off as separate layers.</summary>
   </entry>
   <entry>
+    <title>Six-Minute 2D Safety Training Animation Review</title>
+    <link href="https://animation.tvcn.org/en/article/case-2d-safety-explainer/"/>
+    <id>https://animation.tvcn.org/en/article/case-2d-safety-explainer/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>28000 CNY over seven days with five people: eight original vector scenes produce a six-minute safety animation with clear cause and effect, readable subtitles and checkpoints.</summary>
+  </entry>
+  <entry>
     <title>Case breakdown: a single-shot camera path for a 45-second 3D architecture walkthrough</title>
     <link href="https://animation.tvcn.org/en/article/case-3d-arch-walkthrough/"/>
     <id>https://animation.tvcn.org/en/article/case-3d-arch-walkthrough/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>A 45-second architecture walkthrough with one virtual camera and three materials: lock the camera curve, then materials, lighting and a 24fps export.</summary>
+  </entry>
+  <entry>
+    <title>3D Packaging Structure Teardown Demo Review</title>
+    <link href="https://animation.tvcn.org/en/article/case-3d-packaging-demo/"/>
+    <id>https://animation.tvcn.org/en/article/case-3d-packaging-demo/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>36000 CNY over eight days with five people: engineering drawings drive a seven-part folding box into a 90-second 3D teardown and four exploded views.</summary>
   </entry>
   <entry>
     <title>Case breakdown: delivering an 8-frame looping game prop at 24fps</title>
@@ -201,19 +215,5 @@
     <id>https://animation.tvcn.org/en/article/literacy-animation-claim/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>When an animation demo promises professional results in 3 seconds or one-click cinematic output, use three questions to check image source, time span and failure examples.</summary>
-  </entry>
-  <entry>
-    <title>7-day 2D short film learning path</title>
-    <link href="https://animation.tvcn.org/en/article/path-2d-short/"/>
-    <id>https://animation.tvcn.org/en/article/path-2d-short/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>A seven-day route to a 2D short with one computer and free drawing software: define a 15-second story, board 12 shots, build an animatic, color and composite, then export one master.</summary>
-  </entry>
-  <entry>
-    <title>5-day single-shot 3D learning path</title>
-    <link href="https://animation.tvcn.org/en/article/path-3d-shot/"/>
-    <id>https://animation.tvcn.org/en/article/path-3d-shot/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>A five-day route to a 5-second single 3D shot with one computer and existing models: blockout on day 1, materials on day 2, lighting on day 3, rendering on day 4 and composite delivery on day 5.</summary>
   </entry>
 </feed>

@@ -77,11 +77,25 @@
     <summary>用 60 秒、4 段和最多 8 个图层完成 2D 科普动画：每 15 秒讲清 1 个动作，字幕与图形分层交付。</summary>
   </entry>
   <entry>
+    <title>2D 安全培训动画 6 分钟复盘</title>
+    <link href="https://animation.tvcn.org/article/case-2d-safety-explainer/"/>
+    <id>https://animation.tvcn.org/article/case-2d-safety-explainer/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>28000 元、7 天、5 人，用 8 个原创矢量场景做出 6 分钟安全培训动画，确保动作因果清楚、字幕可读且每段有可核查的检查点。</summary>
+  </entry>
+  <entry>
     <title>案例拆解：45 秒 3D 建筑漫游的单镜头路径</title>
     <link href="https://animation.tvcn.org/article/case-3d-arch-walkthrough/"/>
     <id>https://animation.tvcn.org/article/case-3d-arch-walkthrough/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>用一台虚拟相机、3 种材质和 45 秒路径完成建筑漫游：先锁镜头曲线，再定材质、灯光与 24fps 导出。</summary>
+  </entry>
+  <entry>
+    <title>3D 包装结构拆解演示复盘</title>
+    <link href="https://animation.tvcn.org/article/case-3d-packaging-demo/"/>
+    <id>https://animation.tvcn.org/article/case-3d-packaging-demo/</id>
+    <updated>2026-11-28T00:00:00Z</updated>
+    <summary>36000 元、8 天、5 人，用工程尺寸图还原一款折叠包装盒的 7 个结构件，做出 90 秒 3D 拆解演示和 4 张爆炸图。</summary>
   </entry>
   <entry>
     <title>案例拆解：8 帧循环游戏道具的 24fps 交付</title>
@@ -201,19 +215,5 @@
     <id>https://animation.tvcn.org/article/literacy-animation-claim/</id>
     <updated>2026-11-28T00:00:00Z</updated>
     <summary>面对“3 秒变专业”“一键生成电影感”的动画演示，用 3 个问题检查画面来源、时间范围和失败样例。</summary>
-  </entry>
-  <entry>
-    <title>7 天 2D 短片学习路径</title>
-    <link href="https://animation.tvcn.org/article/path-2d-short/"/>
-    <id>https://animation.tvcn.org/article/path-2d-short/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>用 7 天、1 台电脑和免费绘图软件走完 2D 短片：定 15 秒故事、画 12 镜分镜、做样片、上色合成并导 1 条母版。</summary>
-  </entry>
-  <entry>
-    <title>5 天 3D 单镜头学习路径</title>
-    <link href="https://animation.tvcn.org/article/path-3d-shot/"/>
-    <id>https://animation.tvcn.org/article/path-3d-shot/</id>
-    <updated>2026-11-28T00:00:00Z</updated>
-    <summary>用 5 天、1 台电脑和现成模型完成 5 秒 3D 单镜头：第 1 天白模、第 2 天材质、第 3 天灯光、第 4 天渲染、第 5 天合成交付。</summary>
   </entry>
 </feed>
